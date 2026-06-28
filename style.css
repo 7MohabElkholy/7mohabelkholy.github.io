@@ -712,3 +712,122 @@ footer { border-top: 1px solid var(--border-color); padding: 2rem 0; }
   right: 0;
   left: auto;
 }
+
+/* ── VS Code Explorer Tree ── */
+.vscode-tree {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 8px 0;
+  font-family: 'Cascadia Code', 'Consolas', 'SF Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  direction: ltr;
+  text-align: left;
+  margin: 20px 0;
+  overflow-x: auto;
+  line-height: 1.7;
+}
+
+.vscode-tree summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+  user-select: none;
+  color: #cccccc;
+  border-radius: 4px;
+}
+
+.vscode-tree summary::-webkit-details-marker { display: none; }
+.vscode-tree summary::marker { display: none; content: ''; }
+
+.vscode-tree summary:hover,
+.vscode-tree .tree-file:hover {
+  background: rgba(255,255,255,0.04);
+}
+
+.tree-chevron {
+  color: #808080;
+  font-size: 10px;
+  width: 16px;
+  flex-shrink: 0;
+  text-align: center;
+  transition: transform 0.15s;
+}
+
+.vscode-tree details[open] > summary > .tree-chevron {
+  transform: rotate(90deg);
+}
+
+.tree-folder-icon,
+.tree-file-icon {
+  width: 20px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.tree-label {
+  color: #cccccc;
+  white-space: nowrap;
+}
+
+.tree-label-root {
+  color: #d4d4d4;
+  font-weight: 600;
+}
+
+.tree-desc {
+  color: #6e6e6e;
+  font-size: 11px;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.tree-file {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+  color: #cccccc;
+  cursor: default;
+  border-radius: 4px;
+}
+
+.tree-children {
+  padding-left: 24px;
+  border-left: 1px solid #333;
+  margin-left: 8px;
+}
+
+.vscode-tree details { padding-left: 0; }
+
+.vscode-tree .tree-highlight {
+  color: #569cd6;
+}
+
+.vscode-tree .tree-string {
+  color: #ce9178;
+}
+
+/* Dark theme friendliness */
+.dark-theme .vscode-tree { background: #1e1e1e; }
+
+/* Light theme overrides */
+:root:not(.dark-theme) .vscode-tree {
+  background: #f3f3f3;
+}
+:root:not(.dark-theme) .vscode-tree .tree-label,
+:root:not(.dark-theme) .vscode-tree .tree-file,
+:root:not(.dark-theme) .vscode-tree summary { color: #3c3c3c; }
+:root:not(.dark-theme) .vscode-tree .tree-label-root { color: #1a1a1a; }
+:root:not(.dark-theme) .vscode-tree .tree-desc { color: #8e8e8e; }
+:root:not(.dark-theme) .vscode-tree .tree-highlight { color: #0451a5; }
+:root:not(.dark-theme) .vscode-tree .tree-string { color: #a31515; }
+:root:not(.dark-theme) .vscode-tree .tree-chevron { color: #616161; }
+:root:not(.dark-theme) .tree-children { border-left-color: #d4d4d4; }
+:root:not(.dark-theme) .vscode-tree summary:hover,
+:root:not(.dark-theme) .vscode-tree .tree-file:hover {
+  background: rgba(0,0,0,0.04);
+}

@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mansa Case Study - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/" />
+    <meta
+      name="description"
+      content="Portfolio of Mohab Elkholy - Developer & Designer. Specializing in web development, UI/UX design, and building modern digital experiences with React, Next.js, Tailwind, Firebase, and Supabase."
+    />
+    <meta
+      name="keywords"
+      content="Mohab Elkholy, Developer, Designer, Frontend, React, Next.js, Tailwind, Firebase, Supabase, Portfolio, UI/UX, Egypt"
+    />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="Mohab Elkholy - Developer & Designer" />
+    <meta
+      property="og:description"
+      content="Creating digital experiences that blend innovative design with clean, efficient code."
+    />
+    <meta
+      property="og:image"
+      content="https://7mohabelkholy.github.io/imgs/portarit.webp"
+    />
+    <meta property="og:url" content="https://7mohabelkholy.github.io" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohab Elkholy - Developer & Designer" />
+    <meta
+      name="twitter:description"
+      content="Explore the portfolio of Mohab Elkholy, a front-end developer and UI/UX designer specializing in modern web applications."
+    />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <!-- Case Study Hero -->
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>Mansa — <span class="gradient-text">منصة التعليم المصري الرقمية</span></h1>
+          <p class="project-hero-desc">A comprehensive digital education platform designed specifically for Egyptian secondary school students and teachers, providing a complete LMS with video lectures, timed exams, assignments, subscription management, and performance tracking.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Next.js</span>
+            <span class="case-study-tag">React</span>
+            <span class="case-study-tag">Supabase</span>
+            <span class="case-study-tag">PostgreSQL</span>
+            <span class="case-study-tag">Tailwind CSS</span>
+            <span class="case-study-tag">Recharts</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <div class="container case-study-content">
+      <!-- Project Overview -->
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>
+          Mansa is a comprehensive digital education platform designed specifically for Egyptian secondary school students and their teachers. The platform provides a complete learning management system (LMS) that enables teachers to publish video lectures, create timed exams and assignments, manage student subscriptions, and track academic performance — all through a server-driven architecture optimized for the Egyptian educational system.
+        </p>
+        <p>
+          This single-teacher, single-subject (Physics) platform enables teachers to publish video lectures with attachments, allows students to watch lectures and ask questions via threaded comments, provides auto-grading of timed exams with instant reports, manages assignments with multiple attempts, tracks subscriptions and payments, and delivers performance reports with charts and trends.
+        </p>
+      </div>
+
+      <!-- Problem & Solution -->
+      <div class="case-study-section">
+        <h2>Problem & Solution</h2>
+
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>Fragmented Digital Learning</strong> — Egyptian secondary students rely on scattered resources (YouTube playlists, PDFs, messaging groups) with no centralized platform</li>
+          <li><strong>Manual Assessment Overhead</strong> — Teachers spend excessive time manually grading tests and tracking student progress</li>
+          <li><strong>No Content Access Control</strong> — No way to gate premium educational content behind subscriptions</li>
+          <li><strong>Limited Student-Teacher Interaction</strong> — No structured system for students to ask questions under specific lectures</li>
+          <li><strong>Performance Tracking Gap</strong> — Students lack consolidated performance reports across exams and assignments</li>
+          <li><strong>Subscription Management Chaos</strong> — Teachers manually track who has paid each month with no record system</li>
+        </ul>
+
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>Centralized LMS</strong> — Single platform for lectures, exams, assignments, and performance tracking</li>
+          <li><strong>Auto-Grading System</strong> — Instant grading for MCQ and True/False questions; streamlined interface for essay evaluation</li>
+          <li><strong>Subscription Gating</strong> — Grade-level pricing plans with monthly payment records and content access control</li>
+          <li><strong>Threaded Comments</strong> — Per-lecture discussion threads with reply support for organized Q&A</li>
+          <li><strong>Performance Dashboards</strong> — Recharts-powered reports with score trends, subject breakdowns, and submission history</li>
+          <li><strong>Student Management</strong> — Complete CRUD for students, enable/disable, promote to teacher role</li>
+        </ul>
+      </div>
+
+      <!-- Key Features -->
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+
+        <h3>Core Features</h3>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Video Lectures</h4>
+            <p>YouTube and Google Drive video embeds with thumbnail, description, and duration tracking. Lectures can be published or kept as drafts.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Lecture Attachments</h4>
+            <p>Upload and serve PDF/image files up to 50MB per lecture via Supabase storage with signed URLs.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Threaded Comments</h4>
+            <p>Nested discussion threads under lectures with reply support, delete functionality, and real-time notifications.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Timed Exams</h4>
+            <p>Time-limited exams with MCQ, True/False, and Essay question types. Auto-grading for objective questions with instant reports.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Multi-Attempt Assignments</h4>
+            <p>Untimed assignments with multiple attempts per student, unique constraint per attempt, and manual essay grading.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Subscription Management</h4>
+            <p>Per-grade pricing plans, student payment tracking with monthly records, and content access gating based on subscription status.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Performance Reports</h4>
+            <p>Recharts-powered dashboards with score trends, subject breakdowns, recent submissions, and period toggles for both students and teachers.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Role-Based Access</h4>
+            <p>Separate teacher and student portals with tailored navigation, grade-level content filtering, and role-based permissions.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Push Notifications</h4>
+            <p>Real-time alerts for new content, grading completion, comments, and replies with typed notification metadata.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Global Search</h4>
+            <p>Full-text search across lectures, exams, assignments, and students with server-side filtering.</p>
+          </div>
+        </div>
+
+        <h3>Student-Specific Features</h3>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Bookmarks</h4>
+            <p>Client-side localStorage-based lecture saving for quick access to favorite content.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Grade-Level Filtering</h4>
+            <p>Students automatically see only content matching their academic year (1st/2nd/3rd secondary).</p>
+          </div>
+          <div class="feature-card">
+            <h4>Instant Reports</h4>
+            <p>Immediate exam results with score breakdowns, correct answers, and performance summaries.</p>
+          </div>
+        </div>
+
+        <h3>Teacher-Specific Features</h3>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Student Management</h4>
+            <p>Add, edit, disable, delete students, and promote students to teacher role with full CRUD operations.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Content Builder</h4>
+            <p>Intuitive interfaces for creating lectures, exams (with question bank), and assignments with drag-and-drop simplicity.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Analytics Dashboard</h4>
+            <p>Overview stats, per-student performance analytics, and grade-level insights with exportable data.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Next.js 16</span>
+          <span class="tech-item">React 19</span>
+          <span class="tech-item">Tailwind CSS v4</span>
+          <span class="tech-item">Lucide React</span>
+          <span class="tech-item">Recharts</span>
+          <span class="tech-item">React Hot Toast</span>
+        </div>
+
+        <h3>Backend & Infrastructure</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Next.js API Routes</span>
+          <span class="tech-item">Supabase</span>
+          <span class="tech-item">PostgreSQL</span>
+          <span class="tech-item">Supabase SSR</span>
+          <span class="tech-item">Supabase Storage</span>
+          <span class="tech-item">ESLint 9</span>
+        </div>
+
+        <h3>Design & Typography</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Tailwind CSS v4</span>
+          <span class="tech-item">Zain Font (Arabic)</span>
+          <span class="tech-item">Lucide Icons</span>
+        </div>
+      </div>
+
+      <!-- Architecture Highlights -->
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+
+        <h3>System Architecture</h3>
+        <div class="vscode-tree">
+          <details open>
+            <summary>
+              <span class="tree-chevron">▶</span>
+              <span class="tree-folder-icon">📁</span>
+              <span class="tree-label tree-label-root">mansa-platform</span>
+            </summary>
+            <div class="tree-children">
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Client Layer</span>
+                </summary>
+                <div class="tree-children">
+
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">📂</span>
+                      <span class="tree-label tree-highlight">Web Application (Next.js 16)</span>
+                    </summary>
+                    <div class="tree-children">
+
+                      <details open>
+                        <summary>
+                          <span class="tree-chevron">▶</span>
+                          <span class="tree-folder-icon">📂</span>
+                          <span class="tree-label">Student Portal</span>
+                        </summary>
+                        <div class="tree-children">
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Lectures</span>
+                            <span class="tree-desc">view, bookmark, comment</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Exams</span>
+                            <span class="tree-desc">take timed tests, view reports</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Assignments</span>
+                            <span class="tree-desc">submit, track attempts</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Reports</span>
+                            <span class="tree-desc">performance charts</span>
+                          </div>
+                        </div>
+                      </details>
+
+                      <details open>
+                        <summary>
+                          <span class="tree-chevron">▶</span>
+                          <span class="tree-folder-icon">📂</span>
+                          <span class="tree-label">Teacher Portal</span>
+                        </summary>
+                        <div class="tree-children">
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Dashboard</span>
+                            <span class="tree-desc">stats overview</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Lectures</span>
+                            <span class="tree-desc">CRUD, attachments</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Exams &amp; Assignments</span>
+                            <span class="tree-desc">builder, grader</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Students</span>
+                            <span class="tree-desc">manage, promote</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Subscriptions</span>
+                            <span class="tree-desc">pricing, payments</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Grades &amp; Subjects</span>
+                            <span class="tree-desc">academic config</span>
+                          </div>
+                          <div class="tree-file">
+                            <span class="tree-file-icon">📄</span>
+                            <span class="tree-label">Reports</span>
+                            <span class="tree-desc">per-student analytics</span>
+                          </div>
+                        </div>
+                      </details>
+
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Auth Pages</span>
+                        <span class="tree-desc">login, register, choose grade</span>
+                      </div>
+                    </div>
+                  </details>
+
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Middleware Layer</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">⚙</span>
+                    <span class="tree-label tree-highlight">proxy.js</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label">License check</span>
+                    <span class="tree-desc">external Supabase, 5-min cache</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label">Session refresh</span>
+                    <span class="tree-desc">via updateSession</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label">Role-based redirects</span>
+                    <span class="tree-desc">teacher→/teacher, student→/student</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label">Auth guard</span>
+                    <span class="tree-desc">unauthenticated→/login</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">API Layer</span>
+                  <span class="tree-desc tree-highlight">42 endpoints</span>
+                </summary>
+                <div class="tree-children">
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">📂</span>
+                      <span class="tree-label tree-highlight">/api/auth/*</span>
+                    </summary>
+                    <div class="tree-children">
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Login, signup, logout, me</span>
+                      </div>
+                    </div>
+                  </details>
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">📂</span>
+                      <span class="tree-label tree-highlight">/api/teacher/*</span>
+                    </summary>
+                    <div class="tree-children">
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Lectures, exams, assignments, students, subscriptions, grades, subjects</span>
+                      </div>
+                    </div>
+                  </details>
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">📂</span>
+                      <span class="tree-label tree-highlight">/api/student/*</span>
+                    </summary>
+                    <div class="tree-children">
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Lectures, exams, assignments (read-only)</span>
+                      </div>
+                    </div>
+                  </details>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">/api/search</span>
+                    <span class="tree-desc">Global full-text search</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">/api/grades/*</span>
+                    <span class="tree-desc">Academic year management</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">/api/subjects/*</span>
+                    <span class="tree-desc">Subject management</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">/api/notifications/*</span>
+                    <span class="tree-desc">Read, mark-read, mark-all-read</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Data Layer</span>
+                </summary>
+                <div class="tree-children">
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">🗄</span>
+                      <span class="tree-label tree-highlight">Supabase (PostgreSQL)</span>
+                    </summary>
+                    <div class="tree-children">
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Profiles</span>
+                        <span class="tree-desc">users, roles, grades</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Lectures &amp; Attachments</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Threaded Comments</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Exams &amp; Submissions</span>
+                        <span class="tree-desc">auto-graded MCQ/TF, manual essay</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Assignments &amp; Submissions</span>
+                        <span class="tree-desc">multi-attempt</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Subscription Plans &amp; Payments</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Grades &amp; Subjects</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">Notifications</span>
+                        <span class="tree-desc">per-user, typed</span>
+                      </div>
+                    </div>
+                  </details>
+                  <details open>
+                    <summary>
+                      <span class="tree-chevron">▶</span>
+                      <span class="tree-folder-icon">🗄</span>
+                      <span class="tree-label tree-highlight">Supabase Storage (S3)</span>
+                    </summary>
+                    <div class="tree-children">
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">lecture-thumbnails</span>
+                        <span class="tree-desc">public, signed URLs</span>
+                      </div>
+                      <div class="tree-file">
+                        <span class="tree-file-icon">📄</span>
+                        <span class="tree-label">lecture-attachments</span>
+                        <span class="tree-desc">private, signed via API</span>
+                      </div>
+                    </div>
+                  </details>
+                </div>
+              </details>
+
+            </div>
+          </details>
+        </div>
+
+        <h3>Key Architectural Decisions</h3>
+        <ul>
+          <li><strong>Server-Driven Architecture</strong> — Every page is a Server Component; data fetching from URL search params. No useState for list data, no useEffect for data fetching. Mutations end with router.refresh().</li>
+          <li><strong>Supabase SSR Auth</strong> — Cookie-based session management with proxy.js middleware refreshing sessions on every request. Role-based redirects enforce portal boundaries.</li>
+          <li><strong>42 RESTful API Routes</strong> — Organized by domain (teacher/*, student/*) with Server Components accessing Supabase directly via createClient().</li>
+          <li><strong>Content Access Control</strong> — Students filtered by grade_id, subscription status gating, and published/draft status for lectures.</li>
+          <li><strong>Grade & Subject System</strong> — 3 academic years with extensible subjects via management UI.</li>
+          <li><strong>Typed Notification System</strong> — Auto-created notifications with JSONB metadata for flexible payloads.</li>
+        </ul>
+      </div>
+
+      <!-- Challenges & Solutions -->
+      <div class="case-study-section">
+        <h2>Challenges & Solutions</h2>
+        <ul>
+          <li><strong>Server-Driven Architecture Enforcement</strong> → Strict rules prohibit useState for list data and useEffect data fetching; all list pages read from searchParams</li>
+          <li><strong>Tailwind v4 Spacing Hijack</strong> → Custom spacing tokens break semantic values; use arbitrary values like max-w-[448px] instead</li>
+          <li><strong>Arabic RTL Layout</strong> → Full RTL with dir="rtl" in root layout; sidebar on the right; custom margin tokens (mr-sidebar: 280px)</li>
+          <li><strong>Exam Auto-Grading</strong> → MCQ uses 0-based index correct_answer; True/False uses "true"/"false" string; essay requires manual teacher grading</li>
+          <li><strong>Multi-Attempt Assignments</strong> → attempt_number column with unique constraints per (student, assignment, attempt)</li>
+          <li><strong>Subscription Gating</strong> → student_subscriptions.status checked in layout; pending/cancelled renders SubscriptionLockedPage component</li>
+          <li><strong>Grade-Level Content Isolation</strong> → All content queries filter by grade_id; students auto-assigned grade on registration</li>
+          <li><strong>Comment Threading</strong> → parent_id self-referential foreign key on lecture_comments; server renders nested replies</li>
+          <li><strong>License Protection</strong> → External Supabase project queries mansa_licenses table; 5-minute cached validation</li>
+          <li><strong>Notification Flood Prevention</strong> → notifyGradeStudents() utility batches notifications per grade, avoiding N+1 inserts</li>
+        </ul>
+      </div>
+
+      <!-- Screenshots -->
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 100px">
+          <div class="screenshot-placeholder" style="margin-top: 64px">
+            <img
+              src="./imgs/mansa/dashboard.png"
+              alt="Mansa Dashboard Screenshot"
+            />
+          </div>
+          <div class="screenshot-placeholder">
+            <img
+              src="./imgs/mansa/exams.png"
+              alt="Mansa Exams Screenshot"
+            />
+          </div>
+          <div class="screenshot-placeholder">
+            <img
+              src="./imgs/mansa/lectures.png"
+              alt="Mansa Lectures Screenshot"
+            />
+          </div>
+          <div class="screenshot-placeholder">
+            <img
+              src="./imgs/mansa/reports.png"
+              alt="Mansa Reports Screenshot"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Database Schema Overview -->
+      <div class="case-study-section">
+        <h2>Database Schema Overview</h2>
+        <div class="vscode-tree">
+          <details open>
+            <summary>
+              <span class="tree-chevron">▶</span>
+              <span class="tree-folder-icon">🗄</span>
+              <span class="tree-label tree-label-root">mansa_db</span>
+            </summary>
+            <div class="tree-children">
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Core Tables</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">profiles</span>
+                    <span class="tree-desc">Users (teacher/student) with grade_id</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">grades</span>
+                    <span class="tree-desc">Academic years (1st/2nd/3rd secondary)</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">subjects</span>
+                    <span class="tree-desc">Physics, Chemistry, Biology</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Content Tables</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">lectures</span>
+                    <span class="tree-desc">Video lectures with status (published/draft)</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">lecture_attachments</span>
+                    <span class="tree-desc">File attachments</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">lecture_comments</span>
+                    <span class="tree-desc">Threaded comments (parent_id for replies)</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Assessment Tables</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">exams</span>
+                    <span class="tree-desc">Timed exams with duration, open/end times</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">exam_questions</span>
+                    <span class="tree-desc">MCQ / True/False / Essay with scores</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">exam_submissions</span>
+                    <span class="tree-desc">Student attempts (unique per exam)</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">exam_answers</span>
+                    <span class="tree-desc">Individual question answers with grading</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">assignments</span>
+                    <span class="tree-desc">Untimed assignments with end dates</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">assignment_questions</span>
+                    <span class="tree-desc">Assignment questions</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">assignment_submissions</span>
+                    <span class="tree-desc">Multi-attempt student submissions</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">assignment_answers</span>
+                    <span class="tree-desc">Individual answer records</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">Business Tables</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">subscription_plans</span>
+                    <span class="tree-desc">Per-grade pricing (teacher configurable)</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">student_subscriptions</span>
+                    <span class="tree-desc">Per-student subscription status + dates</span>
+                  </div>
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">payment_records</span>
+                    <span class="tree-desc">Monthly payment tracking (unique per month)</span>
+                  </div>
+                </div>
+              </details>
+
+              <details open>
+                <summary>
+                  <span class="tree-chevron">▶</span>
+                  <span class="tree-folder-icon">📁</span>
+                  <span class="tree-label">System Tables</span>
+                </summary>
+                <div class="tree-children">
+                  <div class="tree-file">
+                    <span class="tree-file-icon">📄</span>
+                    <span class="tree-label tree-highlight">notifications</span>
+                    <span class="tree-desc">Typed notifications with JSONB metadata</span>
+                  </div>
+                </div>
+              </details>
+
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Future Improvements -->
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+
+        <h3>Short-term (Q3-Q4 2026)</h3>
+        <ul>
+          <li>Enhanced Exam Features — Random question ordering, question bank with categories, exam analytics</li>
+          <li>Content Enrichment — Rich text editor for descriptions, in-video quizzes, lecture series grouping</li>
+          <li>Performance Optimization — Database query optimization with composite indexes, SWR for client-side revalidation</li>
+        </ul>
+
+        <h3>Medium-term (Q1-Q2 2027)</h3>
+        <ul>
+          <li>Multi-Subject Expansion — Full curriculum across all secondary subjects with subject-specific dashboards</li>
+          <li>Communication Suite — WhatsApp Web.js integration, in-platform messaging, automated payment reminders</li>
+          <li>Advanced Reports — PDF report export, comparative analytics across terms</li>
+        </ul>
+
+        <h3>Long-term (2027+)</h3>
+        <ul>
+          <li>AI Integration — AI-powered question generation, plagiarism detection, personalized study recommendations</li>
+          <li>Platform Scaling — Multi-teacher support, school/district-level administration, white-label platform</li>
+          <li>Mobile & Offline — PWA with offline lecture viewing, native mobile apps, offline exam submission</li>
+        </ul>
+      </div>
+
+      <!-- Call to Action -->
+      <div class="case-study-actions">
+        <a
+          href="https://mansa-eight.vercel.app/"
+          target="_blank"
+          class="btn btn-primary"
+          >Live Demo</a
+        >
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
