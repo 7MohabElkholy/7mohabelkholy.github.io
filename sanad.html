@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanad Case Study - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/sanad.html" />
+    <meta name="description" content="Sanad replaces paper registers and spreadsheets in Egyptian tutoring centers with a single local-first Electron app: students, groups, QR attendance, exams…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="Sanad Case Study - Mohab Elkholy" />
+    <meta property="og:description" content="Sanad replaces paper registers and spreadsheets in Egyptian tutoring centers with a single local-first Electron app: students, groups, QR attendance, exams…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/sanad/thumbnail.jpg" />
+    <meta property="og:image:alt" content="Sanad Case Study - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/sanad.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sanad Case Study - Mohab Elkholy" />
+    <meta name="twitter:description" content="Sanad replaces paper registers and spreadsheets in Egyptian tutoring centers with a single local-first Electron app: students, groups, QR attendance, exams…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/sanad/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>Sanad — <span class="gradient-text">Arabic-first desktop operations for tutoring centers</span></h1>
+          <p class="project-hero-desc">Sanad replaces paper registers and spreadsheets in Egyptian tutoring centers with a single local-first Electron app: students, groups, QR attendance, exams, monthly payments, WhatsApp parent updates and Arabic PDF reports, in an interface designed RTL from the first screen.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Electron 41</span>
+            <span class="case-study-tag">React 19</span>
+            <span class="case-study-tag">Tailwind CSS 4</span>
+            <span class="case-study-tag">SQLite</span>
+            <span class="case-study-tag">better-sqlite3</span>
+            <span class="case-study-tag">WhatsApp Web</span>
+            <span class="case-study-tag">Arabic RTL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>Sanad (سند) is a Windows desktop application for independent tutoring centers that run on a mix of paper registers, Excel sheets and WhatsApp groups. It brings students, teachers, study groups, attendance, exams, assignments, monthly payments, parent messaging and performance reports into one application, with every operational record stored in SQLite on the center's own machine. Daily work continues without an internet connection; Supabase is used only for licence activation and revalidation.</p>
+        <p>The product is Arabic-first rather than translated: the layout is structurally right-to-left, the sidebar sits on the right, numbers use JetBrains Mono inside Tajawal text, and every Arabic report is generated by the app itself. Underneath the UI is an Electron main process with an 18-table SQLite schema, a permission layer that guards both the IPC boundary and the React router, a paired WhatsApp Web session for parent updates, and device-bound licensing with plan quotas.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>Every record lives somewhere else</strong> — Student details sit in a paper register, grades in a spreadsheet and schedules in a WhatsApp group, so no one at the center can answer a simple question like which students are enrolled in a group this term.</li>
+          <li><strong>Attendance is called out by name</strong> — Teachers read names one by one, students answer for each other, and nothing proves who was actually in the room. The register page is also the only record of the session.</li>
+          <li><strong>Parent updates are copied by hand</strong> — Absence alerts, payment reminders and end-of-term results are typed individually into WhatsApp, which means they are late, inconsistent, or skipped on a busy day.</li>
+          <li><strong>Grades never add up to a picture</strong> — Exam and assignment marks are scattered across sheets, so a parent asking about progress gets an impression rather than an average, a trend, or a comparison with the group.</li>
+          <li><strong>Payments are tracked from memory</strong> — Monthly collection is written on paper or remembered, with no ledger per group, no paid/pending state and no record of how a payment was collected.</li>
+          <li><strong>Every staff account can do everything</strong> — A receptionist account and an owner account see the same screens, so sensitive data such as payments, staff records and audit history is one shared login away.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>One local-first desktop app</strong> — Students, teachers, groups, exams, assignments, payments and reports are stored in a single SQLite database with WAL mode, foreign keys and indexes, on the center's own machine, with no cloud dependency for daily work.</li>
+          <li><strong>QR attendance with identity built in</strong> — Each student receives a UUID token at creation and the scanner reads the SANAD:ST format, writing a session record that is unique per group, slot, date and student. A second scan shows the existing state instead of duplicating it.</li>
+          <li><strong>Arabic WhatsApp templates from one session</strong> — A paired WhatsApp Web session in the main process sends absence alerts, payment confirmations and performance reports from Arabic formatters that fill in the student, group and score, so a message is one click instead of a copy and paste.</li>
+          <li><strong>A gradebook that aggregates</strong> — Exams and assignments are graded by group with bulk score entry and absent marking, and every score rolls up into per-student averages that feed the reports.</li>
+          <li><strong>A monthly payment ledger per group</strong> — Each group has a payment record per student per month with paid, pending and excused states, a collection date and method, and automatic creation of missing rows when a new month starts.</li>
+          <li><strong>Permissions enforced twice</strong> — Thirty permission keys across seven groups are checked by withPermission() in every sensitive IPC handler and by a RequirePermission wrapper on every route, with a super-admin bypass for the first registered user.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Students, teachers and study groups</h4>
+            <p>Records with grade, subject and contact details, weekly slots, group enrolment and a calendar view of the center's week.</p>
+          </div>
+          <div class="feature-card">
+            <h4>QR attendance</h4>
+            <p>Webcam scanning with a manual fallback, duplicate prevention per session, a parent-notification flag and bulk QR export as a ZIP of PNGs.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Exams and assignments</h4>
+            <p>Assessments created per group, bulk score entry, absent marking and a per-student history that feeds the reports.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Monthly payments</h4>
+            <p>A per-group ledger with paid, pending and excused states, collection dates and methods, plus automatic creation of missing monthly records.</p>
+          </div>
+          <div class="feature-card">
+            <h4>WhatsApp parent updates</h4>
+            <p>Absence alerts, payment confirmations, latest-exam results and full performance reports delivered through a paired WhatsApp Web session.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Performance reports</h4>
+            <p>Student, teacher and group analytics with Recharts trend lines, period and grade filters, and Arabic PDF export.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Roles and permissions</h4>
+            <p>Thirty permission keys across seven groups, assignable per user from a grouped checkbox screen and enforced in the main process.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Audit trail</h4>
+            <p>Every write records the user, entity, old and new JSON snapshots, IP address and timestamp, and the log can be filtered and exported.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Licensing and activation</h4>
+            <p>Device-bound licence activation with plan-based student, teacher and group quotas, an encrypted local cache and background revalidation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Desktop shell</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Electron 41</span>
+          <span class="tech-item">Electron Forge</span>
+          <span class="tech-item">Webpack 5</span>
+          <span class="tech-item">contextBridge preload</span>
+          <span class="tech-item">auto-unpack-natives</span>
+        </div>
+
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">React 19</span>
+          <span class="tech-item">React Router 7</span>
+          <span class="tech-item">Tailwind CSS 4 (@theme tokens)</span>
+          <span class="tech-item">Recharts</span>
+          <span class="tech-item">Motion</span>
+          <span class="tech-item">Lucide</span>
+        </div>
+
+        <h3>Data and OS integration</h3>
+        <div class="tech-stack">
+          <span class="tech-item">SQLite + better-sqlite3 (WAL)</span>
+          <span class="tech-item">whatsapp-web.js (Puppeteer, LocalAuth)</span>
+          <span class="tech-item">Hidden BrowserWindow printToPDF</span>
+        </div>
+
+        <h3>Licensing</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Supabase activation</span>
+          <span class="tech-item">SHA-256 device fingerprint</span>
+          <span class="tech-item">AES-256-CBC licence cache</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>A renderer without privileges:</strong> Node integration is disabled and context isolation is on. The renderer talks to the main process only through a contextBridge API with roughly 25 IPC namespaces, so database, filesystem and session access never leaks into React.</li>
+          <li><strong>Local-first SQLite:</strong> Eighteen tables cover users, permissions, grades, subjects, teachers, groups, weekly slots, students, enrolment, attendance, exams, scores, assignments, payments, audit logs and settings, with WAL mode, foreign keys and indexes tuned for modest center hardware.</li>
+          <li><strong>Permissions at the IPC boundary:</strong> Every sensitive handler is wrapped with withPermission() and every route with RequirePermission, so a hidden menu item is not the only thing keeping a receptionist out of payments and staff records.</li>
+          <li><strong>WhatsApp inside the main process:</strong> whatsapp-web.js runs with a persistent LocalAuth session and Arabic message formatters, and the renderer only triggers a send and receives a result, which keeps the session and the browser automation out of the UI.</li>
+          <li><strong>PDF without a PDF library:</strong> Reports are rendered as HTML templates in a hidden BrowserWindow and captured with printToPDF, so Arabic shaping, fonts and right-to-left layout survive without a native PDF dependency.</li>
+          <li><strong>Device-bound licensing:</strong> A SHA-256 fingerprint of platform, hostname and architecture binds the licence to the machine, the cache is encrypted, plan tiers enforce quotas and a background check revalidates the licence every five minutes.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>better-sqlite3 inside ASAR</strong> → The native module has to be rebuilt for Electron and unpacked from the archive. Forge's auto-unpack-natives plugin extracts it and the webpack asset relocator rewrites the paths so the packaged app can load it.</li>
+          <li><strong>A WhatsApp session that survives packaging</strong> → The LocalAuth session directory is excluded from ASAR and from git, and Puppeteer is pointed at a fixed Chrome path, otherwise every launch asks the center to scan the pairing QR again.</li>
+          <li><strong>RTL in Tailwind v4 without directional utilities</strong> → The theme lives in an @theme block with custom colour, spacing and radius tokens, the sidebar is fixed to the right edge, and the content column compensates with a manual pr-70 offset instead of a logical margin utility.</li>
+          <li><strong>Arabic PDFs that keep their shaping</strong> → Generating PDFs natively broke Arabic letter joining and bidi order. Rendering an HTML template with an embedded Tajawal font in a hidden window and calling printToPDF fixed both, with no extra dependency.</li>
+          <li><strong>Attendance that cannot double-count</strong> → The scanner and the manual toggle write the same attendance record, and a unique constraint on group, slot, date and student makes a duplicate scan a lookup instead of a second row.</li>
+          <li><strong>A permission screen for thirty keys</strong> → Keys are grouped into seven functional areas and shown as grouped checkboxes, and saving deletes and reinserts the user's assignments in one transaction so a partial save cannot leave a user with a mix of old and new permissions.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/sanad/home.webp" alt="Sanad home dashboard with five center KPIs, recent activity and quick actions" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/sanad/students.webp" alt="Students screen with Arabic student records, grade and phone pills, and the floating bulk selection bar" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/sanad/reports.webp" alt="Reports overview with period filters and a student performance table" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Thermal receipt printing for payment collection</li>
+          <li>WhatsApp broadcast to a whole group with delivery progress</li>
+          <li>Encrypted backup and restore with a guided migration path between versions</li>
+          <li>A read-only parent portal for attendance, payments and performance</li>
+          <li>Online collection through Egyptian providers such as Fawry or Vodafone Cash</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Sanad%20demo%20request" class="btn btn-primary">Request a demo</a>
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Sanad%20architecture" class="btn btn-outline">Ask about the architecture</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

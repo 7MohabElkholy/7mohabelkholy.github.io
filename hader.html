@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hader - Arabic-first Education Network Console - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/hader.html" />
+    <meta name="description" content="The SUPER_ADMIN console for Hader, a platform that lets head office onboard, activate and monitor every education center. A React 19 + Vite interface built…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="Hader - Arabic-first Education Network Console - Mohab Elkholy" />
+    <meta property="og:description" content="The SUPER_ADMIN console for Hader, a platform that lets head office onboard, activate and monitor every education center. A React 19 + Vite interface built…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/hader/thumbnail.jpg" />
+    <meta property="og:image:alt" content="Hader - Arabic-first Education Network Console - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/hader.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hader - Arabic-first Education Network Console - Mohab Elkholy" />
+    <meta name="twitter:description" content="The SUPER_ADMIN console for Hader, a platform that lets head office onboard, activate and monitor every education center. A React 19 + Vite interface built…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/hader/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>Hader — <span class="gradient-text">Arabic-first operations for a network of education centers</span></h1>
+          <p class="project-hero-desc">The SUPER_ADMIN console for Hader, a platform that lets head office onboard, activate and monitor every education center. A React 19 + Vite interface built RTL-first, with live network KPIs, a review queue for new centers and the full lifecycle of each branch.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">React 19</span>
+            <span class="case-study-tag">TypeScript</span>
+            <span class="case-study-tag">Vite 8</span>
+            <span class="case-study-tag">Tailwind CSS 4</span>
+            <span class="case-study-tag">daisyUI 5</span>
+            <span class="case-study-tag">TanStack Query</span>
+            <span class="case-study-tag">Arabic RTL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>Hader is an Arabic-first operations platform for a network of tutoring and education centers. Each center has its own staff, students, groups, sessions, attendance, payments, assignments and tests, while head office needs one place to see the health of the whole network. This console is that place: it is the SUPER_ADMIN surface where a center is created, paid for, activated, suspended or removed, and where the resulting footprint is monitored.</p>
+        <p>The console is a separate React 19 application from the center-facing tools. It connects to an Express + Prisma API on SQL Server, aggregates network-wide counters into a single statistics endpoint and keeps the review queue fast with server-side status filters, debounced search and pagination. Every table, date, count and form is designed in Arabic from the first component: the document is RTL, the layout uses logical properties, and Latin data such as slugs and owner emails is isolated so it stays readable inside Arabic rows.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>Onboarding happened in spreadsheets</strong> — Centers self-register and pay before they can work, but head office had no single queue showing which branches were waiting, who owned them or what they had already configured.</li>
+          <li><strong>No trustworthy network totals</strong> — Student, group and session counts lived inside each center's own screens. Answering &quot;how many students are on the platform&quot; meant asking branches or exporting several reports.</li>
+          <li><strong>Activation was not auditable</strong> — Enabling a center after payment was a manual database step with no record of who did it, when, or whether the owner had actually completed registration.</li>
+          <li><strong>Arabic was bolted on elsewhere</strong> — Off-the-shelf admin dashboards treat RTL as a stylesheet flip, which breaks table alignment, icon direction, pagination and the display of mixed Arabic and Latin data.</li>
+          <li><strong>Destructive actions were one click</strong> — Suspending or deleting a center removes access for every student, assistant and owner in it. Doing that without a confirmation step and clear consequences is an operational risk.</li>
+          <li><strong>Stale data during review</strong> — Reviewers keep the centers list open while onboarding happens. Without cache invalidation and background refetching, a freshly registered center could be missed or activated twice.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>A queue built around the review</strong> — The centers screen opens on the pending tab by default, with the total count beside the create action and a dedicated badge in the sidebar so unactivated centers are always visible.</li>
+          <li><strong>One statistics endpoint</strong> — The overview is driven by a single admin stats response covering centers, users, student profiles, groups, sessions, submissions and the newest centers, instead of stitching several list calls together.</li>
+          <li><strong>Lifecycle actions with confirmation</strong> — Activate, deactivate and delete run through a confirmation modal that names the center and explains the consequence; delete is labelled permanent and the API enforces the role.</li>
+          <li><strong>Structural RTL, not a mirror</strong> — The root document is lang=&quot;ar&quot; dir=&quot;rtl&quot;. Navigation, borders, spacing and pagination use logical properties, while slugs, emails, phone numbers and timestamps get their own LTR islands.</li>
+          <li><strong>Query invalidation after mutations</strong> — TanStack Query keys are scoped by status, search term and page. Any lifecycle mutation invalidates both the centers list and the statistics query, so the sidebar badge and KPIs update together.</li>
+          <li><strong>Detail before decision</strong> — Each center opens to its owner, timezone, AI provider and model, registration date and an operational snapshot of students, assistants, groups, sessions, attendance, assignments and tests.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Network overview</h4>
+            <p>Six KPI cards cover centers, students, assistants, groups, sessions and submissions, each with a contextual hint such as active versus pending centers and owner versus assistant accounts.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Newest centers feed</h4>
+            <p>A compact table lists the latest registrations with center avatar, slug, owner name and email, relative registration time, calendar date and a status badge.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Centers directory</h4>
+            <p>Status tabs for pending, active and all centers, a 400 ms debounced search across name and owner email, server-side pagination at 20 per page and a running total.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Center lifecycle</h4>
+            <p>Create a center from the console, activate it after payment, deactivate access or delete it permanently, each with a confirmation step and a loading state that blocks double submits.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Center detail</h4>
+            <p>Owner contact details, timezone, AI provider and model configuration, and an operational snapshot of the center's students, assistants, groups, sessions, attendance, assignments and tests.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Authenticated admin surface</h4>
+            <p>Email and password login, persisted access and refresh tokens, protected routes, automatic token refresh and an error boundary around the authenticated shell.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Operational states</h4>
+            <p>Skeleton cards and skeleton rows keep layout stable while loading, an empty state explains what to do next, and API failures render the server message with a retry action.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Arabic data formatting</h4>
+            <p>Numbers use grouped Latin digits, dates use en-GB for scannability, and relative times are localized in Arabic, which is the combination Arabic-speaking operators actually read.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Role-aware API</h4>
+            <p>Admin routes require SUPER_ADMIN on the Express API; center deactivation is enforced at login and on every request, so suspending a branch takes effect immediately.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">React 19</span>
+          <span class="tech-item">TypeScript</span>
+          <span class="tech-item">Vite 8</span>
+          <span class="tech-item">TanStack Query 5</span>
+          <span class="tech-item">React Router 7</span>
+          <span class="tech-item">Axios</span>
+          <span class="tech-item">Lucide</span>
+        </div>
+
+        <h3>Design &amp; Localization</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Tailwind CSS 4</span>
+          <span class="tech-item">daisyUI 5 theme tokens</span>
+          <span class="tech-item">Cairo + Fira Code</span>
+          <span class="tech-item">RTL logical properties</span>
+          <span class="tech-item">Zero-radius design system</span>
+        </div>
+
+        <h3>Backend &amp; Data</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Node.js</span>
+          <span class="tech-item">Express 5</span>
+          <span class="tech-item">Prisma 7</span>
+          <span class="tech-item">SQL Server</span>
+          <span class="tech-item">Zod</span>
+          <span class="tech-item">JWT access + refresh</span>
+          <span class="tech-item">bcrypt</span>
+        </div>
+
+        <h3>Platform &amp; AI</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Expo SDK 54 / React Native</span>
+          <span class="tech-item">Gemini and Groq providers</span>
+          <span class="tech-item">pdfjs-dist</span>
+          <span class="tech-item">tesseract.js OCR</span>
+          <span class="tech-item">AES-256-GCM key storage</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>Server state is a first-class layer:</strong> All remote data runs through TanStack Query. Stats use a 30-second stale time, the centers list is keyed by status, debounced search and page, and keepPreviousData avoids flashing while a new page loads.</li>
+          <li><strong>A theme built from tokens:</strong> The daisyUI theme declares the palette, zero radius on selectors, fields and boxes, one-pixel borders and the Cairo/Fira Code pairing. Cards, badges, tables and buttons all inherit from that single theme block.</li>
+          <li><strong>RTL through logical properties:</strong> The shell uses border-s, ms-auto and start/end utilities rather than left/right, so the 72-unit sidebar, active nav border, alert icon and pagination mirror correctly without duplicated styles.</li>
+          <li><strong>Bidi isolation for Latin data:</strong> Slugs, emails, phone numbers and numeric timestamps are rendered inside dir=&quot;ltr&quot; spans with tabular numerals, keeping them unbroken and comparably aligned inside Arabic table cells.</li>
+          <li><strong>Aggregation at the edge of the UI:</strong> The overview derives every KPI and hint from one PlatformStats object, so the numbers on the cards, the sidebar pending badge and the recent centers table cannot disagree.</li>
+          <li><strong>Mutations close the loop:</strong> Create, activate, deactivate and delete invalidate the centers and stats query keys. The pending badge, KPI hints and the visible page update from the same server response instead of local patching.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Mixed-direction table rows</strong> → An Arabic center name next to an English local-part email and a date can scramble under the default bidi algorithm. Isolating each Latin value in an LTR span with a monospaced, tabular font kept names, slugs and emails stable and column-aligned.</li>
+          <li><strong>Search, filters and pagination together</strong> → Switching a status tab while a search debounce is in flight can reset the page twice and return the wrong slice. Search is debounced for 400 ms, any change resets the page to one, and the query key includes all three inputs so cached pages never leak between filters.</li>
+          <li><strong>Making destructive actions safe</strong> → Delete removes the center's students, groups, sessions, tests and payments. A single modal component covers activate, deactivate and delete with action-specific copy, a destructive confirm label and a pending state that disables both buttons while the request runs.</li>
+          <li><strong>Loading without layout shift</strong> → The overview and directory render skeletons with the same dimensions as the real cards and rows. Tables do not jump when data arrives, and the counts animate from zero once through a count-up hook.</li>
+          <li><strong>Counting a network of 21 models</strong> → Student profiles, accounts, assistants and groups live in different Prisma models. The admin stats endpoint aggregates them in one request so the overview stays a single round trip rather than one call per card.</li>
+          <li><strong>Arabic relative time that still scans</strong> → Operators read &quot;قبل ٣ ساعات&quot; faster than a timestamp, but they compare registrations by date. The table shows the relative time as the primary line and the en-GB calendar date beneath it in tabular numerals.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/hader/overview.webp" alt="Hader admin overview with six network KPI cards and the newest centers table" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/hader/centers.webp" alt="Hader centers directory with pending, active and all tabs, search, owner details and lifecycle actions" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Subscription and billing management per center, including renewal reminders and payment history.</li>
+          <li>Cross-center analytics with comparable cohorts, retention and session completion rates.</li>
+          <li>Mobile approvals for center creation and suspension, built on the existing Expo app.</li>
+          <li>Audit log export and regional role templates for larger franchise networks.</li>
+          <li>Better Arabic OCR for handwritten registration forms and paper placement tests.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Hader%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

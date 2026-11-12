@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClientDesk Case Study - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/clientdesk.html" />
+    <meta name="description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="ClientDesk Case Study - Mohab Elkholy" />
+    <meta property="og:description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/clientdesk/thumbnail.jpg" />
+    <meta property="og:image:alt" content="ClientDesk Case Study - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/clientdesk.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ClientDesk Case Study - Mohab Elkholy" />
+    <meta name="twitter:description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/clientdesk/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>ClientDesk — <span class="gradient-text">Arabic licence administration for two products</span></h1>
+          <p class="project-hero-desc">An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL dashboard — 6-digit keys, plan limits, expiry dates and payment progress — on Next.js 16, Supabase and a token-driven Tailwind 4 design system.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Next.js 16</span>
+            <span class="case-study-tag">React 19</span>
+            <span class="case-study-tag">Supabase</span>
+            <span class="case-study-tag">Supabase Auth</span>
+            <span class="case-study-tag">Tailwind CSS 4</span>
+            <span class="case-study-tag">Arabic RTL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>ClientDesk is the back office for a small software business that sells two products: Sanad, licensed per school on a plan with student, teacher and group limits, and Mansa, licensed per site with a payment schedule. The console gives one Arabic operator a single place to issue keys, see which licences are still active, and know exactly when the next renewal is due.</p>
+        <p>The interface is built for daily, repetitive work rather than for a demo: a dense licence table with status pills and payment counters, a plans screen that makes seat limits and pricing comparable at a glance, and a dashboard grouped by product. Everything is right-to-left, dates read in Arabic, and the whole visual layer runs on a small set of semantic tokens so the green primary, six- and eight-pixel radii and Almarai typography stay consistent across every screen.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>Licence records live in spreadsheets</strong> — Keys, plans, renewal dates and payment counts end up spread across sheets and chat messages, so answering &quot;is this school still active?&quot; means searching three files and hoping the last editor was right.</li>
+          <li><strong>Hand-typed 6-digit keys collide</strong> — Issuing a short numeric key by hand invites duplicates and typos. A collision discovered after the customer activates is a support incident, not a five-second fix.</li>
+          <li><strong>Plan limits are invisible at issue time</strong> — A licence is only as useful as the seats behind it, but the student, teacher and group limits live in plan documentation. The person issuing a key has no way to tell an operator why a 500-student school was given a 1,000-student plan.</li>
+          <li><strong>Expiry is discovered by the customer</strong> — A licence quietly lapses, the school calls support, and the renewal conversation starts with an apology instead of a reminder.</li>
+          <li><strong>Two products, two different record shapes</strong> — Sanad licences point at a plan and an expiry date; Mansa licences carry a site URL, an activation state and a payment schedule. Treating them as one table forces empty columns; treating them as two apps means two logins.</li>
+          <li><strong>Arabic operators trapped in English tools</strong> — Generic admin templates are left-aligned and English-first. Arabic labels wrap into Latin layouts, numbers flip in the wrong direction, and every screen needs fixing twice.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>One Postgres-backed registry</strong> — Licences, plans and Mansa records live in Supabase tables that the console reads directly in server components. The licences screen joins plans so every row shows its plan name, expiry and payment progress together instead of across three sources.</li>
+          <li><strong>Keys generated by the database</strong> — A BEFORE INSERT trigger loops until it produces a 6-digit code that does not exist yet, so uniqueness is guaranteed by the same transaction that writes the row. The console prints codes in monospace with an explicit LTR direction so 4 and 7 are unambiguous.</li>
+          <li><strong>Plans as a comparable grid</strong> — Each plan card shows its annual price, its student, teacher and group limits as a labelled list, and how many licences are currently active on it — enough context to pick the right tier while talking to a customer.</li>
+          <li><strong>Status derived, not stored twice</strong> — A Sanad licence is active only while its flag is on and its expiry is in the future; a Mansa licence is active only while is_active is true and active_until has not passed. Both are resolved at render time and shown as one green or red pill next to an Arabic date.</li>
+          <li><strong>Two products behind one shell</strong> — A single sidebar groups Sanad (plans, licences) and Mansa (licences) as labelled sections with their own routes, active-state highlighting and one shared sign-out. The operator learns one layout and works both products from it.</li>
+          <li><strong>RTL as the default, not a translation</strong> — The document is dir=&quot;rtl&quot; with logical spacing and border sides, Almarai for Arabic copy and Geist for Latin data. Dates use the ar-SA locale, while codes, payments and prices keep Latin digits so they can be read over the phone.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Licence registry table</h4>
+            <p>Every Sanad licence appears with its 6-digit code, customer, plan, expiry date, payment progress and status, ordered by newest first and rendered from a single joined query.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Derived status pills</h4>
+            <p>Active and expired states come from the record itself — flag plus expiry for Sanad, activation window for Mansa — and are displayed as compact green or red pills rather than booleans an operator has to interpret.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Payment progress per licence</h4>
+            <p>Mansa's remaining_payments and payments_done counters are shown as &quot;remaining / done&quot; pairs so a renewal conversation starts with numbers instead of a search.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Plans grid with limits</h4>
+            <p>Six plan tiers across both products, each with an annual price in SAR, a students/teachers/groups breakdown and an active-licence count, sized to compare three tiers on one screen.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Create and edit routes for every entity</h4>
+            <p>Licences, plans and Mansa records each have new and edit screens built from shared form components, with a plan selector, a date input and an active toggle that mirror the database fields.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Authenticated dashboard</h4>
+            <p>Email and password sign-in through Supabase Auth, cookie sessions refreshed by middleware, and a proxy guard that sends unauthenticated visitors away from /dashboard and signed-in visitors straight to it.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Inline feedback, no dead buttons</h4>
+            <p>Forms submit through Server Actions wired to useActionState, with pending labels, disabled submits and toast confirmations or errors — so an operator always knows whether a save is running, done or rejected.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Token-driven design system</h4>
+            <p>Semantic tokens for colour, spacing and type are imported into the Tailwind 4 stylesheet and consumed as utilities, with Card and Button primitives handling the 8px card radius, 6px control radius and green hierarchy in one place.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Product-grouped navigation</h4>
+            <p>The landing dashboard, the sidebar and the page headers all group work by product, with active states driven by the current path so the operator always knows which product's records are on screen.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Next.js 16.2 App Router</span>
+          <span class="tech-item">React 19.2</span>
+          <span class="tech-item">Tailwind CSS 4</span>
+          <span class="tech-item">react-hot-toast</span>
+        </div>
+
+        <h3>Backend &amp; Data</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Supabase Postgres</span>
+          <span class="tech-item">Supabase Auth (@supabase/ssr)</span>
+          <span class="tech-item">Server Actions</span>
+          <span class="tech-item">PL/pgSQL trigger</span>
+        </div>
+
+        <h3>Design System</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Semantic CSS tokens</span>
+          <span class="tech-item">Card / Button primitives</span>
+          <span class="tech-item">Almarai + Geist</span>
+          <span class="tech-item">RTL logical properties</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>Tokens first, utilities second:</strong> Colour, spacing and typography live in design-system/tokens/*.css and are imported into the single Tailwind 4 entry stylesheet. Components reference the variables directly — bg-(--color-surface), border-(--color-border) — so a token change reaches every screen without a rebuild of the component layer.</li>
+          <li><strong>Reads in server components:</strong> List pages are async server components that query Supabase per request and are marked force-dynamic, so the operator never sees a stale licence count. There is no client-side fetching on the read path at all.</li>
+          <li><strong>Auth at the edge, checks in the page:</strong> A proxy with a matcher that skips static assets refreshes the Supabase session cookie and redirects unauthenticated /dashboard traffic to the login page, while the dashboard itself re-reads the user before rendering. Authentication is enforced in two places, and neither one is the browser.</li>
+          <li><strong>Two data models, one shell:</strong> Sanad keeps plans and licences in related tables; Mansa keeps a flat mansa_licenses table with a site URL and payment counters. The console keeps both models intact and unifies them at the presentation layer, which avoids a lossy migration just to make the sidebar tidy.</li>
+          <li><strong>Database-enforced identity:</strong> Row Level Security is enabled on licence tables, and Mansa codes are produced by a BEFORE INSERT trigger that retries until the 6-digit value is free. Key uniqueness is a property of the database, not of a form validation rule.</li>
+          <li><strong>Client islands only where they earn it:</strong> Only forms, the sidebar's active-link logic and the toast provider are client components. Everything else stays server-rendered, which keeps the bundle small and means the table and the plans grid ship no state of their own.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Modelling two products without flattening them</strong> → Sanad and Mansa disagree on almost every field, so a shared table would have been mostly nulls. Keeping separate tables and composing them in the UI made the sidebar and headers identical while leaving each product free to evolve — the trade-off is that status logic is resolved per product at render time.</li>
+          <li><strong>Making 6-digit keys safe to type</strong> → Short numeric keys are the product's identity and also its weak point. Uniqueness moved into a trigger with a retry loop, and the UI enforces direction and tabular figures so an operator reading a code to a customer cannot confuse 4 with 7 or reverse the digits in an RTL paragraph.</li>
+          <li><strong>Guard routes without a redirect loop</strong> → The login screen lives at the root while the console lives under /dashboard, so the proxy has to answer three questions in one pass: is there a session, is this a protected path, and is this a static asset that must never be redirected. Scoping the redirect to /dashboard and excluding asset extensions from the matcher kept sign-in, sign-out and deep links working.</li>
+          <li><strong>An Arabic UI with Latin payloads</strong> → Licence codes, plan names, site URLs and payment counts are Latin fragments inside an RTL page. The fix is per-field direction: dir=&quot;ltr&quot; and monospace for codes and URLs, tabular numerals for money and counters, and Almarai for the Arabic labels around them — so bidi never reorders the data itself.</li>
+          <li><strong>Green that stays legible</strong> → A single brand green is fine for buttons and fills, but not for text on white. The palette therefore uses primary-500 for surfaces and primary-700 on primary-100 for active navigation, and success/error tokens for status pills, which keeps contrast acceptable without adding a second brand colour.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/clientdesk/licenses.webp" alt="ClientDesk licences table in Arabic with 6-digit codes, plan names, Arabic expiry dates, payment counters and status pills" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/clientdesk/plans.webp" alt="ClientDesk plans grid showing Sanad and Mansa tiers with annual prices in SAR, seat limits and active licence counts" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Wire the create and update Server Actions to Postgres — they are scaffolded today and currently log their payloads.</li>
+          <li>Renewal reminders and an expiry calendar, driven by the same dates the table already shows.</li>
+          <li>Search, filters and pagination for the licence table once the registry passes a few hundred rows.</li>
+          <li>A per-customer view that groups Sanad and Mansa licences under one school or training centre.</li>
+          <li>CSV export of licences and payment status for the accountant, plus a small audit trail of who changed what.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=ClientDesk%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

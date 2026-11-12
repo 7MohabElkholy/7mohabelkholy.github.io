@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recall — Offline Android Link Library - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/recall.html" />
+    <meta name="description" content="Recall is an Android app that saves every link you don't want to lose, organises it by platform and your own categories, and makes it findable offline. It…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="Recall — Offline Android Link Library - Mohab Elkholy" />
+    <meta property="og:description" content="Recall is an Android app that saves every link you don't want to lose, organises it by platform and your own categories, and makes it findable offline. It…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/recall/thumbnail.jpg" />
+    <meta property="og:image:alt" content="Recall — Offline Android Link Library - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/recall.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Recall — Offline Android Link Library - Mohab Elkholy" />
+    <meta name="twitter:description" content="Recall is an Android app that saves every link you don't want to lose, organises it by platform and your own categories, and makes it findable offline. It…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/recall/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>Recall — <span class="gradient-text">Private, offline link library for Android — with on-device hybrid search</span></h1>
+          <p class="project-hero-desc">Recall is an Android app that saves every link you don't want to lose, organises it by platform and your own categories, and makes it findable offline. It downloads and transcribes the media itself, then ranks results with SQLite FTS5 fused to on-device semantic embeddings.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">React Native</span>
+            <span class="case-study-tag">Expo SDK 54</span>
+            <span class="case-study-tag">TypeScript</span>
+            <span class="case-study-tag">expo-sqlite</span>
+            <span class="case-study-tag">Kotlin / yt-dlp</span>
+            <span class="case-study-tag">Groq whisper-large-v3</span>
+            <span class="case-study-tag">Reanimated 4</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>Recall is a private, offline-first link library for Android, built with React Native 0.81.5 on Expo SDK 54. It exists for the moment you think &quot;where did I see that video about caching?&quot; and the honest answer would be &quot;somewhere in a chat with myself&quot;. Every saved link is detected by platform, filed into exactly one category you own, and stored in a local SQLite database that never leaves the phone. There is no account, no server and no sync queue — the app works in airplane mode.</p>
+        <p>What makes it more than bookmarks is what happens after the save: a bundled Kotlin module drives yt-dlp and FFmpeg to pull the audio for eligible links, Groq's whisper-large-v3 turns it into a transcript, and both the transcript and your &quot;why I saved it&quot; note are chunked and embedded on-device. Search is then a hybrid of SQLite FTS5 BM25 ranking and cosine MaxSim over 384-dimension vectors, fused with Reciprocal Rank Fusion. It is a solo build end to end — TypeScript UI, a native Android bridge, a glass light/dark theme, and full English/Arabic RTL.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>Links scatter the moment you save them</strong> — A tutorial lands in a browser bookmark, a reel travels through a self-chat, a tweet becomes a screenshot. By the time you need one, you remember the content but not the container, and none of those containers can search each other.</li>
+          <li><strong>A saved URL forgets why it mattered</strong> — Six months later a bare link tells you nothing. Without the reason it was kept — &quot;the caching episode I rewatch before interviews&quot; — a library of 128 items is just a longer list of unknowns.</li>
+          <li><strong>Keyword search misses how people actually remember</strong> — You remember &quot;the talk about springs for sheets&quot;, not the exact title. Substring matching over description and URL returns nothing, because the words you typed never appear in the row you meant.</li>
+          <li><strong>Cloud bookmark tools ask you to upload your reading life</strong> — Most read-later and bookmark services require an account and ship every private link to a server. For notes-to-self, half-finished ideas and client references, that is a bad trade — and it breaks the moment you are offline.</li>
+          <li><strong>Saved videos still cost you a rewatch</strong> — The value of a 40-minute talk is a handful of sentences inside it. To get them you had to sit through the video again, or scrub the timeline guessing where the useful part was.</li>
+          <li><strong>Capture friction kills the habit</strong> — Copy link, switch app, tap new, paste, pick platform, pick category, write a note. Every extra step loses saves, and a library only works if saving is faster than forgetting.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>One library, one database, one category per recall</strong> — Home and Recalls read from a single SQLite file. Platform is detected on save across YouTube, Instagram, TikTok, Facebook, Twitter/X, Threads and the open web, and every recall belongs to exactly one category, so nothing can silently fall between two lists.</li>
+          <li><strong>The note is a first-class field</strong> — Saving requires a one-or-two-line description of why it is worth keeping. That note is rendered on the flagged carousel, in list rows, in the item sheet — and it is what the search index embeds first.</li>
+          <li><strong>Hybrid search: FTS5 BM25 + semantic MaxSim, fused</strong> — A query runs twice: SQLite FTS5 returns BM25 ranks, and a 384-dimension embedding is compared against every stored chunk with cosine similarity, keeping each recall's best chunk (MaxSim 1:N). The two rankings are merged with weighted Reciprocal Rank Fusion (k=60, W_SEM 0.70, W_FTS 0.30).</li>
+          <li><strong>Everything stays on the device</strong> — expo-sqlite holds recalls, transcripts, embeddings and the download queue; embeddings are computed by a bundled ONNX provider with a deterministic hash fallback. The only outbound requests are the optional yt-dlp fetch and the Groq transcription call, both made with a key kept in expo-secure-store.</li>
+          <li><strong>Audio is fetched and transcribed automatically</strong> — When you save an eligible link, a serial queue downloads a 64 kbps mono audio track with yt-dlp/FFmpeg, checks it against Groq's 25 MB cap, transcribes it with whisper-large-v3, stores the transcript and re-indexes the recall — while the card shows a live &quot;Downloading 68%&quot; / &quot;Transcribing…&quot; badge.</li>
+          <li><strong>Capture from the Android share sheet</strong> — Recall registers as a text share target, so sharing a link from YouTube, Chrome or Instagram opens the create form already filled with the URL. A pending-payload retry handles cold starts where navigation is not ready yet.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Home dashboard</h4>
+            <p>Saved / Flagged / Categories counters, a primary &quot;Save a recall&quot; action, a horizontal card rail of flagged recalls with the category accent on the leading edge, and a category grid with live counts.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Recalls list with filter chips</h4>
+            <p>Every recall in one scrollable list with platform logo, title, why-note, timestamp and an overflow menu (edit, transcript, flag/unflag, delete). Chips filter by All, Flagged or any category; the list groups rows under their category.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Offline hybrid search</h4>
+            <p>A debounced query runs semantic + keyword retrieval and merges them by RRF. Typing a quoted phrase forces exact keyword mode for when you know the wording and want BM25 only.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Auto-download and transcribe</h4>
+            <p>Eligible links (YouTube, Instagram, TikTok, Facebook, X) are queued on save with a persisted job state machine: queued → downloading (with progress) → transcribing → done, plus failed/needs-key states and manual retry.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Transcript handling</h4>
+            <p>The item sheet shows the transcript with its source (auto from link, recording, upload or paste), copy-to-clipboard, expand/collapse, and an indexed pill that confirms the recall is embedded for semantic search.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Smart reminders</h4>
+            <p>Recall schedules nudges at a chosen frequency (about 1, 3 or 5 a day) inside a time window, mixing in category digests roughly 25% of the time and enforcing a 72-hour cooldown per recall so nothing repeats too soon.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Custom categories</h4>
+            <p>Nine categories in the demo library, including the seeded Watch Later, Inspiration and Learning. Each has a name, description, colour and one icon from a curated set, created from a bottom sheet.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Glass UI, light and dark</h4>
+            <p>Theme-aware translucent panels (GlassView in subtle / regular / strong), Reanimated sheet transitions, haptic feedback, and a floating glass tab bar whose active pill slides with a spring.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Arabic RTL and backups</h4>
+            <p>Full English/Arabic localisation through i18next with mirrored layouts and icons, plus JSON export/import of recalls and categories and a reset path in Settings.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>App &amp; Platform</h3>
+        <div class="tech-stack">
+          <span class="tech-item">React Native 0.81.5</span>
+          <span class="tech-item">Expo SDK 54</span>
+          <span class="tech-item">React 19.1</span>
+          <span class="tech-item">TypeScript</span>
+          <span class="tech-item">React Navigation 7</span>
+          <span class="tech-item">Reanimated 4</span>
+          <span class="tech-item">@gorhom/bottom-sheet 5</span>
+        </div>
+
+        <h3>Data &amp; On-device Search</h3>
+        <div class="tech-stack">
+          <span class="tech-item">expo-sqlite (FTS5 + BM25)</span>
+          <span class="tech-item">384-d embeddings (ONNX, hash fallback)</span>
+          <span class="tech-item">Reciprocal Rank Fusion k=60</span>
+          <span class="tech-item">expo-secure-store</span>
+          <span class="tech-item">expo-file-system</span>
+        </div>
+
+        <h3>Android Native &amp; AI</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Kotlin RecallDownloader module</span>
+          <span class="tech-item">youtubedl-android (yt-dlp + FFmpeg, GPL-3.0)</span>
+          <span class="tech-item">Groq whisper-large-v3</span>
+          <span class="tech-item">expo-share-intent</span>
+          <span class="tech-item">expo-notifications + background-fetch</span>
+        </div>
+
+        <h3>Design &amp; Localisation</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Theme tokens in utils/theme.ts</span>
+          <span class="tech-item">Inter type scale</span>
+          <span class="tech-item">Inline Ionicons / lucide-style set</span>
+          <span class="tech-item">i18next (en, ar) + Material 2 bidi helpers</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>One SQLite file is the product:</strong> recalls, categories, embeddings, download_jobs and a recalls_fts virtual table live together in recall.db, opened synchronously with expo-sqlite. SQLite triggers on insert, update and delete keep the FTS5 index in step with the recalls table, so search can never drift from the data.</li>
+          <li><strong>Retrieval runs as two ranked lists, then a merge:</strong> Text is chunked to ~256 tokens with 32 tokens of overlap and embedded into 384-d vectors stored as base64 float32. Semantic ranking keeps each recall's best chunk (MaxSim 1:N) above a 0.60 cosine floor and takes the top 100; FTS5 returns its own top 100 by BM25. Reciprocal Rank Fusion with k=60 and weights 0.70 semantic / 0.30 keyword produces the final top 20.</li>
+          <li><strong>The download queue is a single serial pump:</strong> Only one module talks to the native engine. Jobs persist in download_jobs, MAX_CONCURRENT is 1, and the pump starts the next job when a download completes, restarts on AppState foreground, and resumes timers after a crash — so saving a link never waits on a download.</li>
+          <li><strong>A thin, typed Kotlin bridge:</strong> RecallDownloader exposes initialize / enqueue / cancel / engineVersion / pendingJobsCount plus typed progress, complete and error events. The JS side wraps it in a single typed adapter and hides the whole engine behind isDownloaderAvailable(), which is false on non-Android builds.</li>
+          <li><strong>Layered glass instead of stacked screens:</strong> BottomSheetModalProvider owns the item, downloads and category sheets; the screen underneath is scaled with a Reanimated shared value while a sheet is open. The custom tab bar computes its indicator position from flex endpoints and animates it with a damping-18 / stiffness-220 spring.</li>
+          <li><strong>Bidirectional layout by construction:</strong> Rather than duplicating styles per locale, every direction-sensitive value goes through helpers: rowStyle, textAlignStyle, mirroredIcon, accentBorderStyle, endPaddingStyle. URLs, numbers and timestamps are isolated as LTR inside Arabic text, and only horizontal directional icons are mirrored.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Keeping FTS5 honest through edits</strong> → The keyword index is a separate virtual table, so every recall edit, pin toggle and delete has to update it. Insert/update/delete triggers on recalls write the matching rows into recalls_fts, with an explicit rebuild path used after bulk imports and backups.</li>
+          <li><strong>The cosine loop is the hot path</strong> → Semantic ranking is a synchronous scan over every stored chunk, which gets expensive past a few thousand chunks. The candidate pool is capped by a 0.60 cosine floor, only the best chunk per recall is kept, the result list is limited to the top 100, and the loop yields periodically — with a documented path to move it into a UI worklet.</li>
+          <li><strong>Cold-start share intents arrive before navigation</strong> → Sharing into a killed app fires the intent before the navigation container is ready, and React Navigation silently drops the call. The handler parks the payload in a ref, polls readiness on a timer, de-duplicates by URL + text key, navigates, then resets the native intent so the same link can be shared again.</li>
+          <li><strong>Downloads have to survive process death</strong> → Android can kill the app mid-download. Jobs are written to SQLite before they start, running jobs are marked failed on next launch, and resumeDownloads() re-arms the queue on start and on every foreground — the progress badge in the list is read from that persisted state, not from memory.</li>
+          <li><strong>Groq's 25 MB cap and a missing API key</strong> → Audio is transcoded to 64 kbps mono so a typical talk stays under the upload limit; anything larger fails with a specific reason instead of a silent error. With no key saved, jobs stop in a waiting-for-key state and resume once a key is added in Settings, stored in SecureStore.</li>
+          <li><strong>Reminders that do not become noise</strong> → A naive daily notification turns into wallpaper. Recall spreads pushes across a chosen window, keeps a 72-hour per-recall cooldown history, mixes in category digests for about a quarter of the pushes, and re-registers the schedule from a background task after reboots.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/recall/home.webp" alt="Recall for Android, dark mode home screen: 128 recalls, 14 flagged, 9 categories, a flagged card rail with YouTube and Web recalls, and the glass tab bar with a centre add button" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/recall/list.webp" alt="Recall Recalls screen: search field, All / Flagged / category filter chips, and recalls grouped by category with YouTube, Web, Instagram and TikTok icons, why-notes, timestamps, download and transcript badges, and overflow menus" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Bundle the ONNX embedding model inside the Android binary and retire the hash fallback, so semantic quality is identical on every device and first run needs no backfill.</li>
+          <li>Move the cosine MaxSim scan into a Reanimated UI worklet or a native SQLite extension to keep search under 100 ms past 10,000 chunks.</li>
+          <li>Capture a whole playlist or a saved collection as multiple recalls in one action, with a single download job fanning out to per-item transcripts.</li>
+          <li>Add on-device OCR for shared screenshots so links and captions inside images can be saved into the library.</li>
+          <li>Optional end-to-end encrypted sync between the user's own devices, keyed from a passphrase and never held by a server.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Recall%20Android%20walkthrough" class="btn btn-primary">Request an Android walkthrough</a>
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Recall%20Android%20build" class="btn btn-outline">Ask about the Android build</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

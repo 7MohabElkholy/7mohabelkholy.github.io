@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGhost ETA Case Study - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/nghost.html" />
+    <meta name="description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="NGhost ETA Case Study - Mohab Elkholy" />
+    <meta property="og:description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/nghost/thumbnail.jpg" />
+    <meta property="og:image:alt" content="NGhost ETA Case Study - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/nghost.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NGhost ETA Case Study - Mohab Elkholy" />
+    <meta name="twitter:description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/nghost/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>NGhost ETA — <span class="gradient-text">Egyptian Tax Authority e-invoicing on a Windows Server</span></h1>
+          <p class="project-hero-desc">An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a database-backed submission queue and full status history, built on Next.js 15, Express and SQL Server.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Next.js 15</span>
+            <span class="case-study-tag">React 18</span>
+            <span class="case-study-tag">TypeScript</span>
+            <span class="case-study-tag">Express</span>
+            <span class="case-study-tag">SQL Server</span>
+            <span class="case-study-tag">Prisma</span>
+            <span class="case-study-tag">ETA e-invoicing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>NGhost ETA is the tax layer of an internal accounting system used by an Egyptian company that must submit every B2B invoice and B2C receipt to the Egyptian Tax Authority. Accountants keep working in the invoice screen they already know, while a background pipeline canonicalizes the document, signs it, submits it to ETA and polls until the authority returns VALID, INVALID or FAILED. Admins get a dashboard with connection state and submission KPIs, an invoice list that can be filtered by any ETA status, and a code registry that blocks products whose GS1/EGS code has not been approved yet.</p>
+        <p>The project is built around a hard separation: the internal accounting domain stays authoritative and ETA is treated as an adapter behind the backend. That decision shapes everything else, from the immutable TaxDocument snapshot that stores each serialized payload and its version, to the transactional submission queue that keeps an HTTP request from ever waiting on a tax authority, to the four interchangeable signing modes (mock, soft .p12, cloud HSM, USB PKCS#11 token). The whole stack runs on a single Windows Server with SQL Server, and nothing in the browser ever sees an ETA credential.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>The accounting record and the ETA payload drift apart</strong> — An invoice that is legal internally is not automatically a valid ETA document. Rebuilding the payload on every submit meant a corrected line item could silently change the document that had already been accepted by the authority.</li>
+          <li><strong>ETA latency and outages broke the submit button</strong> — Submitting inside the HTTP request tied the UI to the tax authority. A slow gateway or a maintenance window left accountants staring at a spinner, and a page refresh lost the attempt entirely.</li>
+          <li><strong>Signing needs hardware a development machine does not have</strong> — Production requires a CAdES-BES signature from an eSeal, either through a cloud HSM or a USB token. Neither exists on a laptop, so development either stalled or, worse, started faking signatures that looked real.</li>
+          <li><strong>VAT arithmetic has to match ETA exactly</strong> — ETA validates totals and taxes against the document payload. Floating point rounding, or trusting a number computed in the browser, produces documents that are rejected after submission for a fraction of a piastre.</li>
+          <li><strong>One wrong credential can reach production</strong> — The same console talks to preprod during development and to production for real invoices. A copied environment file, or a plaintext client secret, turns a routine test into a compliance incident.</li>
+          <li><strong>A rejected document is undebuggable after the fact</strong> — ETA answers with a status and a validation body, not with an explanation for the accountant. Without the raw response and a history of every transition, support can only guess why a document went INVALID.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>TaxDocument as an immutable adapter payload</strong> — Internal invoices stay the source of truth. Each submission stores a TaxDocument with the serialized payload, its type (B2B/B2C) and version (1.0/1.2), built by dedicated EInvoice and EReceipt builders, so regenerating or resubmitting never mutates the accounting record.</li>
+          <li><strong>A database-backed submission queue</strong> — Creating a TaxDocument and a TaxSubmissionJob happens in one transaction and the API returns immediately. An in-process worker canonicalizes, signs, submits and polls, updating attempts and nextAttemptAt on transient failures.</li>
+          <li><strong>One signer interface, four implementations</strong> — Signing sits behind a single signDocument boundary with a mock signer for local work, a soft .p12 scaffold for preprod, a cloud HSM REST adapter and a legacy PKCS#11 USB adapter, so the pipeline above it never knows which eSeal produced the signature.</li>
+          <li><strong>decimal(18,5) end to end</strong> — Financial columns use decimal(18,5) in SQL Server and decimal.js with HALF_UP rounding in Node. Totals are computed by the backend tax service, and the frontend preview is explicitly non-authoritative.</li>
+          <li><strong>Environment guardrails plus encrypted secrets</strong> — Preprod is the default environment and production is blocked unless ALLOW_PRODUCTION is set. Client secrets are encrypted with AES-256-GCM, never returned by the API, and the current environment is printed in the topbar next to a PreProd and Mock badge.</li>
+          <li><strong>Raw responses and status history per document</strong> — Every submission keeps the raw ETA response and an EtaStatusHistory row for each transition, alongside an AuditLog for writes, so a rejection can be traced back to the payload, the signature and the exact validation message.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>B2B eInvoices (ETA Invoice v1.0)</h4>
+            <p>Buyer and seller data, line items, taxes and totals are validated before submission, then sent through the EInvoice builder to the documents submission endpoint.</p>
+          </div>
+          <div class="feature-card">
+            <h4>B2C eReceipts (ETA Receipt v1.2)</h4>
+            <p>POS sales are submitted as receipts, including the rolling previousUUID chain that keeps each receipt linked to the one before it.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Submission queue with retries and polling</h4>
+            <p>A worker drives every document from queued to SUBMITTED and then polls for validation, with attempt tracking, scheduled retries and a startup sweep that recovers orphaned jobs.</p>
+          </div>
+          <div class="feature-card">
+            <h4>ETA code management</h4>
+            <p>Published GS1/EGS codes can be searched, EGS requests are submitted from the console, and invoices cannot be issued for a product whose code is not APPROVED.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Invoice workspace with authoritative totals</h4>
+            <p>Customers, products, line items and taxes are edited in one screen; totals come from the backend tax service and the invoice moves from DRAFT to submitted in a single action.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Operations dashboard</h4>
+            <p>An ETA connection card plus eight KPIs: total invoices, B2B, B2C, valid, invalid, pending, pending EGS codes and today's sales in EGP.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Status-filtered invoice list</h4>
+            <p>Every document type and status is visible in one table with the ETA UUID, truncated for scanning, and a filter for DRAFT, QUEUED, SUBMITTED, VALID and INVALID.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Roles and audit trail</h4>
+            <p>ADMIN, ACCOUNTANT and EMPLOYEE roles gate the console, and every write is recorded in an AuditLog for review.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Preprod and mock guardrails</h4>
+            <p>Mock mode is on by default for local work, with a deterministic VALID after three seconds and a previewable INVALID path, and the environment is always visible in the shell.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Next.js 15 (App Router)</span>
+          <span class="tech-item">React 18</span>
+          <span class="tech-item">TypeScript</span>
+          <span class="tech-item">Tailwind CSS 3</span>
+          <span class="tech-item">Radix UI / shadcn</span>
+        </div>
+
+        <h3>Backend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Node.js</span>
+          <span class="tech-item">Express 4</span>
+          <span class="tech-item">Zod validation</span>
+          <span class="tech-item">JWT + bcrypt</span>
+          <span class="tech-item">Helmet + rate limiting</span>
+          <span class="tech-item">decimal.js</span>
+        </div>
+
+        <h3>Data</h3>
+        <div class="tech-stack">
+          <span class="tech-item">SQL Server</span>
+          <span class="tech-item">Prisma 5</span>
+          <span class="tech-item">decimal(18,5) money columns</span>
+          <span class="tech-item">Prisma migrations</span>
+        </div>
+
+        <h3>ETA and signing</h3>
+        <div class="tech-stack">
+          <span class="tech-item">OAuth2 client credentials</span>
+          <span class="tech-item">Invoice v1.0</span>
+          <span class="tech-item">Receipt v1.2</span>
+          <span class="tech-item">CAdES-BES</span>
+          <span class="tech-item">Cloud HSM REST</span>
+          <span class="tech-item">PKCS#11 USB sealer</span>
+          <span class="tech-item">Mock signer</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>Domain first, ETA last:</strong> Customer, Product, Invoice, InvoiceItem and InvoiceTax form the authoritative internal domain. TaxDocument stores the serialized ETA payload and version, and the builder layer translates the internal invoice into the B2B or B2C shape, so the tax authority never owns the accounting data.</li>
+          <li><strong>Transaction-scoped queue:</strong> POST /invoices/:id/submit creates the TaxDocument and its TaxSubmissionJob in the same transaction and returns immediately. The worker then runs canonicalize, sign, submit and poll, so no HTTP request waits for ETA and every attempt is durable.</li>
+          <li><strong>Canonicalization before signing:</strong> Documents are canonicalized to ETA's serialization approach before the hash is computed, so the signature ETA verifies is built over exactly the payload it receives, rather than over a JSON.stringify that happens to look similar.</li>
+          <li><strong>Isolated ETA client:</strong> The eta module owns OAuth2 client credentials with a one-hour token cache, Basic authentication for B2B, POS headers for B2C, code search and document builders. ETA hosts are only reachable from the backend, never from the browser.</li>
+          <li><strong>Two environments, one codebase:</strong> ETA_ENVIRONMENT defaults to preprod, hosts come from ETA_ID_HOST and ETA_API_BASE, and production is refused without an explicit ALLOW_PRODUCTION flag. Separate env examples keep preprod and production credentials apart.</li>
+          <li><strong>Single Windows Server deployment:</strong> The Next.js console, the Express API and SQL Server run on one host with outbound access to the ETA identity and API endpoints, plus a cloud HSM subscription or a USB eSeal. Next rewrites /api to the backend so there is no CORS surface in the browser.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Making the mock behave like ETA</strong> → The mock provider returns deterministic VALID after three seconds and a deterministic 10 percent INVALID, which made it possible to build the status filters, the retry path and the dashboards without ever holding a taxpayer credential.</li>
+          <li><strong>Retrying without looping forever</strong> → Transient failures increment attempts and set nextAttemptAt, while permanent signing or EGS errors stop the job immediately with the reason attached, so a broken certificate cannot flood the queue.</li>
+          <li><strong>Recovering jobs after a restart</strong> → An in-process worker has no broker to redeliver its work. A startup sweep requeues anything left in queued or processing, so a server restart does not strand a submitted document.</li>
+          <li><strong>Never inventing a signature</strong> → Turning the mock off without a working signer throws with guidance instead of producing a plausible-looking payload. Production B2B requires a real CAdES-BES signature from the cloud HSM or the USB token.</li>
+          <li><strong>Money that has to match ETA's arithmetic</strong> → All financial values are decimal(18,5) with HALF_UP rounding at five decimal places, and the tax service is the only place totals are computed, which removed the last class of rounding rejections.</li>
+          <li><strong>Keeping secrets server-side</strong> → ETA client secrets are encrypted with AES-256-GCM before they reach the database, the configuration endpoints never echo them back, and the frontend bundle contains no ETA credentials at all.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/nghost/dashboard.webp" alt="NGhost ETA dashboard with the ETA connection card and eight submission KPIs" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/nghost/invoices.webp" alt="Invoice list filtered by ETA submission status with document UUIDs and totals" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Complete the real CAdES-BES packaging for the preprod soft certificate</li>
+          <li>Bulk import and reconciliation for migrating an existing invoice history</li>
+          <li>Alerting for repeated INVALID documents and stale EGS codes</li>
+          <li>Certificate and HSM rotation checks plus deployment health probes</li>
+          <li>Additional ETA document types such as credit and debit notes</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=NGhost%20ETA%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+        <a href="mailto:7mohabelkholy@gmail.com?subject=NGhost%20ETA%20integration" class="btn btn-outline">Ask about the ETA integration</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

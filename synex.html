@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synex - Modular Desktop ERP - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/synex.html" />
+    <meta name="description" content="A native Windows ERP built with Tauri v2, Rust, SQLite and React 19. Synex treats a business type as a curated set of installable feature packs rather than…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="Synex - Modular Desktop ERP - Mohab Elkholy" />
+    <meta property="og:description" content="A native Windows ERP built with Tauri v2, Rust, SQLite and React 19. Synex treats a business type as a curated set of installable feature packs rather than…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/synex/thumbnail.jpg" />
+    <meta property="og:image:alt" content="Synex - Modular Desktop ERP - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/synex.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Synex - Modular Desktop ERP - Mohab Elkholy" />
+    <meta name="twitter:description" content="A native Windows ERP built with Tauri v2, Rust, SQLite and React 19. Synex treats a business type as a curated set of installable feature packs rather than…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/synex/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>Synex — <span class="gradient-text">An ERP assembled from installable feature packs</span></h1>
+          <p class="project-hero-desc">A native Windows ERP built with Tauri v2, Rust, SQLite and React 19. Synex treats a business type as a curated set of installable feature packs rather than a separate build, with a point of sale, inventory, purchasing, finance and reporting running from one local database.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Tauri v2</span>
+            <span class="case-study-tag">React 19</span>
+            <span class="case-study-tag">TypeScript</span>
+            <span class="case-study-tag">Rust</span>
+            <span class="case-study-tag">SQLite</span>
+            <span class="case-study-tag">Ant Design</span>
+            <span class="case-study-tag">Arabic RTL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>Synex is a native Windows ERP for small and mid-sized businesses. Instead of one fixed feature set, an installation is assembled from feature packs: point of sale, inventory, purchasing, finance and reporting, each with its own Rust commands, database migrations and screens. A pharmacy installs batch and expiry tracking, an electronics shop adds serial numbers and warranty history, and a supermarket turns on barcode-first till work without carrying the rest.</p>
+        <p>The application runs entirely on the machine: a Tauri v2 shell hosts a React 19 interface over a Rust backend and a bundled SQLite database, so a shop keeps selling and receiving goods when the connection drops. The v1 surface already spans ten business domains, 288 Tauri commands and 65 page components, and the current work is migrating that surface onto the pack architecture without breaking existing installations.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>One fixed ERP never fits</strong> — A pharmacy, a supermarket and an electronics shop need different stock rules. Shipping every module to every shop means owners pay for screens they never open and still bend their process to the software.</li>
+          <li><strong>Separate builds drift apart</strong> — Forking a codebase per vertical multiplies bugs: a tax fix or a printing change has to be repeated in every copy, and installations slowly diverge from one another.</li>
+          <li><strong>A till that needs the internet</strong> — Web-based point of sale stops when the connection or the router fails. A shop cannot queue customers while a page reloads, and cash sessions must survive a crash.</li>
+          <li><strong>Schema changes break installed shops</strong> — If every module ships into one shared schema, enabling a pack later can collide with columns and data that already exist. Upgrades become risky migrations on a live database.</li>
+          <li><strong>Arabic is treated as a translation</strong> — ERP screens are dense with tables, numeric inputs, receipts and mixed Arabic and Latin product names. Flipping a stylesheet is not enough to make that usable.</li>
+          <li><strong>Module dependencies are implicit</strong> — Point of sale needs stock movements, and stock needs product records. Without a declared dependency graph, a pack can be enabled while the capability it relies on is missing.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>Feature packs over forks</strong> — A vertical is a curated set of packs, not a separate codebase. Each pack owns its Rust commands, migrations and React UI, so a fix lands once and every installation that enables it receives the same code.</li>
+          <li><strong>Declared capabilities</strong> — Packs declare what they provide and require, and the installer resolves that graph before enabling anything. The POS pack depends on stock.management rather than on a specific inventory implementation.</li>
+          <li><strong>Local-first by design</strong> — The bundled SQLite database and the Rust backend live on the machine. Browsing, ringing up a sale and closing a cash session never wait on a server round trip.</li>
+          <li><strong>Migrations owned by each pack</strong> — The kernel applies pack migrations in dependency order and refuses to enable a pack whose prerequisites are missing, so the database is a composition of installed modules instead of one fixed schema.</li>
+          <li><strong>An RTL-native dense interface</strong> — The shell, tables, forms and receipts are laid out for Arabic first, with Ant Design compact tokens, Arabic labels and Latin product names isolated so barcodes, SKUs and prices stay aligned.</li>
+          <li><strong>One shell for every module</strong> — Routes, menus and command wiring are generated from pack registries. A new module appears in the sidebar, breadcrumbs and command palette without editing the core navigation.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Point of sale</h4>
+            <p>A session-based till with a product picker, quantity and discount handling, customer selection, cash tender and change calculation, all grouped under a numbered cash session.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Cash session control</h4>
+            <p>Opening and closing a till is an explicit session with an opening float, tendered totals and a closing count, so end-of-day reconciliation is a record rather than a guess.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Inventory and stock movement</h4>
+            <p>Products, units, stock levels and adjustments live in their own domain, and every sale writes a movement that inventory and reporting can read.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Purchasing and suppliers</h4>
+            <p>Purchase orders and receiving sit in the same local database, so incoming stock updates availability before the next sale is rung up.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Finance and reporting</h4>
+            <p>A compact dashboard summarises products, sales for the day, low-stock items and net cash, with deeper reports per domain rather than one generic chart screen.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Installable modules</h4>
+            <p>An installer resolves pack capabilities, applies migrations and enables the feature set a business actually needs, including vertical templates such as pharmacy or retail.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Bilingual interface</h4>
+            <p>Arabic and English run from the same translation keys, with the interface direction, dates and number formatting switched per locale and per screen where needed.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Desktop shell</h4>
+            <p>A custom title bar, sidebar, breadcrumbs and status bar frame the modules, with the SQLite connection and licence state visible in the status strip.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Licensing and updates</h4>
+            <p>The platform layer owns licence validation and the updater, so a pack can be enabled or a release installed without the shop reinstalling the application.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">React 19</span>
+          <span class="tech-item">TypeScript</span>
+          <span class="tech-item">Vite 7</span>
+          <span class="tech-item">Ant Design 6</span>
+          <span class="tech-item">React Router</span>
+          <span class="tech-item">i18next</span>
+          <span class="tech-item">TanStack Query</span>
+        </div>
+
+        <h3>Desktop &amp; Backend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Tauri v2</span>
+          <span class="tech-item">Rust 2021</span>
+          <span class="tech-item">rusqlite (bundled SQLite)</span>
+          <span class="tech-item">serde</span>
+          <span class="tech-item">thiserror</span>
+          <span class="tech-item">bcrypt</span>
+        </div>
+
+        <h3>Design &amp; Localization</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Ant Design compact tokens</span>
+          <span class="tech-item">Noto Sans Arabic + system UI</span>
+          <span class="tech-item">Arabic / English</span>
+          <span class="tech-item">RTL and LTR layouts</span>
+        </div>
+
+        <h3>Architecture</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Domain and feature-pack registries</span>
+          <span class="tech-item">Per-pack migrations</span>
+          <span class="tech-item">Capability dependency graph</span>
+          <span class="tech-item">Command registry and event bus</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>Four layers, one kernel:</strong> The platform layer owns the Tauri shell, SQLite connection, migrations, command registry, event bus and licensing. Domains sit above it, feature packs above domains, and vertical templates are curated sets of packs.</li>
+          <li><strong>Pack-owned migrations:</strong> Each pack ships its own migrations. The kernel applies them in dependency order and refuses to enable a pack whose required capabilities are absent, which keeps independently installed modules from corrupting each other.</li>
+          <li><strong>Capability resolution:</strong> Packs declare the capabilities they provide and require. Installing POS pulls stock.management and its dependencies, so the installer can reject an incomplete graph before any schema change runs.</li>
+          <li><strong>Generated navigation:</strong> Menus, routes and command wiring are derived from pack registries at runtime. Enabling a pack makes its screens and sidebar entries appear without edits to the core shell.</li>
+          <li><strong>Local database, typed commands:</strong> The React UI speaks to Rust through typed Tauri commands rather than raw SQL. Every domain exposes explicit operations, which keeps the frontend decoupled from the SQLite schema.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Keeping the database composable</strong> → Independent packs cannot share a single fixed schema. Migrations are versioned per pack and applied in dependency order, so an installation with different enabled modules still converges on a consistent database.</li>
+          <li><strong>A till that survives interruption</strong> → Sales belong to a numbered cash session that records the opening float and tender. Closing the session reconciles the count against recorded sales, and an interrupted session is still recoverable rather than an orphaned cart.</li>
+          <li><strong>Dense Arabic tables</strong> → Product names mix Arabic and Latin, prices carry decimals and tables are narrow. Latin names and SKUs get isolated direction with tabular numerals, while labels and columns follow the RTL grid instead of being mirrored with left and right offsets.</li>
+          <li><strong>Migrating v1 without breaking shops</strong> → The v1 platform already covers ten domains and 288 commands. Moving that surface onto the v2 pack architecture means running both models during the transition and preserving existing installations, not asking shops to start over.</li>
+          <li><strong>Two locales, one component tree</strong> → i18next keys, Ant Design's direction setting and the shell's own layout direction have to agree. Language changes re-render the whole interface, including the custom title bar and status strip, without leaving stale strings or flipped icons.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/synex/pos.webp" alt="Synex point of sale with an open cash session, product picker, cart, customer selection and cash tender summary" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/synex/dashboard.webp" alt="Synex reporting dashboard with product, daily sales, low-stock and net cash cards inside the desktop shell" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Finish the v2 migration and publish a pack SDK for third-party modules.</li>
+          <li>A multi-terminal mode with a shared local server for shops with more than one till.</li>
+          <li>Purchase-to-payment flow with supplier statements and returns.</li>
+          <li>Vertical starter packs for pharmacy, electronics and grocery, each a curated pack set.</li>
+          <li>Optional cloud sync for reporting and backups without making the till depend on it.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=Synex%20ERP%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

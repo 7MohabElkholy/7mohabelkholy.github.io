@@ -276,6 +276,23 @@ footer { border-top: 1px solid var(--border-color); padding: 2rem 0; }
 .project-hero-info {
   max-width: 720px;
 }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+html.dark-theme .badge {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+}
 .project-hero-info .badge {
   margin-bottom: 1.2rem;
 }

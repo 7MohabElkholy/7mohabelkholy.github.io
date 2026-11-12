@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReachDesk Case Study - Mohab Elkholy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/reachdesk.html" />
+    <meta name="description" content="An Electron desktop CRM that turns a WhatsApp Web session into a working sales desk: a realtime inbox, broadcast runs, tasks and calendar, plus Groq-powered…" />
+    <meta name="author" content="Mohab Elkholy" />
+
+    <meta property="og:title" content="ReachDesk Case Study - Mohab Elkholy" />
+    <meta property="og:description" content="An Electron desktop CRM that turns a WhatsApp Web session into a working sales desk: a realtime inbox, broadcast runs, tasks and calendar, plus Groq-powered…" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/reachdesk/thumbnail.jpg" />
+    <meta property="og:image:alt" content="ReachDesk Case Study - Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/reachdesk.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ReachDesk Case Study - Mohab Elkholy" />
+    <meta name="twitter:description" content="An Electron desktop CRM that turns a WhatsApp Web session into a working sales desk: a realtime inbox, broadcast runs, tasks and calendar, plus Groq-powered…" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/reachdesk/thumbnail.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+  </head>
+  <body>
+    <nav class="floating-nav">
+      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
+      <div class="nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#skills">Expertise</a>
+        <a href="./index.html#projects">Work</a>
+        <a href="./index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="mobile-links">
+        <a href="./index.html#home" class="mobile-nav-link">Home</a>
+        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
+        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
+        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
+        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="project-hero-accent"></div>
+      <div class="container">
+        <a href="./index.html#projects" class="project-hero-back">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+        <div class="project-hero-info">
+          <div class="badge">Case Study</div>
+          <h1>ReachDesk — <span class="gradient-text">WhatsApp CRM for sales teams</span></h1>
+          <p class="project-hero-desc">An Electron desktop CRM that turns a WhatsApp Web session into a working sales desk: a realtime inbox, broadcast runs, tasks and calendar, plus Groq-powered Arabic replies, conversation summaries and an AI agent — all cached locally in SQLite.</p>
+          <div class="case-study-tags">
+            <span class="case-study-tag">Electron</span>
+            <span class="case-study-tag">React 19</span>
+            <span class="case-study-tag">MUI 9</span>
+            <span class="case-study-tag">Zustand</span>
+            <span class="case-study-tag">SQLite</span>
+            <span class="case-study-tag">whatsapp-web.js</span>
+            <span class="case-study-tag">Groq AI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-study-content">
+      <div class="case-study-section">
+        <h2>Project Overview</h2>
+        <p>ReachDesk is a desktop CRM built around a WhatsApp Web session. A QR code pairs the app with the user's own number, and from there it exposes a full inbox, a bulk-messaging queue, todo groups and a calendar — then layers Groq-powered sales assistance on top. It is built for small sales teams, resellers and shop owners who already close deals inside WhatsApp but lose the thread across chats, notebooks and spreadsheets.</p>
+        <p>The whole product is local-first. Chats, messages, media, todos and AI summaries are cached in a SQLite database inside the Electron main process, so the inbox opens instantly and still shows the last known conversations when the phone goes offline. Four AI commands run straight from the composer as slash commands, and every one of the ten AI features reads a system prompt the user can edit in the app.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Problem &amp; Solution</h2>
+        <h3>Problems Addressed</h3>
+        <ul>
+          <li><strong>A personal WhatsApp number has no public API</strong> — Sales conversations live on a normal WhatsApp account, but the Business API requires a different number, a verified business and a per-message provider. There is no official way to read or answer those threads from a desktop app.</li>
+          <li><strong>The renderer cannot touch WhatsApp or the disk</strong> — Electron's default integration model would let a React component call Node directly, mixing network automation, a SQLite handle and untrusted message bodies in one process with no security boundary.</li>
+          <li><strong>History vanishes the moment the phone sleeps</strong> — A browser-automation session drops whenever the phone is offline or WhatsApp Web re-syncs. If the chat list only lives in React state, the operator stares at an empty inbox and loses all context until the connection returns.</li>
+          <li><strong>Generic AI replies do not sound like the seller</strong> — Out-of-the-box Arabic replies are polite but flat: the wrong dialect, the wrong level of formality, no pricing habits. Sellers stop using them after the second message because they have to rewrite everything anyway.</li>
+          <li><strong>Manual broadcasting does not scale</strong> — Sending the same offer to dozens of contacts means copy-pasting into one chat at a time, with no progress indicator and no record of who received what — and fast, uniform bursts are exactly what gets a number flagged.</li>
+          <li><strong>Transcripts are not decisions</strong> — A long negotiating thread answers none of the questions a seller actually has: what was agreed, what is blocking the deal, what to send next and at what price.</li>
+        </ul>
+        <h3>Solutions Provided</h3>
+        <ul>
+          <li><strong>QR pairing on a persistent session</strong> — whatsapp-web.js drives a real WhatsApp Web client through Puppeteer, and LocalAuth keeps the paired session on disk so the app reconnects without re-scanning. Connection state is surfaced as disconnected → scanning → authenticated → ready instead of a silent spinner.</li>
+          <li><strong>A typed preload bridge</strong> — The renderer runs with Node integration disabled and talks to the main process through a contextBridge that exposes six narrow APIs — whatsappAPI, groqAPI, promptsAPI, summaryAPI, todoAPI and slashAPI. Every call is an IPC request with a structured { success, ... } result.</li>
+          <li><strong>SQLite as the cache of record</strong> — better-sqlite3 in WAL mode stores chats, messages, media metadata, todos, settings, prompt overrides and summaries. The UI hydrates from that cache first and only then asks the live session for updates, so a dropped connection never blanks the inbox.</li>
+          <li><strong>A writing-style profile per user</strong> — The /extract-writing-style command reads the user's own sent messages and distils tone, dialect and formatting habits into a style profile. /reply and /suggests inject that profile into the prompt, so drafts arrive in the seller's voice rather than in assistant voice.</li>
+          <li><strong>A throttled, auditable broadcast runner</strong> — The broadcast screen multi-selects contacts from a virtualised react-window list, sends with a configurable 3–10 second delay, streams progress back to the renderer and ends with a per-contact result summary. A consent checkbox gates the run before it starts.</li>
+          <li><strong>Structured summaries instead of prose</strong> — The summary prompt requests a fixed JSON shape: overall sentiment, a short recap, immediate next steps, negotiation and pricing strategy, deal roadblocks with fixes, and a conversion play. The result is stored per chat, rendered as sections and can be regenerated after confirmation.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Realtime inbox with delivery states</h4>
+            <p>Chat list with unread counters, search over name and number, and a conversation pane that renders text, images, stickers, video, voice notes, audio and documents, with sent / delivered / read ticks on every outgoing message.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Slash commands in the composer</h4>
+            <p>Typing / opens a filtered command menu: /reply drafts a contextual Arabic answer, /suggests proposes an offer, /agent opens the sales agent for that thread, and /extract-writing-style rebuilds the style profile.</p>
+          </div>
+          <div class="feature-card">
+            <h4>An agent that can write to the workspace</h4>
+            <p>The agent loop runs up to five reasoning iterations over tools that read messages and summaries and create, update or delete todos and calendar events. Thinking steps and tool calls stream into the UI, and the agent's system prompt forces it to confirm details with the operator before writing anything.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Sales summaries per conversation</h4>
+            <p>One click produces a persisted summary card with sentiment, next steps, pricing strategy, roadblocks and a conversion play; the app warns before overwriting an existing summary.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Broadcast runs with progress</h4>
+            <p>Pick contacts from a virtualised multi-select list, set the delay, watch live progress and review a results summary at the end.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Todos and a calendar that share one model</h4>
+            <p>Grouped tasks with drag-and-drop ordering, priorities, categories and search; dated tasks appear as calendar events that can be rescheduled by dragging from an unscheduled sidebar.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Message to task in one step</h4>
+            <p>Right-click any text message to create a todo straight from its body, with a group picker, priority and due date pre-filled from the message.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Editable prompts for all ten AI features</h4>
+            <p>Each AI feature ships with a default system prompt that can be edited, saved and reset from an accordion in the prompt library, so tone and policy live in the product rather than in code.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Tech Stack</h2>
+        <h3>Desktop Shell</h3>
+        <div class="tech-stack">
+          <span class="tech-item">Electron 38</span>
+          <span class="tech-item">Electron Forge + Webpack</span>
+          <span class="tech-item">contextBridge IPC</span>
+          <span class="tech-item">better-sqlite3 (WAL)</span>
+        </div>
+
+        <h3>Frontend</h3>
+        <div class="tech-stack">
+          <span class="tech-item">React 19</span>
+          <span class="tech-item">MUI 9 + Emotion</span>
+          <span class="tech-item">Zustand 5</span>
+          <span class="tech-item">React Router 7 (HashRouter)</span>
+          <span class="tech-item">react-window</span>
+          <span class="tech-item">dnd-kit</span>
+        </div>
+
+        <h3>Integrations</h3>
+        <div class="tech-stack">
+          <span class="tech-item">whatsapp-web.js + Puppeteer</span>
+          <span class="tech-item">Groq Chat Completions</span>
+          <span class="tech-item">QRCode pairing</span>
+          <span class="tech-item">LocalAuth sessions</span>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Architecture Highlights</h2>
+        <ul>
+          <li><strong>Three processes, one contract:</strong> whatsapp-web.js, SQLite and every AI request live in the Electron main process. A preload script exposes six narrow, promise-based APIs, and the React renderer only ever sees plain serialisable payloads — no Node globals, no direct disk access.</li>
+          <li><strong>Three small Zustand stores instead of one blob:</strong> chatStore holds the chat array, the active chat, unread totals and messages keyed by chat id; calendarStore holds events and unscheduled items; snackbarStore handles toasts. Components subscribe with selectors, so a message arriving in one thread does not re-render the whole inbox.</li>
+          <li><strong>Cache first, network second:</strong> The main process answers getChats and getMessages from SQLite immediately and reconciles with the live WhatsApp session in the background. The renderer keeps its existing list if a poll comes back empty while the session is disconnected.</li>
+          <li><strong>A 30-second poll plus push events:</strong> The chat list polls every 30 seconds, skipping ticks while the window is hidden, and immediately refreshes on the client's ready event. Message streams and agent runs arrive as IPC events with per-stream listeners that are removed on unmount.</li>
+          <li><strong>AI confined to the main process:</strong> Groq is called with raw HTTPS from the main process using a locally stored key; prompts are versioned in the prompt store, merged with the saved writing style, and streamed back to the renderer chunk by chunk so the agent panel can render thinking state.</li>
+          <li><strong>Two layouts for two jobs:</strong> DashboardLayout owns the AppBar plus a 240 px permanent drawer for the analytics and configuration screens. ChatLayout drops all chrome for the inbox so the conversation gets the full window, with a single back affordance returning to the dashboard.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Challenges &amp; Solutions</h2>
+        <ul>
+          <li><strong>Keeping the inbox alive when WhatsApp drops</strong> → An early version let the chat list be overwritten by an empty response whenever the client re-synced. The poll handler now only accepts a live result if it contains chats or if the store is genuinely empty, so a reconnect cannot wipe a populated, cached inbox.</li>
+          <li><strong>Failed sends still have to be visible</strong> → When sendMessage rejects, the optimistic bubble is written into the store with status 'failed' and a local id instead of disappearing. The operator sees the unsent text, can copy it and retry, and the message list never desynchronises from the store.</li>
+          <li><strong>Streaming an agent without duplicating bubbles</strong> → The agent emits thinking, tool-call and chunk events. The panel appends each assistant chunk to the last agent message in place and only freezes it on the done event, so a five-iteration tool loop reads as one growing answer rather than five fragment cards.</li>
+          <li><strong>Media over IPC without freezing the UI</strong> → Message bodies carry metadata only; bytes are fetched lazily per message via downloadMedia and returned as base64. Each media bubble owns its loader and renders a skeleton until the payload arrives, which keeps a 50-message thread with images interactive.</li>
+          <li><strong>Creating a task from a message</strong> → Right-clicking a bubble opens a todo dialog prefilled with the message body, but the todo API needs a group. The dialog loads groups on open, defaults to the first group and blocks the save with a clear toast when no group exists, avoiding orphaned tasks.</li>
+        </ul>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Screenshots</h2>
+        <div style="display: flex; flex-direction: column; gap: 60px">
+          <div class="screenshot-placeholder">
+            <img src="./imgs/reachdesk/inbox.webp" alt="ReachDesk inbox with chat list, WhatsApp-style conversation bubbles and the slash-command AI menu" loading="lazy" />
+          </div>
+          <div class="screenshot-placeholder">
+            <img src="./imgs/reachdesk/dashboard.webp" alt="ReachDesk overview dashboard with connection chips, stat cards, setup checklist and recent conversations" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="case-study-section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Ship signed Windows and Linux installers through the Forge makers that are already configured, with auto-update</li>
+          <li>Add a WhatsApp Cloud API mode for teams that can use an official business number</li>
+          <li>Introduce a shared team inbox with assignment, canned replies and a server-side sync layer</li>
+          <li>Add semantic search across cached conversations so sellers can ask &quot;what did we quote this client last quarter&quot;</li>
+          <li>Turn broadcast runs into saved templates with per-segment analytics and A/B variants</li>
+        </ul>
+      </div>
+
+      <div class="case-study-actions">
+        <a href="mailto:7mohabelkholy@gmail.com?subject=ReachDesk%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+      </div>
+    </div>
+
+    <footer style="margin-top: 100px">
+      <div class="container footer-flex">
+        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
+        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
