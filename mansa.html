@@ -6,10 +6,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mansa Case Study - Mohab Elkholy</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
     <link rel="stylesheet" href="style.css" />
 
     <meta name="robots" content="index, follow" />
@@ -36,44 +32,55 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
-    <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark-theme')}})()</script>
+      <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
   </head>
   <body>
-    <nav class="floating-nav">
-      <a href="./index.html" class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
-      <div class="nav-links">
-        <a href="./index.html#home">Home</a>
-        <a href="./index.html#skills">Expertise</a>
-        <a href="./index.html#projects">Work</a>
-        <a href="./index.html#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
-          <i class="fas fa-moon"></i>
-        </button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
-    </nav>
+        <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
-      <button class="close-btn" id="closeMenuBtn" aria-label="Close"><i class="fas fa-times"></i></button>
-      <div class="mobile-links">
-        <a href="./index.html#home" class="mobile-nav-link">Home</a>
-        <a href="./index.html#skills" class="mobile-nav-link">Expertise</a>
-        <a href="./index.html#projects" class="mobile-nav-link">Work</a>
-        <a href="./reviews.html" class="mobile-nav-link">Reviews</a>
-        <a href="./index.html#contact" class="mobile-nav-link">Contact</a>
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="./index.html" aria-label="Mohab Elkholy — home">
+          <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
+          <span class="wordmark__text">Mohab Elkholy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="./index.html#home">About</a></li>
+            <li><a class="site-nav__link" href="./index.html#projects">Work</a></li>
+            <li><a class="site-nav__link" href="./index.html#skills">Expertise</a></li>
+            <li><a class="site-nav__link" href="./index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="site-menu-btn" type="button" aria-controls="siteDrawer" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-drawer" id="siteDrawer" data-drawer aria-hidden="true">
+      <div class="site-drawer__top">
+        <span class="kicker">Menu</span>
+        <button class="site-drawer__close" type="button" aria-label="Close menu" data-menu-close>Close</button>
+      </div>
+      <nav class="site-drawer__nav" aria-label="Mobile">
+        <a href="./index.html#home" data-drawer-link>About</a>
+        <a href="./index.html#projects" data-drawer-link>Work</a>
+        <a href="./index.html#skills" data-drawer-link>Expertise</a>
+        <a href="./showcase.html" data-drawer-link>Design showcase</a>
+        <a href="./reviews.html" data-drawer-link>Reviews</a>
+        <a href="./index.html#contact" data-drawer-link>Contact</a>
+      </nav>
+      <div class="site-drawer__foot">
+        <a href="mailto:7mohabelkholy@gmail.com">7mohabelkholy@gmail.com</a>
+        <span class="kicker">Cairo, Egypt</span>
       </div>
     </div>
 
-    <!-- Case Study Hero -->
-    <section class="project-hero">
+<section class="project-hero" id="main">
       <div class="project-hero-accent"></div>
       <div class="container">
         <a href="./index.html#projects" class="project-hero-back">
@@ -797,10 +804,13 @@
       </div>
     </div>
 
-    <footer style="margin-top: 100px">
-      <div class="container footer-flex">
-        <div class="logo"><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></div>
-        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+        <footer class="page-footer">
+      <div class="page-footer__inner">
+        <a class="wordmark" href="./index.html" aria-label="Mohab Elkholy — home">
+          <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
+          <span class="wordmark__text">Mohab Elkholy</span>
+        </a>
+        <p class="page-footer__meta">&copy; 2026 Mohab Elkholy. All rights reserved.</p>
       </div>
     </footer>
 

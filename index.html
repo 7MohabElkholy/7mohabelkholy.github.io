@@ -1,632 +1,591 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
   <head>
     <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mohab Elkholy | Developer & UI/UX Designer</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="style.css" />
-
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://7mohabelkholy.github.io/" />
-    <meta
-      name="description"
-      content="Portfolio of Mohab Elkholy - Full-Stack Developer & UI/UX Designer. Specializing in Next.js, React Native, AI Integration, and RTL optimization."
-    />
-    <meta
-      name="keywords"
-      content="Mohab Elkholy, Developer, Designer, Frontend, React, Next.js, Tailwind, Firebase, Supabase, Portfolio, UI/UX, Egypt, AI Integration, RTL"
-    />
+    <title>Mohab Elkholy | Developer &amp; UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Mohab Elkholy — full-stack developer and UI/UX designer building high-performance web, mobile and desktop products with Next.js, React Native, AI integration and RTL-first design." />
     <meta name="author" content="Mohab Elkholy" />
+    <meta name="theme-color" content="#eeeeee" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="keywords" content="Mohab Elkholy, Full-Stack Developer, UI/UX Designer, React, Next.js, React Native, AI Integration, RTL, Portfolio, Cairo, Egypt" />
 
-    <meta
-      property="og:title"
-      content="Mohab Elkholy - Developer & UI/UX Designer"
-    />
-    <meta
-      property="og:description"
-      content="Creating digital experiences that blend innovative design with clean, efficient code."
-    />
-    <meta
-      property="og:image"
-      content="https://7mohabelkholy.github.io/imgs/portarit.webp"
-    />
-    <meta
-      property="og:image:alt"
-      content="Mohab Elkholy - Full-Stack Developer & UI/UX Designer"
-    />
+    <meta property="og:title" content="Mohab Elkholy — Developer &amp; UI/UX Designer" />
+    <meta property="og:description" content="Full-stack developer and UI/UX designer building high-performance web, mobile and desktop products." />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/portarit.webp" />
+    <meta property="og:image:alt" content="Portrait of Mohab Elkholy" />
     <meta property="og:url" content="https://7mohabelkholy.github.io/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Mohab Elkholy - Developer & UI/UX Designer"
-    />
-    <meta
-      name="twitter:description"
-      content="Explore the portfolio of Mohab Elkholy, a front-end developer and UI/UX designer specializing in modern web applications."
-    />
-    <meta
-      name="twitter:image"
-      content="https://7mohabelkholy.github.io/imgs/portarit.webp"
-    />
+    <meta name="twitter:title" content="Mohab Elkholy — Developer &amp; UI/UX Designer" />
+    <meta name="twitter:description" content="Full-stack developer and UI/UX designer building high-performance web, mobile and desktop products." />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/portarit.webp" />
 
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
     <script>
-      (function () {
-        var t = localStorage.getItem("theme");
-        if (
-          t === "dark" ||
-          (t === null &&
-            window.matchMedia("(prefers-color-scheme:dark)").matches)
-        ) {
-          document.documentElement.classList.add("dark-theme");
-        }
-      })();
+      document.documentElement.classList.add('js');
     </script>
   </head>
-  <body>
-    <nav class="floating-nav">
-      <a href="#" class="logo"
-        ><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img"
-      /></a>
-      <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#skills">Expertise</a>
-        <a href="#projects">Work</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
-          <i class="fas fa-moon"></i>
-        </button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
-    </nav>
+  <body class="page-home">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
-      <button class="close-btn" id="closeMenuBtn" aria-label="Close">
-        <i class="fas fa-times"></i>
-      </button>
-      <div class="mobile-links">
-        <a href="#home" class="mobile-nav-link">Home</a>
-        <a href="#skills" class="mobile-nav-link">Expertise</a>
-        <a href="#projects" class="mobile-nav-link">Work</a>
-        <a href="#contact" class="mobile-nav-link">Contact</a>
-      </div>
-    </div>
-
-    <header id="home" class="hero-section">
-      <div class="background-glow"></div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <h1>
-            Crafting <span class="gradient-text">Intelligent</span> Digital
-            Experiences
-          </h1>
-          <h2> Full-Stack Developer & UI/UX Designer</h2>
-          <p>
-            Specializing in high-performance web and mobile applications with
-            Next.js, seamless AI integration, and flawless RTL design
-            architecture.
-          </p>
-          <div class="cta-group">
-            <a href="#projects" class="btn btn-primary"
-              >View Projects <i class="fas fa-arrow-right"></i
-            ></a>
-            <a href="#contact" class="btn btn-outline">Let's Talk</a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="image-wrapper">
-            <img
-              src="./imgs/portarit.webp"
-              alt="Mohab Elkholy"
-              class="portrait-img"
-            />
-          </div>
-        </div>
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="#top" aria-label="Mohab Elkholy — home">
+          <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
+          <span class="wordmark__text">Mohab Elkholy</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#home" data-nav="home">About</a></li>
+            <li><a class="site-nav__link" href="#projects" data-nav="projects">Work</a></li>
+            <li><a class="site-nav__link" href="#skills" data-nav="skills">Expertise</a></li>
+            <li><a class="site-nav__link" href="#contact" data-nav="contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="site-menu-btn" type="button" aria-controls="siteDrawer" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <span></span><span></span>
+        </button>
       </div>
     </header>
 
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>My Expertise</h2>
-          <p>
+    <div class="site-drawer" id="siteDrawer" data-drawer aria-hidden="true">
+      <div class="site-drawer__top">
+        <span class="kicker">Menu</span>
+        <button class="site-drawer__close" type="button" aria-label="Close menu" data-menu-close>Close</button>
+      </div>
+      <nav class="site-drawer__nav" aria-label="Mobile">
+        <a href="#home" data-drawer-link>About</a>
+        <a href="#projects" data-drawer-link>Work</a>
+        <a href="#skills" data-drawer-link>Expertise</a>
+        <a href="showcase.html" data-drawer-link>Design showcase</a>
+        <a href="reviews.html" data-drawer-link>Reviews</a>
+        <a href="#contact" data-drawer-link>Contact</a>
+      </nav>
+      <div class="site-drawer__foot">
+        <a href="mailto:7mohabelkholy@gmail.com">7mohabelkholy@gmail.com</a>
+        <span class="kicker">Cairo, Egypt</span>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="about-hero" id="home" aria-labelledby="about-title">
+        <h1
+          id="about-title"
+          class="display-title display-title--hero about-hero__mark"
+          aria-label="Mohab."
+          data-hero-rotator
+          data-words='["MOHAB.","DEVELOPER","DESIGNER"]'
+        ><span class="about-hero__letters" aria-hidden="true"><span class="about-hero__letter" style="--i:0">M</span><span class="about-hero__letter" style="--i:1">O</span><span class="about-hero__letter" style="--i:2">H</span><span class="about-hero__letter" style="--i:3">A</span><span class="about-hero__letter" style="--i:4">B</span><span class="about-hero__letter" style="--i:5">.</span></span></h1>
+
+        <div class="about-hero__intro" data-reveal>
+          <p class="about-hero__subtitle">
+            Full-stack developer and UI/UX designer building high-performance
+            web and mobile products — Next.js, React Native, AI integration,
+            and RTL-first interfaces.
+          </p>
+        </div>
+
+        <figure class="about-hero__portrait" data-reveal>
+          <img
+            class="about-hero__img"
+            src="./imgs/portarit.webp"
+            alt="Portrait of Mohab Elkholy"
+            width="448"
+            height="854"
+            sizes="(max-width: 900px) 92vw, 520px"
+          />
+        </figure>
+
+        <dl class="fact-strip" data-reveal>
+          <div class="fact-strip__item">
+            <dt>Role</dt>
+            <dd>Full-stack developer &amp; UI/UX designer</dd>
+          </div>
+          <div class="fact-strip__item">
+            <dt>Focus</dt>
+            <dd>Web, mobile &amp; desktop products</dd>
+          </div>
+          <div class="fact-strip__item">
+            <dt>Stack</dt>
+            <dd>Next.js · React Native · Node.js</dd>
+          </div>
+          <div class="fact-strip__item">
+            <dt>Based in</dt>
+            <dd>Cairo, Egypt</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="projects" class="section section--work section--ruled" aria-labelledby="work-title">
+        <header class="section-head-display" data-reveal>
+          <h2 id="work-title" class="display-title">Selected Work</h2>
+          <a class="see-all" href="showcase.html">
+            Design showcase
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+          </a>
+        </header>
+
+        <ol class="work-list">
+          <li class="work-item work-item--full" data-reveal>
+            <a class="work-item__link" href="vocsas.html">
+              <figure class="work-item__media">
+                <img class="work-item__img" src="./imgs/vocsas/thumbnail.jpg" alt="VOC CX customer intelligence dashboard" width="1600" height="1067" loading="eager" sizes="(max-width: 720px) 92vw, 1160px" />
+              </figure>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">VOC CX</h3>
+                <p class="work-item__summary">
+                  Multi-tenant voice-of-customer platform that turns raw feedback into sentiment, themes, and action-ready insight — in Arabic and English.
+                </p>
+                <span class="work-item__cta">
+                  View case study
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+                </span>
+              </div>
+            </a>
+          </li>
+
+          <li class="work-item work-item--right" data-reveal>
+            <a class="work-item__link" href="almukhtar.html">
+              <figure class="work-item__media">
+                <img class="work-item__img" src="./imgs/almukhtar/thumbnail.jpg" alt="Almukhtar Educational homepage" width="1600" height="1067" loading="lazy" sizes="(max-width: 720px) 92vw, 760px" />
+              </figure>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Almukhtar Edu</h3>
+                <p class="work-item__summary">
+                  Arabic-first learning platform with live lectures, timed assessments, certificates, and an AI study assistant.
+                </p>
+                <span class="work-item__cta">
+                  View case study
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+                </span>
+              </div>
+            </a>
+          </li>
+
+          <li class="work-item work-item--left" data-reveal>
+            <a class="work-item__link" href="sanad.html">
+              <figure class="work-item__media">
+                <img class="work-item__img" src="./imgs/sanad/thumbnail.jpg" alt="Sanad tutoring-center dashboard" width="1600" height="1067" loading="lazy" sizes="(max-width: 720px) 92vw, 760px" />
+              </figure>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Sanad</h3>
+                <p class="work-item__summary">
+                  Local-first desktop app for tutoring centers — students, QR attendance, exams, payments, and WhatsApp parent updates.
+                </p>
+                <span class="work-item__cta">
+                  View case study
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+                </span>
+              </div>
+            </a>
+          </li>
+        </ol>
+
+        <div class="archive">
+          <h3 class="display-title archive__title">More Work</h3>
+          <ul class="archive__list">
+            <li>
+              <a class="archive__row" href="recall.html">
+                <span class="archive__year">04</span>
+                <span class="archive__title">Recall
+                  <span class="archive__summary">Offline Android link library with hybrid full-text and on-device semantic search, downloads and transcription.</span>
+                </span>
+                <span class="archive__client">React Native · Expo · SQLite</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="nghost.html">
+                <span class="archive__year">05</span>
+                <span class="archive__title">NGhost ETA
+                  <span class="archive__summary">Egyptian Tax Authority e-invoicing adapter with CAdES-BES signing, a durable submission queue and full audit trail.</span>
+                </span>
+                <span class="archive__client">Next.js · Express · SQL Server</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="hader.html">
+                <span class="archive__year">06</span>
+                <span class="archive__title">Hader
+                  <span class="archive__summary">Arabic-first operations platform for education-center networks — analytics, lifecycle, sessions and payments.</span>
+                </span>
+                <span class="archive__client">React · Vite · TanStack</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="knzit.html">
+                <span class="archive__year">07</span>
+                <span class="archive__title">Knzit
+                  <span class="archive__summary">Bilingual marketing site and headless CMS for a Saudi digital agency, with AI AR→EN translation.</span>
+                </span>
+                <span class="archive__client">Next.js · Supabase · Groq</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="synex.html">
+                <span class="archive__year">08</span>
+                <span class="archive__title">Synex ERP
+                  <span class="archive__summary">Local-first desktop ERP for distributors — POS, inventory, purchasing, finance and reporting.</span>
+                </span>
+                <span class="archive__client">Tauri · React · Rust</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="clientdesk.html">
+                <span class="archive__year">09</span>
+                <span class="archive__title">ClientDesk
+                  <span class="archive__summary">Arabic RTL admin console for issuing and tracking software licences across Sanad and Mansa.</span>
+                </span>
+                <span class="archive__client">Next.js · Supabase · RTL</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="mansa.html">
+                <span class="archive__year">10</span>
+                <span class="archive__title">Mansa — منصة التعليم المصري الرقمية
+                  <span class="archive__summary">LMS for Egyptian secondary education with video lectures, timed exams and performance tracking.</span>
+                </span>
+                <span class="archive__client">Next.js · Supabase · PostgreSQL</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="reachdesk.html">
+                <span class="archive__year">11</span>
+                <span class="archive__title">ReachDesk
+                  <span class="archive__summary">Electron WhatsApp outreach CRM with a live inbox, consent-gated broadcasts and AI reply coaching.</span>
+                </span>
+                <span class="archive__client">Electron · React · SQLite</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="consilium.html">
+                <span class="archive__year">12</span>
+                <span class="archive__title">Consilium (مجلس)
+                  <span class="archive__summary">Multi-model AI chat that aggregates several LLM perspectives into one council-style answer.</span>
+                </span>
+                <span class="archive__client">Next.js · AI · Tailwind</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="awegz.html">
+                <span class="archive__year">13</span>
+                <span class="archive__title">AI Study Web App
+                  <span class="archive__summary">Tool that turns educational texts into structured summaries and multiple-choice questions instantly.</span>
+                </span>
+                <span class="archive__client">Next.js · Hugging Face · Gemini</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="matgr.html">
+                <span class="archive__year">14</span>
+                <span class="archive__title">E-Commerce Platform
+                  <span class="archive__summary">Fully responsive storefront with a complete admin dashboard for products and orders.</span>
+                </span>
+                <span class="archive__client">Next.js · Supabase · Tailwind</span>
+                <span class="archive__discipline">View case →</span>
+              </a>
+            </li>
+            <li>
+              <a class="archive__row" href="https://github.com/7MohabElkholy/Esketch" target="_blank" rel="noopener noreferrer">
+                <span class="archive__year">15</span>
+                <span class="archive__title">Esketch Mobile
+                  <span class="archive__summary">Arabic-language educational mobile app for study materials and college news.</span>
+                </span>
+                <span class="archive__client">React Native · Firebase · Redux</span>
+                <span class="archive__discipline">View repository ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--experience section--ruled" aria-labelledby="experience-title">
+        <header class="section-head-display" data-reveal>
+          <h2 id="experience-title" class="display-title">Expertise</h2>
+        </header>
+        <div class="xp__intro" data-reveal>
+          <p class="xp__lead">One person across the stack.</p>
+          <p class="xp__para">
             From Arabic-first web platforms to offline desktop tools and
-            on-device AI.
+            on-device AI, I work end to end: interaction design, front-end
+            architecture, APIs, data models, and the native bridges in between.
           </p>
         </div>
-        <div class="bento-grid">
-          <div class="bento-card span-2">
-            <h3><i class="fas fa-code"></i> Core Development</h3>
-            <div class="tags">
-              <span>Next.js</span><span>React 19</span
-              ><span>TypeScript</span><span>JavaScript</span
-              ><span>React Native / Expo</span><span>Node.js</span
-              ><span>Express</span><span>Tailwind CSS</span><span>HTML5</span
-              ><span>CSS3</span><span>Vite</span><span>Zustand</span
-              ><span>TanStack Query</span><span>Python</span>
+        <ol class="xp__list">
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">01</p>
+            <div class="xp__body">
+              <h3 class="xp__role">Core Development</h3>
+              <p class="xp__org">Next.js · React 19 · TypeScript · React Native / Expo · Node.js · Tailwind CSS</p>
+              <p class="xp__note">
+                Production web and mobile interfaces built on React 19 and
+                Next.js, with typed data layers, Zustand and TanStack Query for
+                state, and Tailwind or hand-written CSS systems underneath.
+              </p>
+            </div>
+          </li>
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">02</p>
+            <div class="xp__body">
+              <h3 class="xp__role">AI &amp; Innovation</h3>
+              <p class="xp__org">Groq · Gemini · Hugging Face · ONNX · Whisper · Hybrid FTS5 search</p>
+              <p class="xp__note">
+                LLM integrations in live products: on-device ONNX embeddings,
+                hybrid keyword + semantic retrieval, Whisper transcription, and
+                AI-assisted grading and translation.
+              </p>
+            </div>
+          </li>
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">03</p>
+            <div class="xp__body">
+              <h3 class="xp__role">Backend &amp; Data</h3>
+              <p class="xp__org">Express · Prisma · REST · SQL Server · PostgreSQL · SQLite · Supabase · Firebase</p>
+              <p class="xp__note">
+                APIs and schemas designed for the product, not the framework —
+                from multi-tenant Postgres to single-file SQLite stores on
+                devices that never see a server.
+              </p>
+            </div>
+          </li>
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">04</p>
+            <div class="xp__body">
+              <h3 class="xp__role">Desktop &amp; Offline</h3>
+              <p class="xp__org">Electron · Tauri 2 · Rust · SQLite · contextBridge IPC</p>
+              <p class="xp__note">
+                Windows desktop shells with local databases, secure IPC and
+                fully offline workflows — built for shops, clinics and centers
+                where the connection is never guaranteed.
+              </p>
+            </div>
+          </li>
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">05</p>
+            <div class="xp__body">
+              <h3 class="xp__role">Design &amp; Localization</h3>
+              <p class="xp__org">Figma · Photoshop · Illustrator · Design systems · RTL</p>
+              <p class="xp__note">
+                Tokens, components and prototypes, plus full right-to-left
+                engineering for Arabic-first products in the MENA market —
+                not a mirrored afterthought.
+              </p>
+            </div>
+          </li>
+          <li class="xp__item" data-reveal>
+            <p class="xp__period">06</p>
+            <div class="xp__body">
+              <h3 class="xp__role">Security &amp; Integrations</h3>
+              <p class="xp__org">ETA e-invoicing · CAdES-BES · JWT · AES-256-GCM · WhatsApp automation</p>
+              <p class="xp__note">
+                Egyptian Tax Authority e-invoicing, refresh-token auth,
+                device-fingerprint licence activation, encrypted key storage and
+                WhatsApp messaging pipes.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="service" class="section section--service section--ruled" aria-labelledby="service-title">
+        <header class="section-head-display" data-reveal>
+          <h2 id="service-title" class="display-title">Capabilities</h2>
+        </header>
+        <div class="caps" data-reveal>
+          <p class="caps__lead">What you can hand me.</p>
+          <div class="caps__groups">
+            <div class="caps__group">
+              <h3 class="caps__title">Product engineering</h3>
+              <ul class="caps__items">
+                <li>Web apps in Next.js and React</li>
+                <li>Cross-platform mobile with Expo</li>
+                <li>Electron and Tauri desktop shells</li>
+                <li>APIs, data models and migrations</li>
+              </ul>
+            </div>
+            <div class="caps__group">
+              <h3 class="caps__title">AI systems</h3>
+              <ul class="caps__items">
+                <li>Hybrid search and retrieval</li>
+                <li>Transcription and summarisation</li>
+                <li>LLM features with real guardrails</li>
+                <li>On-device inference</li>
+              </ul>
+            </div>
+            <div class="caps__group">
+              <h3 class="caps__title">Interface &amp; language</h3>
+              <ul class="caps__items">
+                <li>Design systems and tokens</li>
+                <li>Bilingual Arabic / English UX</li>
+                <li>RTL layout architecture</li>
+                <li>Prototypes and UI audits</li>
+              </ul>
             </div>
           </div>
-          <div class="bento-card highlight-card">
-            <h3><i class="fas fa-brain"></i> AI & Innovation</h3>
-            <p>
-              LLM integrations across Groq, Gemini, and Hugging Face, plus
-              on-device inference with ONNX embeddings, hybrid FTS5 + semantic
-              search, Whisper transcription, and AI-assisted grading and
-              translation.
-            </p>
-          </div>
-          <div class="bento-card">
-            <h3><i class="fas fa-desktop"></i> Desktop & Offline</h3>
-            <p>
-              Electron and Tauri + Rust shells for Windows desktop apps, with
-              local SQLite stores, contextBridge IPC, and fully offline
-              workflows.
-            </p>
-          </div>
-          <div class="bento-card span-2">
-            <h3><i class="fas fa-server"></i> Backend & Data</h3>
-            <div class="tags">
-              <span>Node.js</span><span>Express</span><span>Prisma</span
-              ><span>REST APIs</span><span>SQL Server</span
-              ><span>PostgreSQL</span><span>SQLite</span
-              ><span>Supabase</span><span>Firebase</span><span>IIS</span
-              ><span>Win Server VPS</span><span>Git & GitHub</span>
+        </div>
+      </section>
+
+      <section id="clients" class="section section--clients" aria-label="Toolkit">
+        <div class="clients__panel">
+          <div class="logo-marquee">
+            <div class="logo-marquee__track">
+              <div class="logo-marquee__group">
+                <span class="client-logo client-logo--northlight"><span class="client-logo__name">Next.js</span></span>
+                <span class="client-logo client-logo--vessel"><span class="client-logo__name">React</span></span>
+                <span class="client-logo client-logo--fieldnote"><span class="client-logo__name">TypeScript</span></span>
+                <span class="client-logo client-logo--karta"><span class="client-logo__name">React Native</span></span>
+                <span class="client-logo client-logo--bureau-norr"><span class="client-logo__name">Expo</span></span>
+                <span class="client-logo client-logo--alder-pine"><span class="client-logo__name">Node.js</span></span>
+                <span class="client-logo client-logo--havn"><span class="client-logo__name">Tauri</span></span>
+                <span class="client-logo client-logo--tio"><span class="client-logo__name">Rust</span></span>
+                <span class="client-logo client-logo--northlight"><span class="client-logo__name">Electron</span></span>
+                <span class="client-logo client-logo--vessel"><span class="client-logo__name">Supabase</span></span>
+                <span class="client-logo client-logo--fieldnote"><span class="client-logo__name">PostgreSQL</span></span>
+                <span class="client-logo client-logo--karta"><span class="client-logo__name">SQLite</span></span>
+                <span class="client-logo client-logo--bureau-norr"><span class="client-logo__name">Prisma</span></span>
+                <span class="client-logo client-logo--alder-pine"><span class="client-logo__name">ONNX</span></span>
+                <span class="client-logo client-logo--havn"><span class="client-logo__name">Groq</span></span>
+                <span class="client-logo client-logo--tio"><span class="client-logo__name">Figma</span></span>
+              </div>
+              <div class="logo-marquee__group" aria-hidden="true">
+                <span class="client-logo client-logo--northlight"><span class="client-logo__name">Next.js</span></span>
+                <span class="client-logo client-logo--vessel"><span class="client-logo__name">React</span></span>
+                <span class="client-logo client-logo--fieldnote"><span class="client-logo__name">TypeScript</span></span>
+                <span class="client-logo client-logo--karta"><span class="client-logo__name">React Native</span></span>
+                <span class="client-logo client-logo--bureau-norr"><span class="client-logo__name">Expo</span></span>
+                <span class="client-logo client-logo--alder-pine"><span class="client-logo__name">Node.js</span></span>
+                <span class="client-logo client-logo--havn"><span class="client-logo__name">Tauri</span></span>
+                <span class="client-logo client-logo--tio"><span class="client-logo__name">Rust</span></span>
+                <span class="client-logo client-logo--northlight"><span class="client-logo__name">Electron</span></span>
+                <span class="client-logo client-logo--vessel"><span class="client-logo__name">Supabase</span></span>
+                <span class="client-logo client-logo--fieldnote"><span class="client-logo__name">PostgreSQL</span></span>
+                <span class="client-logo client-logo--karta"><span class="client-logo__name">SQLite</span></span>
+                <span class="client-logo client-logo--bureau-norr"><span class="client-logo__name">Prisma</span></span>
+                <span class="client-logo client-logo--alder-pine"><span class="client-logo__name">ONNX</span></span>
+                <span class="client-logo client-logo--havn"><span class="client-logo__name">Groq</span></span>
+                <span class="client-logo client-logo--tio"><span class="client-logo__name">Figma</span></span>
+              </div>
             </div>
           </div>
-          <div class="bento-card span-2">
-            <h3><i class="fas fa-pen-nib"></i> Design & Localization</h3>
-            <p>
-              Design systems, tokens, and prototypes in Figma, Photoshop,
-              Canva, and Illustrator; responsive UI and full
-              <strong>RTL (Right-to-Left) optimization</strong> for bilingual
-              Arabic-first products in the MENA market.
-            </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="site-footer__inner">
+        <div class="site-footer__lead">
+          <p class="site-footer__eyebrow" data-reveal>Available for select work — Cairo, Egypt (GMT+2)</p>
+          <h2 class="site-footer__cta" data-reveal>
+            <span>Let's build</span>
+            <span>something</span>
+            <span>exceptional.</span>
+          </h2>
+          <div class="footer-contact__row" data-reveal>
+            <div
+              class="copy-wrap"
+              data-copy-email
+              data-email="7mohabelkholy@gmail.com"
+              data-label-done="Email copied"
+              data-announce-done="Email address copied"
+            >
+              <a class="mail-link" href="mailto:7mohabelkholy@gmail.com" data-copy-link>7mohabelkholy@gmail.com</a>
+              <div class="copy-fallback" data-copy-fallback hidden>
+                <p class="copy-fallback__title">Copy the address</p>
+                <input class="copy-fallback__input" type="text" readonly value="7mohabelkholy@gmail.com" data-copy-input aria-label="Email address" />
+                <p class="copy-fallback__hint">Select and copy manually.</p>
+              </div>
+              <p class="visually-hidden" role="status" aria-live="polite" data-copy-status></p>
+            </div>
           </div>
-          <div class="bento-card">
-            <h3><i class="fas fa-shield-halved"></i> Security & Integrations</h3>
-            <p>
-              ETA e-invoicing with CAdES-BES signing, JWT and refresh-token
-              auth, device-fingerprint licence activation, AES-256-GCM key
-              storage, and WhatsApp automation.
-            </p>
+          <div class="footer-contact__row">
+            <ul class="social-list">
+              <li><a class="social-list__link" href="https://wa.me/+201551152503" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+              <li><a class="social-list__link" href="https://www.instagram.com/mohab___elkholy" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a class="social-list__link" href="https://www.linkedin.com/in/mohabelkholy" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a class="social-list__link" href="https://github.com/7MohabElkholy" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="site-footer__aside" data-reveal>
+          <form class="brief" action="https://formspree.io/f/xdklrabw" method="POST">
+            <p class="brief__title">Send a brief</p>
+            <label class="brief__field">
+              <span>Your name</span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label class="brief__field">
+              <span>Email</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label class="brief__field">
+              <span>What are you building?</span>
+              <textarea name="message" rows="3" required></textarea>
+            </label>
+            <button class="brief__submit" type="submit">
+              Send message
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+            </button>
+          </form>
+
+          <div class="clock-row">
+            <svg class="clock" viewBox="0 0 64 64" data-clock data-timezone="Africa/Cairo" data-label="Cairo" aria-hidden="true" focusable="false">
+              <circle class="clock__face" cx="32" cy="32" r="30" />
+              <g class="clock__ticks">
+                <line x1="32" y1="4.6" x2="32" y2="9" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(30 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(60 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="9" transform="rotate(90 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(120 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(150 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="9" transform="rotate(180 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(210 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(240 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="9" transform="rotate(270 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(300 32 32)" />
+                <line x1="32" y1="4.6" x2="32" y2="7.4" transform="rotate(330 32 32)" />
+              </g>
+              <text class="clock__city" x="32" y="46" text-anchor="middle">CAIRO</text>
+              <line class="clock__hand clock__hand--hour" x1="32" y1="32" x2="32" y2="18" />
+              <line class="clock__hand clock__hand--minute" x1="32" y1="32" x2="32" y2="11.5" />
+              <line class="clock__hand clock__hand--second" x1="32" y1="36.5" x2="32" y2="9" />
+              <circle class="clock__pin" cx="32" cy="32" r="2.2" />
+            </svg>
+            <span class="visually-hidden" data-clock-text></span>
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="projects" class="section bg-alt">
-      <div class="container">
-        <div class="section-header">
-          <h2>Featured Work</h2>
-          <a href="/showcase.html" class="link-arrow"
-            >View Design Showcase <i class="fas fa-arrow-right"></i
-          ></a>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/recall/thumbnail.jpg" alt="Recall" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>Recall</h3>
-              <p>
-                Offline Android link library with hybrid FTS5 + semantic search,
-                on-device yt-dlp downloads, Groq transcription, and a glass UI.
-              </p>
-              <div class="project-tech">
-                <span>Expo</span><span>React Native</span><span>SQLite</span
-                ><span>ONNX</span><span>Groq</span>
-              </div>
-              <a href="./recall.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/nghost/thumbnail.jpg" alt="NGhost ETA" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>NGhost ETA</h3>
-              <p>
-                Egyptian Tax Authority e-invoicing adapter with CAdES-BES
-                signing, a durable submission queue, status history, and a full
-                audit trail.
-              </p>
-              <div class="project-tech">
-                <span>Next.js 15</span><span>Tailwind</span><span>Express</span
-                ><span>Prisma</span><span>ETA APIs</span>
-              </div>
-              <a href="./nghost.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/hader/thumbnail.jpg" alt="Hader" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>Hader</h3>
-              <p>
-                Arabic-first operations platform for education-center networks:
-                head-office analytics, center lifecycle management, sessions,
-                payments, and AI-assisted grading.
-              </p>
-              <div class="project-tech">
-                <span>React 19</span><span>Tailwind 4</span><span>daisyUI</span
-                ><span>Express</span><span>Prisma</span><span>SQL Server</span>
-              </div>
-              <a href="./hader.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/knzit/thumbnail.jpg" alt="Knzit" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>Knzit</h3>
-              <p>
-                Bilingual marketing site and headless CMS for a Saudi digital
-                agency, with AI AR→EN translation, block builders, and
-                permission-aware media.
-              </p>
-              <div class="project-tech">
-                <span>Next.js 16</span><span>Supabase</span
-                ><span>Groq AI</span><span>next-intl</span><span>RTL</span>
-              </div>
-              <a href="./knzit.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/synex/thumbnail.jpg" alt="Synex ERP" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>Synex ERP</h3>
-              <p>
-                A modular, local-first desktop ERP for distributors — barcode
-                POS, inventory, purchasing, finance, and reporting in a Tauri +
-                Rust shell.
-              </p>
-              <div class="project-tech">
-                <span>Tauri 2</span><span>React 19</span
-                ><span>Ant Design</span><span>Rust</span><span>SQLite</span>
-              </div>
-              <a href="./synex.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img
-                src="./imgs/clientdesk/thumbnail.jpg"
-                alt="ClientDesk"
-                loading="lazy"
-              />
-            </div>
-            <div class="project-content">
-              <h3>ClientDesk</h3>
-              <p>
-                Arabic RTL admin console for issuing and tracking software
-                licences across Sanad and Mansa, with plans, expiry dates, and
-                payment records.
-              </p>
-              <div class="project-tech">
-                <span>Next.js 16</span><span>Supabase</span
-                ><span>Tailwind 4</span><span>RTL</span>
-              </div>
-              <a href="./clientdesk.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/Project 7 thumbnail.jpg" alt="Mansa" />
-            </div>
-            <div class="project-content">
-              <h3>Mansa — منصة التعليم المصري الرقمية</h3>
-              <p>
-                A comprehensive LMS for Egyptian secondary education with video
-                lectures, timed exams, assignments, and performance tracking.
-              </p>
-              <div class="project-tech">
-                <span>Next.js</span><span>React</span><span>Supabase</span
-                ><span>PostgreSQL</span>
-              </div>
-              <a href="/mansa.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img
-                src="./imgs/reachdesk/thumbnail.jpg"
-                alt="ReachDesk"
-                loading="lazy"
-              />
-            </div>
-            <div class="project-content">
-              <h3>ReachDesk</h3>
-              <p>
-                Electron WhatsApp outreach CRM with a live inbox, consent-gated
-                broadcasts, AI reply coaching, and a drag-and-drop follow-up
-                calendar.
-              </p>
-              <div class="project-tech">
-                <span>Electron</span><span>React 19</span><span>MUI</span
-                ><span>SQLite</span><span>Groq</span>
-              </div>
-              <a href="./reachdesk.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/sanad/thumbnail.jpg" alt="Sanad" loading="lazy" />
-            </div>
-            <div class="project-content">
-              <h3>Sanad</h3>
-              <p>
-                Arabic-first Electron desktop app for tutoring centers: QR
-                attendance, exams, monthly payments, WhatsApp parent updates,
-                and analytics.
-              </p>
-              <div class="project-tech">
-                <span>Electron</span><span>React 19</span
-                ><span>Tailwind 4</span><span>SQLite</span
-                ><span>Supabase</span>
-              </div>
-              <a href="./sanad.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/project 6 thumbnail.jpg" alt="Consilium AI" />
-            </div>
-            <div class="project-content">
-              <h3>Consilium (مجلس)</h3>
-              <p>
-                A multi-model AI chat application providing a "council-style"
-                assistant experience by aggregating perspectives via LLM
-                networks.
-              </p>
-              <div class="project-tech">
-                <span>Next.js</span><span>AI Integration</span
-                ><span>Tailwind</span>
-              </div>
-              <a href="/consilium.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/project 5 thumbnail.jpg" alt="VOC SaaS" />
-            </div>
-            <div class="project-content">
-              <h3>VOC SaaS Platform</h3>
-              <p>
-                A strategic multi-tenant SaaS for transforming customer feedback
-                into actionable insights using AI-powered sentiment analysis.
-              </p>
-              <div class="project-tech">
-                <span>React</span><span>Supabase</span><span>MSSQL</span>
-              </div>
-              <a href="/vocsas.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img
-                src="./imgs/project 4 thumbnail.jpg"
-                alt="Almukhtar Educational"
-              />
-            </div>
-            <div class="project-content">
-              <h3>Almukhtar Educational</h3>
-              <p>
-                Comprehensive online learning management system (LMS) combining
-                interactive lectures, advanced assessments, and AI support.
-              </p>
-              <div class="project-tech">
-                <span>Next.js</span><span>Node.js</span><span>SQL Server</span>
-              </div>
-              <a href="/almukhtar.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img
-                src="./imgs/project 2 thumbnail.jpg"
-                alt="AI Study Web App"
-              />
-            </div>
-            <div class="project-content">
-              <h3>AI Study Web App</h3>
-              <p>
-                A smart web tool that analyzes educational texts and produces
-                structured summaries and multiple-choice questions instantly,
-                supporting fast learning and effortless lesson preparation.
-              </p>
-              <div class="project-tech">
-                <span>React</span><span>Next.js</span><span>Hugging Face</span
-                ><span>Gemini</span><span>Tailwind</span>
-              </div>
-              <a href="/awegz.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img
-                src="./imgs/project 1 thumbnail.jpg"
-                alt="E-Commerce Platform"
-              />
-            </div>
-            <div class="project-content">
-              <h3>E-Commerce Platform</h3>
-              <p>
-                A fully responsive e-commerce website with a full admin
-                dashboard and responsive storefront.
-              </p>
-              <div class="project-tech">
-                <span>React</span><span>Next.js</span><span>Tailwind</span
-                ><span>Supabase</span>
-              </div>
-              <a href="/matgr.html" class="project-link"
-                >View Project <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-img-wrapper">
-              <img src="./imgs/project 3 thumbnail.jpg" alt="Esketch" />
-            </div>
-            <div class="project-content">
-              <h3>Esketch Mobile</h3>
-              <p>
-                An Arabic-language educational mobile application designed to
-                help students access study materials and college news securely.
-              </p>
-              <div class="project-tech">
-                <span>React Native</span><span>Firebase</span><span>Redux</span>
-              </div>
-              <a
-                href="https://github.com/7MohabElkholy/Esketch"
-                class="project-link"
-                target="_blank"
-                rel="noopener noreferrer"
-                >View Repository <i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </article>
+      <div class="site-footer__giant-wrap" data-reveal>
+        <div class="site-footer__giant" data-wireframe aria-hidden="true">
+          <span class="site-footer__giant-text">MOHAB ELKHOLY</span>
+          <canvas class="site-footer__wireframe"></canvas>
         </div>
       </div>
-    </section>
 
-    <section id="contact" class="section">
-      <div class="container contact-container">
-        <div class="contact-info">
-          <h2>Let's build something exceptional.</h2>
-          <p>
-            Whether you need a robust enterprise platform, an AI-integrated
-            SaaS, or a high-end digital menu, I'm ready to bring your vision to
-            life.
-          </p>
-          <div class="social-links">
-            <a
-              href="mailto:7mohabelkholy@gmail.com"
-              class="social-icon"
-              aria-label="Email"
-              ><i class="far fa-envelope"></i
-            ></a>
-            <a
-              href="https://wa.me/+201551152503"
-              class="social-icon"
-              aria-label="WhatsApp"
-              ><i class="fab fa-whatsapp"></i
-            ></a>
-            <a
-              href="https://www.instagram.com/mohab___elkholy"
-              class="social-icon"
-              aria-label="Instagram"
-              ><i class="fab fa-instagram"></i
-            ></a>
-            <a
-              href="https://www.linkedin.com/in/mohabelkholy"
-              class="social-icon"
-              aria-label="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-          </div>
-        </div>
-        <form
-          class="contact-form"
-          action="https://formspree.io/f/xdklrabw"
-          method="POST"
-        >
-          <div class="input-group">
-            <input type="text" name="name" required placeholder=" " />
-            <label>Your Name</label>
-          </div>
-          <div class="input-group">
-            <input type="email" name="email" required placeholder=" " />
-            <label>Email Address</label>
-          </div>
-          <div class="input-group">
-            <textarea
-              name="message"
-              required
-              placeholder=" "
-              rows="5"
-            ></textarea>
-            <label>Project Details</label>
-          </div>
-          <button type="submit" class="btn btn-primary w-full">
-            Send Message <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
-      </div>
-    </section>
-
-    <footer>
-      <div class="container footer-flex">
-        <div class="logo">
-          <img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" />
-        </div>
-        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+      <div class="site-footer__bar">
+        <p>© 2026 Mohab Elkholy. All rights reserved.</p>
+        <p><a href="#top">Back to top</a></p>
       </div>
     </footer>
 
@@ -635,11 +594,13 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Mohab Elkholy",
-        "jobTitle": " Full-Stack Developer & UI/UX Designer",
+        "jobTitle": "Full-Stack Developer & UI/UX Designer",
         "url": "https://7mohabelkholy.github.io",
         "sameAs": [
           "https://www.instagram.com/mohab___elkholy",
-          "https://wa.me/+201551152503"
+          "https://wa.me/+201551152503",
+          "https://www.linkedin.com/in/mohabelkholy",
+          "https://github.com/7MohabElkholy"
         ],
         "skills": [
           "Web Development",

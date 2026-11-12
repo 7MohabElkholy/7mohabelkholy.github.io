@@ -45,53 +45,55 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>
-      (function () {
-        var t = localStorage.getItem("theme");
-        if (
-          t === "dark" ||
-          (t === null &&
-            window.matchMedia("(prefers-color-scheme:dark)").matches)
-        ) {
-          document.documentElement.classList.add("dark-theme");
-        }
-      })();
+      document.documentElement.classList.add('js');
     </script>
   </head>
   <body>
-    <nav class="floating-nav">
-      <a href="./index.html" class="logo"
-        ><img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" /></a>
-      <div class="nav-links">
-        <a href="./index.html#home">الرئيسية</a>
-        <a href="./index.html#skills">المهارات</a>
-        <a href="./index.html#projects">المشاريع</a>
-        <a href="./index.html#contact">التواصل</a>
-      </div>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
-          <i class="fas fa-moon"></i>
-        </button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
-    </nav>
+        <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
-    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
-      <button class="close-btn" id="closeMenuBtn" aria-label="إغلاق">
-        <i class="fas fa-times"></i>
-      </button>
-      <div class="mobile-links">
-        <a href="./index.html#home" class="mobile-nav-link">الرئيسية</a>
-        <a href="./index.html#skills" class="mobile-nav-link">المهارات</a>
-        <a href="./index.html#projects" class="mobile-nav-link">المشاريع</a>
-        <a href="./reviews.html" class="mobile-nav-link">آراء العملاء</a>
-        <a href="./index.html#contact" class="mobile-nav-link">التواصل</a>
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="./index.html" aria-label="مهاب الخولي — الرئيسية">
+          <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
+          <span class="wordmark__text">مهاب الخولي</span>
+        </a>
+        <nav class="site-nav" aria-label="التنقل الرئيسي">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="./index.html#home">الرئيسية</a></li>
+            <li><a class="site-nav__link" href="./index.html#projects">المشاريع</a></li>
+            <li><a class="site-nav__link" href="./index.html#skills">المهارات</a></li>
+            <li><a class="site-nav__link" href="./index.html#contact">التواصل</a></li>
+          </ul>
+        </nav>
+        <button class="site-menu-btn" type="button" aria-controls="siteDrawer" aria-expanded="false" aria-label="القائمة" data-menu-open>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-drawer" id="siteDrawer" data-drawer aria-hidden="true">
+      <div class="site-drawer__top">
+        <span class="kicker">القائمة</span>
+        <button class="site-drawer__close" type="button" aria-label="إغلاق" data-menu-close>إغلاق</button>
+      </div>
+      <nav class="site-drawer__nav" aria-label="قائمة الجوال">
+        <a href="./index.html#home" data-drawer-link>الرئيسية</a>
+        <a href="./index.html#projects" data-drawer-link>المشاريع</a>
+        <a href="./index.html#skills" data-drawer-link>المهارات</a>
+        <a href="./showcase.html" data-drawer-link>معرض التصاميم</a>
+        <a href="./reviews.html" data-drawer-link>آراء العملاء</a>
+        <a href="./index.html#contact" data-drawer-link>التواصل</a>
+      </nav>
+      <div class="site-drawer__foot">
+        <a href="mailto:7mohabelkholy@gmail.com">7mohabelkholy@gmail.com</a>
+        <span class="kicker">القاهرة، مصر</span>
       </div>
     </div>
 
-    <main class="showcase-main">
+<main class="showcase-main" id="main">
       <section class="showcase-section">
         <div class="container">
           <h1 class="section-title">معرض التصاميم</h1>
@@ -348,12 +350,13 @@
       <div class="modal-caption" id="modalCaption"></div>
     </div>
 
-    <footer style="margin-top: 100px">
-      <div class="container footer-flex">
-        <div class="logo">
-          <img src="./imgs/logo.svg" alt="Mohab Elkholy" class="logo-img" />
-        </div>
-        <p>&copy; 2026 Mohab Elkholy. All rights reserved.</p>
+        <footer class="page-footer">
+      <div class="page-footer__inner">
+        <a class="wordmark" href="./index.html" aria-label="مهاب الخولي — الرئيسية">
+          <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
+          <span class="wordmark__text">مهاب الخولي</span>
+        </a>
+        <p class="page-footer__meta">&copy; 2026 Mohab Elkholy. All rights reserved.</p>
       </div>
     </footer>
 
