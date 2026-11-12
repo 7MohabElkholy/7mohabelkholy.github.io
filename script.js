@@ -5,6 +5,17 @@
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  /* ---- full-bleed width ------------------------------------------------- */
+  var setViewportWidth = function () {
+    document.documentElement.style.setProperty(
+      '--viewport-w',
+      document.documentElement.clientWidth + 'px'
+    );
+  };
+  setViewportWidth();
+  window.addEventListener('resize', setViewportWidth, { passive: true });
+  window.addEventListener('orientationchange', setViewportWidth);
+
   /* ---- header state ---------------------------------------------------- */
   var header = document.querySelector('[data-header]');
   if (header) {

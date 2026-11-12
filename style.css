@@ -57,6 +57,8 @@
   /* space */
   --gutter: clamp(20px, 5vw, 72px);
   --maxw: clamp(1320px, 92vw, 2200px);
+  /* set to the scrollbar-excluded viewport width by script.js */
+  --viewport-w: 100vw;
   --header-h: 64px;
   --space-xs: 0.5rem;
   --space-s: 1rem;
@@ -417,7 +419,7 @@ ol {
   position: absolute;
   top: 0;
   left: 50%;
-  width: 100vw;
+  width: var(--viewport-w);
   height: 1px;
   transform: translateX(-50%);
   background: var(--line);
@@ -1010,8 +1012,8 @@ ol {
 .logo-marquee {
   padding: 56px 0;
   overflow: hidden;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: var(--viewport-w);
+  margin-left: calc(50% - var(--viewport-w) / 2);
 }
 
 .logo-marquee__track {
@@ -1349,8 +1351,8 @@ ol {
   position: relative;
   height: clamp(180px, 26vw, 520px);
   overflow: hidden;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: var(--viewport-w);
+  margin-left: calc(50% - var(--viewport-w) / 2);
   font-family: var(--font-display);
   font-stretch: 100%;
   font-weight: 620;
@@ -2236,8 +2238,8 @@ ol {
   grid-template-columns: var(--grid);
   column-gap: var(--grid-gap);
   align-items: end;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: var(--viewport-w);
+  margin-left: calc(50% - var(--viewport-w) / 2);
   margin-bottom: var(--space-xl);
   background: var(--ink);
   color: var(--paper);
