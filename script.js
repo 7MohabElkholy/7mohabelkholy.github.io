@@ -6,11 +6,17 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   /* ---- full-bleed width ------------------------------------------------- */
+  /* 100vw already matches the viewport on touch screens; only override it
+     when a classic scrollbar makes 100vw wider than the client area, which
+     would otherwise cause horizontal overflow. */
   var setViewportWidth = function () {
-    document.documentElement.style.setProperty(
-      '--viewport-w',
-      document.documentElement.clientWidth + 'px'
-    );
+    var root = document.documentElement;
+    var width = root.clientWidth;
+    if (width === window.innerWidth) {
+      root.style.removeProperty('--viewport-w');
+      return;
+    }
+    root.style.setProperty('--viewport-w', width + 'px');
   };
   setViewportWidth();
   window.addEventListener('resize', setViewportWidth, { passive: true });
@@ -155,19 +161,27 @@
       workHeading.parentElement.classList.add('is-work-in');
     };
     document.fonts.ready.then(function () {
-      prepareWorkTitle();
       if (reduceMotion.matches || !('IntersectionObserver' in window)) {
+        prepareWorkTitle();
         revealWorkHeading();
         return;
       }
       var workObserver = new IntersectionObserver(function (entries) {
         if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
-        revealWorkHeading();
         workObserver.disconnect();
-      }, { rootMargin: '0px 0px -20% 0px', threshold: 0 });
+        prepareWorkTitle();
+        var revealObserver = new IntersectionObserver(function (entries) {
+          if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+          revealWorkHeading();
+          revealObserver.disconnect();
+        }, { rootMargin: '0px 0px -20% 0px', threshold: 0 });
+        revealObserver.observe(workHeading);
+      }, { rootMargin: '150% 0px 150% 0px', threshold: 0 });
       workObserver.observe(workHeading);
     });
-    window.addEventListener('resize', prepareWorkTitle);
+    window.addEventListener('resize', function () {
+      if (workHeading.classList.contains('has-lines')) prepareWorkTitle();
+    });
     reduceMotion.addEventListener('change', function () {
       if (reduceMotion.matches) revealWorkHeading();
     });
@@ -329,41 +343,61 @@
       });
     };
 
-    var prepareSplit = function () {
-      splitTargets.forEach(function (target) {
-        if (target.mode === 'words') splitWords(target);
-        else if (target.mode === 'blocks') splitBlocks(target);
-        else splitLines(target);
-        target.el.classList.add('split-ready');
-      });
+    var splitTarget = function (target) {
+      if (target.mode === 'words') splitWords(target);
+      else if (target.mode === 'blocks') splitBlocks(target);
+      else splitLines(target);
+      target.prepared = true;
+      target.el.classList.add('split-ready');
     };
 
-    var revealAllSplit = function (observer) {
-      splitTargets.forEach(function (target) {
-        target.el.classList.add('is-in');
-        if (observer) observer.unobserve(target.el);
-      });
+    var prepareTarget = function (target) {
+      if (target.prepared) return;
+      splitTarget(target);
     };
 
     document.fonts.ready.then(function () {
       splitPrepared = true;
-      prepareSplit();
-      if (!('IntersectionObserver' in window) || reduceMotion.matches) {
-        revealAllSplit(null);
+      if (reduceMotion.matches) {
+        splitTargets.forEach(function (target) {
+          target.el.removeAttribute('data-split');
+        });
         return;
       }
-      var splitObserver = new IntersectionObserver(function (entries) {
+      if (!('IntersectionObserver' in window)) {
+        splitTargets.forEach(function (target) {
+          prepareTarget(target);
+          target.el.classList.add('is-in');
+        });
+        return;
+      }
+      var revealObserver = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
+          var target = entry.target.__splitTarget;
+          prepareTarget(target);
           entry.target.classList.add('is-in');
-          splitObserver.unobserve(entry.target);
+          revealObserver.unobserve(entry.target);
         });
       }, { threshold: 0, rootMargin: '0px 0px -15% 0px' });
+      var prepareObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          prepareTarget(entry.target.__splitTarget);
+          prepareObserver.unobserve(entry.target);
+        });
+      }, { threshold: 0, rootMargin: '150% 0px 150% 0px' });
       splitTargets.forEach(function (target) {
-        splitObserver.observe(target.el);
+        target.el.__splitTarget = target;
+        revealObserver.observe(target.el);
+        prepareObserver.observe(target.el);
       });
       reduceMotion.addEventListener('change', function () {
-        if (reduceMotion.matches) revealAllSplit(splitObserver);
+        if (!reduceMotion.matches) return;
+        splitTargets.forEach(function (target) {
+          if (target.prepared) target.el.classList.add('is-in');
+          else target.el.removeAttribute('data-split');
+        });
       });
     });
 
@@ -371,7 +405,11 @@
     window.addEventListener('resize', function () {
       if (!splitPrepared) return;
       window.clearTimeout(splitResizeTimer);
-      splitResizeTimer = window.setTimeout(prepareSplit, 160);
+      splitResizeTimer = window.setTimeout(function () {
+        splitTargets.forEach(function (target) {
+          if (target.prepared) splitTarget(target);
+        });
+      }, 160);
     });
   }
 
@@ -492,45 +530,40 @@
       window.addEventListener('scroll', skipScrolledEntry, { passive: true });
       window.addEventListener('pagehide', finishEntry);
       reduceMotion.addEventListener('change', skipReducedEntry);
-      window.setTimeout(finishEntry, 7000);
+      window.setTimeout(finishEntry, 4000);
       heroImage.loading = 'eager';
+      entryAnimations.push(heroImage.animate([
+        { transform: 'scale(1.3)' },
+        { transform: 'scale(1.14)' },
+        { transform: 'scale(1)' }
+      ], { duration: 2200, fill: 'both', easing: 'cubic-bezier(0.16, 1, 0.3, 1)' }));
       Promise.all([document.fonts.ready, heroImage.decode().catch(function () {})]).then(function () {
         if (entryFinished) return;
         var animateEntry = function (element, frames, options) {
           entryAnimations.push(element.animate(frames, Object.assign({ fill: 'both' }, options)));
         };
         document.body.classList.add('is-entering');
-        animateEntry(heroPortrait, [
-          { clipPath: 'inset(50% 50% 50% 50%)', offset: 0, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' },
-          { clipPath: 'inset(46% 40% 46% 40%)', offset: 1 / 3, easing: 'cubic-bezier(0.76, 0, 0.24, 1)' },
-          { clipPath: 'inset(0% 0% 0% 0%)', offset: 1 }
-        ], { duration: 3000 });
-        animateEntry(heroImage, [
-          { transform: 'scale(1.4)', offset: 0, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' },
-          { transform: 'scale(1.2)', offset: 1 / 3, easing: 'cubic-bezier(0.76, 0, 0.24, 1)' },
-          { transform: 'scale(1)', offset: 1 }
-        ], { duration: 3000 });
         heroTitle.querySelectorAll('.about-hero__letter').forEach(function (letter, index) {
           var glyph = document.createElement('span');
           glyph.className = 'hero-entry-glyph';
           glyph.textContent = letter.textContent;
           letter.replaceChildren(glyph);
           animateEntry(glyph, [{ transform: 'translateX(1em)' }, { transform: 'translateX(0)' }], {
-            duration: 2000, delay: 1000 + index * 10, easing: 'cubic-bezier(0.76, 0, 0.24, 1)'
+            duration: 900, delay: 120 + index * 8, easing: 'cubic-bezier(0.76, 0, 0.24, 1)'
           });
         });
         animateEntry(hero.querySelector('.about-hero__subtitle'), [
           { opacity: 0, transform: 'translateY(1em)' },
           { opacity: 1, transform: 'translateY(0)' }
-        ], { duration: 1000, delay: 1500, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+        ], { duration: 600, delay: 300, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
         header.querySelectorAll('.wordmark, .site-nav__link').forEach(function (link, index) {
           animateEntry(link, [{ opacity: 0, transform: 'translateX(30px)' }, { opacity: 1, transform: 'translateX(0)' }], {
-            duration: 600, delay: 1800 + index * 150, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'
+            duration: 450, delay: 520 + index * 70, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'
           });
         });
         hero.querySelectorAll('.fact-strip__item').forEach(function (item, index) {
           animateEntry(item, [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'translateY(0)' }], {
-            duration: 650, delay: 2200 + index * 80, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'
+            duration: 500, delay: 650 + index * 60, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'
           });
         });
         Promise.all(entryAnimations.map(function (animation) { return animation.finished; })).then(finishEntry, function () {});
@@ -540,8 +573,9 @@
 
   var wireframe = document.querySelector('[data-wireframe]');
   if (wireframe) {
-    document.fonts.ready.then(function () {
-      var canvas = wireframe.querySelector('canvas');
+    var startWireframe = function () {
+      document.fonts.ready.then(function () {
+        var canvas = wireframe.querySelector('canvas');
       var context = canvas.getContext('2d');
       if (!context) return;
       var text = wireframe.querySelector('.site-footer__giant-text');
@@ -758,6 +792,17 @@
       reduceMotion.addEventListener('change', updateAnimation);
       document.addEventListener('visibilitychange', updateAnimation);
     });
+    };
+    if (!('IntersectionObserver' in window) || reduceMotion.matches) {
+      startWireframe();
+    } else {
+      var wireframeObserver = new IntersectionObserver(function (entries) {
+        if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+        wireframeObserver.disconnect();
+        startWireframe();
+      }, { rootMargin: '120% 0px 120% 0px', threshold: 0 });
+      wireframeObserver.observe(wireframe);
+    }
   }
 
   /* ---- studio clocks (analog, local time via Intl) ----------------------- */

@@ -4,34 +4,44 @@
     <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NGhost ETA Case Study - Mohab Elkholy</title>
+    <title>ETA E-Invoicing — Egyptian Tax API · Mohab Elkholy</title>
     <link rel="stylesheet" href="style.css" />
-
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://7mohabelkholy.github.io/nghost.html" />
-    <meta name="description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
-    <meta name="author" content="Mohab Elkholy" />
-
-    <meta property="og:title" content="NGhost ETA Case Study - Mohab Elkholy" />
-    <meta property="og:description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
-    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/nghost/thumbnail.jpg" />
-    <meta property="og:image:alt" content="NGhost ETA Case Study - Mohab Elkholy" />
-    <meta property="og:url" content="https://7mohabelkholy.github.io/nghost.html" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NGhost ETA Case Study - Mohab Elkholy" />
-    <meta name="twitter:description" content="An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a…" />
-    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/nghost/thumbnail.jpg" />
-
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
       <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add('js');
     </script>
+
+    <meta name="theme-color" content="#eeeeee" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/eta.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="description" content="An Egyptian Tax Authority e-invoicing adapter that canonicalizes, signs and submits B2B invoices and B2C receipts, with a durable queue and audit trail." />
+    <meta name="keywords" content="ETA e-invoicing, Egyptian Tax Authority, B2B eInvoice, B2C eReceipt, CAdES-BES, CAdES signing, submission queue, Next.js, SQL Server" />
+    <meta name="author" content="Mohab Elkholy" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content="ETA E-Invoicing — Egyptian Tax API · Mohab Elkholy" />
+    <meta property="og:description" content="An Egyptian Tax Authority e-invoicing adapter that canonicalizes, signs and submits B2B invoices and B2C receipts, with a durable queue and audit trail." />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/og/eta.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ETA E-Invoicing — case study by Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/eta.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Mohab Elkholy" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ETA E-Invoicing — Egyptian Tax API · Mohab Elkholy" />
+    <meta name="twitter:description" content="An Egyptian Tax Authority e-invoicing adapter that canonicalizes, signs and submits B2B invoices and B2C receipts, with a durable queue and audit trail." />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/og/eta.jpg" />
+    <meta name="twitter:image:alt" content="ETA E-Invoicing — case study by Mohab Elkholy" />
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body>
         <a class="skip-link" href="#main">Skip to content</a>
@@ -75,7 +85,8 @@
       </div>
     </div>
 
-<section class="project-hero" id="main">
+<main id="main">
+    <section class="project-hero">
       <div class="project-hero-accent"></div>
       <div class="container">
         <a href="./index.html#projects" class="project-hero-back">
@@ -83,7 +94,7 @@
         </a>
         <div class="project-hero-info">
           <div class="badge">Case Study</div>
-          <h1>NGhost ETA — <span class="gradient-text">Egyptian Tax Authority e-invoicing on a Windows Server</span></h1>
+          <h1>ETA E-Invoicing — <span class="gradient-text">Egyptian Tax Authority B2B eInvoices and B2C eReceipts on a Windows Server</span></h1>
           <p class="project-hero-desc">An internal tax console that turns ordinary invoices into ETA-compliant B2B eInvoices and B2C eReceipts: canonicalization, CAdES-BES signing, a database-backed submission queue and full status history, built on Next.js 15, Express and SQL Server.</p>
           <div class="case-study-tags">
             <span class="case-study-tag">Next.js 15</span>
@@ -101,7 +112,7 @@
     <div class="container case-study-content">
       <div class="case-study-section">
         <h2>Project Overview</h2>
-        <p>NGhost ETA is the tax layer of an internal accounting system used by an Egyptian company that must submit every B2B invoice and B2C receipt to the Egyptian Tax Authority. Accountants keep working in the invoice screen they already know, while a background pipeline canonicalizes the document, signs it, submits it to ETA and polls until the authority returns VALID, INVALID or FAILED. Admins get a dashboard with connection state and submission KPIs, an invoice list that can be filtered by any ETA status, and a code registry that blocks products whose GS1/EGS code has not been approved yet.</p>
+        <p>ETA E-Invoicing is the tax layer of an internal accounting system used by an Egyptian company that must submit every B2B invoice and B2C receipt to the Egyptian Tax Authority. Accountants keep working in the invoice screen they already know, while a background pipeline canonicalizes the document, signs it, submits it to ETA and polls until the authority returns VALID, INVALID or FAILED. Admins get a dashboard with connection state and submission KPIs, an invoice list that can be filtered by any ETA status, and a code registry that blocks products whose GS1/EGS code has not been approved yet.</p>
         <p>The project is built around a hard separation: the internal accounting domain stays authoritative and ETA is treated as an adapter behind the backend. That decision shapes everything else, from the immutable TaxDocument snapshot that stores each serialized payload and its version, to the transactional submission queue that keeps an HTTP request from ever waiting on a tax authority, to the four interchangeable signing modes (mock, soft .p12, cloud HSM, USB PKCS#11 token). The whole stack runs on a single Windows Server with SQL Server, and nothing in the browser ever sees an ETA credential.</p>
       </div>
 
@@ -131,39 +142,39 @@
         <h2>Key Features</h2>
         <div class="feature-grid">
           <div class="feature-card">
-            <h4>B2B eInvoices (ETA Invoice v1.0)</h4>
+            <h3>B2B eInvoices (ETA Invoice v1.0)</h3>
             <p>Buyer and seller data, line items, taxes and totals are validated before submission, then sent through the EInvoice builder to the documents submission endpoint.</p>
           </div>
           <div class="feature-card">
-            <h4>B2C eReceipts (ETA Receipt v1.2)</h4>
+            <h3>B2C eReceipts (ETA Receipt v1.2)</h3>
             <p>POS sales are submitted as receipts, including the rolling previousUUID chain that keeps each receipt linked to the one before it.</p>
           </div>
           <div class="feature-card">
-            <h4>Submission queue with retries and polling</h4>
+            <h3>Submission queue with retries and polling</h3>
             <p>A worker drives every document from queued to SUBMITTED and then polls for validation, with attempt tracking, scheduled retries and a startup sweep that recovers orphaned jobs.</p>
           </div>
           <div class="feature-card">
-            <h4>ETA code management</h4>
+            <h3>ETA code management</h3>
             <p>Published GS1/EGS codes can be searched, EGS requests are submitted from the console, and invoices cannot be issued for a product whose code is not APPROVED.</p>
           </div>
           <div class="feature-card">
-            <h4>Invoice workspace with authoritative totals</h4>
+            <h3>Invoice workspace with authoritative totals</h3>
             <p>Customers, products, line items and taxes are edited in one screen; totals come from the backend tax service and the invoice moves from DRAFT to submitted in a single action.</p>
           </div>
           <div class="feature-card">
-            <h4>Operations dashboard</h4>
+            <h3>Operations dashboard</h3>
             <p>An ETA connection card plus eight KPIs: total invoices, B2B, B2C, valid, invalid, pending, pending EGS codes and today's sales in EGP.</p>
           </div>
           <div class="feature-card">
-            <h4>Status-filtered invoice list</h4>
+            <h3>Status-filtered invoice list</h3>
             <p>Every document type and status is visible in one table with the ETA UUID, truncated for scanning, and a filter for DRAFT, QUEUED, SUBMITTED, VALID and INVALID.</p>
           </div>
           <div class="feature-card">
-            <h4>Roles and audit trail</h4>
+            <h3>Roles and audit trail</h3>
             <p>ADMIN, ACCOUNTANT and EMPLOYEE roles gate the console, and every write is recorded in an AuditLog for review.</p>
           </div>
           <div class="feature-card">
-            <h4>Preprod and mock guardrails</h4>
+            <h3>Preprod and mock guardrails</h3>
             <p>Mock mode is on by default for local work, with a deterministic VALID after three seconds and a previewable INVALID path, and the environment is always visible in the shell.</p>
           </div>
         </div>
@@ -238,10 +249,10 @@
         <h2>Screenshots</h2>
         <div style="display: flex; flex-direction: column; gap: 60px">
           <div class="screenshot-placeholder">
-            <img src="./imgs/nghost/dashboard.webp" alt="NGhost ETA dashboard with the ETA connection card and eight submission KPIs" loading="lazy" />
+            <img src="./imgs/eta/dashboard.webp" alt="ETA E-Invoicing dashboard with the ETA connection card and eight submission KPIs" loading="lazy" width="1920" height="1200" decoding="async" />
           </div>
           <div class="screenshot-placeholder">
-            <img src="./imgs/nghost/invoices.webp" alt="Invoice list filtered by ETA submission status with document UUIDs and totals" loading="lazy" />
+            <img src="./imgs/eta/invoices.webp" alt="Invoice list filtered by ETA submission status with document UUIDs and totals" loading="lazy" width="1920" height="1200" decoding="async" />
           </div>
         </div>
       </div>
@@ -257,13 +268,47 @@
         </ul>
       </div>
 
+      <div class="case-study-section" id="faq">
+        <h2>Common questions</h2>
+        <div class="faq">
+          <article class="faq__item">
+            <h3 class="faq__q">What is ETA E-Invoicing?</h3>
+            <p class="faq__a">
+              ETA E-Invoicing is an internal tax console built by Mohab Elkholy
+              that turns ordinary invoices into Egyptian Tax Authority-compliant
+              B2B eInvoices and B2C eReceipts, with canonicalization, CAdES-BES
+              signing, a database-backed submission queue and full status
+              history.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">What does the ETA adapter handle?</h3>
+            <p class="faq__a">
+              It validates and canonicalizes each document, applies CAdES-BES
+              signatures, queues submissions durably, tracks every status change
+              and keeps an audit trail for finance teams.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">What is ETA E-Invoicing built with?</h3>
+            <p class="faq__a">
+              Next.js 15 and React 18 with TypeScript and Tailwind CSS on the
+              front end; Node.js, Express 4, Zod, JWT and bcrypt on the back end;
+              SQL Server with Prisma for data.
+            </p>
+          </article>
+        </div>
+      </div>
+
       <div class="case-study-actions">
-        <a href="mailto:7mohabelkholy@gmail.com?subject=NGhost%20ETA%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
-        <a href="mailto:7mohabelkholy@gmail.com?subject=NGhost%20ETA%20integration" class="btn btn-outline">Ask about the ETA integration</a>
+        <a href="mailto:7mohabelkholy@gmail.com?subject=ETA%20E-Invoicing%20walkthrough" class="btn btn-primary">Request a walkthrough</a>
+        <a href="mailto:7mohabelkholy@gmail.com?subject=ETA%20e-invoicing%20integration" class="btn btn-outline">Ask about the ETA integration</a>
       </div>
     </div>
 
-        <footer class="page-footer">
+        </main>
+
+    <footer class="page-footer">
       <div class="page-footer__inner">
         <a class="wordmark" href="./index.html" aria-label="Mohab Elkholy — home">
           <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
@@ -274,5 +319,115 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://7mohabelkholy.github.io/eta.html#app",
+      "name": "ETA E-Invoicing",
+      "headline": "ETA E-Invoicing — Egyptian Tax Authority B2B eInvoices and B2C eReceipts on a Windows Server",
+      "description": "An Egyptian Tax Authority e-invoicing adapter that canonicalizes, signs and submits B2B invoices and B2C receipts, with a durable queue and audit trail.",
+      "url": "https://7mohabelkholy.github.io/eta.html",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://7mohabelkholy.github.io/imgs/og/eta.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows",
+      "author": {
+        "@type": "Person",
+        "@id": "https://7mohabelkholy.github.io/#person",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://7mohabelkholy.github.io/#person",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "keywords": "ETA e-invoicing, Egyptian Tax Authority, B2B eInvoice, B2C eReceipt, CAdES-BES, CAdES signing, submission queue, Next.js, SQL Server",
+      "inLanguage": "en",
+      "dateModified": "2026-11-12",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://7mohabelkholy.github.io/#website",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://7mohabelkholy.github.io/eta.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://7mohabelkholy.github.io/eta.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://7mohabelkholy.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://7mohabelkholy.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ETA E-Invoicing",
+          "item": "https://7mohabelkholy.github.io/eta.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://7mohabelkholy.github.io/eta.html#faq",
+      "url": "https://7mohabelkholy.github.io/eta.html",
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".faq__q",
+          ".faq__a"
+        ]
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is ETA E-Invoicing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ETA E-Invoicing is an internal tax console built by Mohab Elkholy that turns ordinary invoices into Egyptian Tax Authority-compliant B2B eInvoices and B2C eReceipts, with canonicalization, CAdES-BES signing, a database-backed submission queue and full status history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the ETA adapter handle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It validates and canonicalizes each document, applies CAdES-BES signatures, queues submissions durably, tracks every status change and keeps an audit trail for finance teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is ETA E-Invoicing built with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Next.js 15 and React 18 with TypeScript and Tailwind CSS on the front end; Node.js, Express 4, Zod, JWT and bcrypt on the back end; SQL Server with Prisma for data."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+  
   </body>
 </html>

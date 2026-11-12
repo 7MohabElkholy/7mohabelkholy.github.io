@@ -4,34 +4,44 @@
     <meta name="p:domain_verify" content="b296a7d4ea199bfc1d724e6502fd68cd" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ClientDesk Case Study - Mohab Elkholy</title>
+    <title>ClientDesk — Arabic Licence Console · Mohab Elkholy</title>
     <link rel="stylesheet" href="style.css" />
-
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://7mohabelkholy.github.io/clientdesk.html" />
-    <meta name="description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
-    <meta name="author" content="Mohab Elkholy" />
-
-    <meta property="og:title" content="ClientDesk Case Study - Mohab Elkholy" />
-    <meta property="og:description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
-    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/clientdesk/thumbnail.jpg" />
-    <meta property="og:image:alt" content="ClientDesk Case Study - Mohab Elkholy" />
-    <meta property="og:url" content="https://7mohabelkholy.github.io/clientdesk.html" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ClientDesk Case Study - Mohab Elkholy" />
-    <meta name="twitter:description" content="An Arabic-first admin console for selling and renewing software licences. ClientDesk keeps Sanad's plan-based licences and Mansa's site licences in one RTL…" />
-    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/clientdesk/thumbnail.jpg" />
-
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
       <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       document.documentElement.classList.add('js');
     </script>
+
+    <meta name="theme-color" content="#eeeeee" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://7mohabelkholy.github.io/clientdesk.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="description" content="ClientDesk is an Arabic RTL admin console for issuing and renewing software licences across Sanad and Mansa, with plans, expiry and payments." />
+    <meta name="keywords" content="ClientDesk, licence management, software licences, Arabic RTL admin, Supabase, plan limits, expiry tracking, Next.js" />
+    <meta name="author" content="Mohab Elkholy" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content="ClientDesk — Arabic Licence Console · Mohab Elkholy" />
+    <meta property="og:description" content="ClientDesk is an Arabic RTL admin console for issuing and renewing software licences across Sanad and Mansa, with plans, expiry and payments." />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/og/clientdesk.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ClientDesk — case study by Mohab Elkholy" />
+    <meta property="og:url" content="https://7mohabelkholy.github.io/clientdesk.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Mohab Elkholy" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ClientDesk — Arabic Licence Console · Mohab Elkholy" />
+    <meta name="twitter:description" content="ClientDesk is an Arabic RTL admin console for issuing and renewing software licences across Sanad and Mansa, with plans, expiry and payments." />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/og/clientdesk.jpg" />
+    <meta name="twitter:image:alt" content="ClientDesk — case study by Mohab Elkholy" />
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body>
         <a class="skip-link" href="#main">Skip to content</a>
@@ -75,7 +85,8 @@
       </div>
     </div>
 
-<section class="project-hero" id="main">
+<main id="main">
+    <section class="project-hero">
       <div class="project-hero-accent"></div>
       <div class="container">
         <a href="./index.html#projects" class="project-hero-back">
@@ -130,39 +141,39 @@
         <h2>Key Features</h2>
         <div class="feature-grid">
           <div class="feature-card">
-            <h4>Licence registry table</h4>
+            <h3>Licence registry table</h3>
             <p>Every Sanad licence appears with its 6-digit code, customer, plan, expiry date, payment progress and status, ordered by newest first and rendered from a single joined query.</p>
           </div>
           <div class="feature-card">
-            <h4>Derived status pills</h4>
+            <h3>Derived status pills</h3>
             <p>Active and expired states come from the record itself — flag plus expiry for Sanad, activation window for Mansa — and are displayed as compact green or red pills rather than booleans an operator has to interpret.</p>
           </div>
           <div class="feature-card">
-            <h4>Payment progress per licence</h4>
+            <h3>Payment progress per licence</h3>
             <p>Mansa's remaining_payments and payments_done counters are shown as &quot;remaining / done&quot; pairs so a renewal conversation starts with numbers instead of a search.</p>
           </div>
           <div class="feature-card">
-            <h4>Plans grid with limits</h4>
+            <h3>Plans grid with limits</h3>
             <p>Six plan tiers across both products, each with an annual price in SAR, a students/teachers/groups breakdown and an active-licence count, sized to compare three tiers on one screen.</p>
           </div>
           <div class="feature-card">
-            <h4>Create and edit routes for every entity</h4>
+            <h3>Create and edit routes for every entity</h3>
             <p>Licences, plans and Mansa records each have new and edit screens built from shared form components, with a plan selector, a date input and an active toggle that mirror the database fields.</p>
           </div>
           <div class="feature-card">
-            <h4>Authenticated dashboard</h4>
+            <h3>Authenticated dashboard</h3>
             <p>Email and password sign-in through Supabase Auth, cookie sessions refreshed by middleware, and a proxy guard that sends unauthenticated visitors away from /dashboard and signed-in visitors straight to it.</p>
           </div>
           <div class="feature-card">
-            <h4>Inline feedback, no dead buttons</h4>
+            <h3>Inline feedback, no dead buttons</h3>
             <p>Forms submit through Server Actions wired to useActionState, with pending labels, disabled submits and toast confirmations or errors — so an operator always knows whether a save is running, done or rejected.</p>
           </div>
           <div class="feature-card">
-            <h4>Token-driven design system</h4>
+            <h3>Token-driven design system</h3>
             <p>Semantic tokens for colour, spacing and type are imported into the Tailwind 4 stylesheet and consumed as utilities, with Card and Button primitives handling the 8px card radius, 6px control radius and green hierarchy in one place.</p>
           </div>
           <div class="feature-card">
-            <h4>Product-grouped navigation</h4>
+            <h3>Product-grouped navigation</h3>
             <p>The landing dashboard, the sidebar and the page headers all group work by product, with active states driven by the current path so the operator always knows which product's records are on screen.</p>
           </div>
         </div>
@@ -222,10 +233,10 @@
         <h2>Screenshots</h2>
         <div style="display: flex; flex-direction: column; gap: 60px">
           <div class="screenshot-placeholder">
-            <img src="./imgs/clientdesk/licenses.webp" alt="ClientDesk licences table in Arabic with 6-digit codes, plan names, Arabic expiry dates, payment counters and status pills" loading="lazy" />
+            <img src="./imgs/clientdesk/licenses.webp" alt="ClientDesk licences table in Arabic with 6-digit codes, plan names, Arabic expiry dates, payment counters and status pills" loading="lazy" width="1920" height="1200" decoding="async" />
           </div>
           <div class="screenshot-placeholder">
-            <img src="./imgs/clientdesk/plans.webp" alt="ClientDesk plans grid showing Sanad and Mansa tiers with annual prices in SAR, seat limits and active licence counts" loading="lazy" />
+            <img src="./imgs/clientdesk/plans.webp" alt="ClientDesk plans grid showing Sanad and Mansa tiers with annual prices in SAR, seat limits and active licence counts" loading="lazy" width="1920" height="1200" decoding="async" />
           </div>
         </div>
       </div>
@@ -246,7 +257,9 @@
       </div>
     </div>
 
-        <footer class="page-footer">
+        </main>
+
+    <footer class="page-footer">
       <div class="page-footer__inner">
         <a class="wordmark" href="./index.html" aria-label="Mohab Elkholy — home">
           <img class="wordmark__img" src="./imgs/logo.svg" alt="" width="22" height="21" />
@@ -257,5 +270,78 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://7mohabelkholy.github.io/clientdesk.html#app",
+      "name": "ClientDesk",
+      "headline": "ClientDesk — Arabic licence administration for two products",
+      "description": "ClientDesk is an Arabic RTL admin console for issuing and renewing software licences across Sanad and Mansa, with plans, expiry and payments.",
+      "url": "https://7mohabelkholy.github.io/clientdesk.html",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://7mohabelkholy.github.io/imgs/og/clientdesk.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "author": {
+        "@type": "Person",
+        "@id": "https://7mohabelkholy.github.io/#person",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://7mohabelkholy.github.io/#person",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "keywords": "ClientDesk, licence management, software licences, Arabic RTL admin, Supabase, plan limits, expiry tracking, Next.js",
+      "inLanguage": "en",
+      "dateModified": "2026-11-12",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://7mohabelkholy.github.io/#website",
+        "name": "Mohab Elkholy",
+        "url": "https://7mohabelkholy.github.io/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://7mohabelkholy.github.io/clientdesk.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://7mohabelkholy.github.io/clientdesk.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://7mohabelkholy.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://7mohabelkholy.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ClientDesk",
+          "item": "https://7mohabelkholy.github.io/clientdesk.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  
   </body>
 </html>

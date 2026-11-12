@@ -9,8 +9,8 @@
   font-style: normal;
   font-weight: 100 900;
   font-stretch: 62% 125%;
-  /* block, not swap: the hero letter animation must never run in a fallback face */
-  font-display: block;
+  /* preloaded and small; optional avoids a late swap reflowing long headings */
+  font-display: optional;
   src: url('./fonts/archivo-latin-var.woff2') format('woff2');
 }
 
@@ -20,6 +20,26 @@
   font-weight: 400;
   font-display: swap;
   src: url('./fonts/fragmentmono-latin.woff2') format('woff2');
+}
+
+/* metric-matched fallbacks: Arial and Consolas are scaled to the web fonts'
+   average advance width so the swap late in load doesn't reflow text */
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial'), local('Helvetica'), local('Liberation Sans');
+  size-adjust: 101.29%;
+  ascent-override: 86.68%;
+  descent-override: 20.73%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Fragment Mono Fallback';
+  src: local('Consolas'), local('Liberation Mono');
+  size-adjust: 112.4%;
+  ascent-override: 84.52%;
+  descent-override: 22.24%;
+  line-gap-override: 0%;
 }
 
 :root {
@@ -33,8 +53,8 @@
   --signal: #d9481c;
 
   /* type */
-  --font-display: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-mono: 'Fragment Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --font-display: 'Archivo', 'Archivo Fallback', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'Fragment Mono', 'Fragment Mono Fallback', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
   --step--1: 0.8125rem;   /* 13 */
   --step-0: 1rem;         /* 16 */
@@ -412,6 +432,17 @@ ol {
 /* full-bleed hairline: section boundaries run past the page gutter */
 .section--ruled {
   position: relative;
+}
+
+/* off-screen sections are laid out and painted only as they approach the
+   viewport; the intrinsic size keeps the scrollbar stable until then */
+.section--work,
+.section--experience,
+.section--service,
+.section--faq,
+.site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
 
 .section--ruled::before {
@@ -1701,10 +1732,6 @@ ol {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .js .page-home:not(.is-entered) .about-hero__portrait {
-    clip-path: inset(50%);
-  }
-
   .js .page-home:not(.is-entered) .about-hero__letters {
     visibility: hidden;
   }
@@ -2879,11 +2906,13 @@ body.has-drawer {
   border-bottom: 1px solid var(--line);
 }
 
-.feature-card h4 {
+.feature-card :is(h3, h4) {
+  margin-top: 0;
   margin-bottom: 6px;
   font-size: var(--step-1);
   font-weight: 620;
   letter-spacing: -0.01em;
+  line-height: var(--leading-tight);
 }
 
 .feature-card p {
@@ -3153,6 +3182,8 @@ body.has-drawer {
 .photo-grid {
   columns: 3;
   column-gap: var(--space-s);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 2400px;
 }
 
 .photo-grid-item {
@@ -3228,7 +3259,7 @@ body.has-drawer {
 
 /* Arabic pages read better in a humanist Arabic face than Archivo */
 [dir='rtl'] {
-  --font-display: 'Tajawal', 'Archivo', 'Segoe UI', Tahoma, sans-serif;
+  --font-display: 'Tajawal', 'Archivo', 'Archivo Fallback', 'Segoe UI', Tahoma, sans-serif;
 }
 
 [dir='rtl'] .showcase-section .section-title,
@@ -3303,4 +3334,88 @@ body.has-drawer {
 [dir='rtl'] .case-study-section p,
 [dir='rtl'] .case-study-section li {
   text-align: right;
+}
+
+/* ==========================================================================
+   Questions — visible answers for search and answer engines
+   ========================================================================== */
+
+.section--faq .section-head-display {
+  margin-bottom: var(--space-m);
+}
+
+.faq {
+  counter-reset: faq;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 6vw, 6rem);
+}
+
+.faq__item {
+  counter-increment: faq;
+  position: relative;
+  border-top: 1px solid var(--line);
+  padding: var(--space-m) 0 var(--space-l);
+}
+
+.faq__q {
+  position: relative;
+  padding-left: 2.6rem;
+  font-size: var(--step-2);
+  font-stretch: var(--width-wide);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.faq__q::before {
+  content: counter(faq, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--ink-60);
+}
+
+.faq__a {
+  margin-top: var(--space-s);
+  max-width: 46ch;
+  color: var(--ink-80);
+  line-height: var(--leading-body);
+}
+
+@media (max-width: 780px) {
+  .faq {
+    grid-template-columns: 1fr;
+  }
+  .faq__item {
+    padding-bottom: var(--space-m);
+  }
+}
+
+[dir='rtl'] .faq__q {
+  padding-left: 0;
+  padding-right: 2.6rem;
+}
+
+[dir='rtl'] .faq__q::before {
+  left: auto;
+  right: 0;
+}
+
+.reviews-fallback {
+  margin-top: var(--space-m);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.04em;
+  color: var(--ink-60);
+}
+
+.reviews-fallback a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }

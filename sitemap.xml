@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://7mohabelkholy.github.io/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/og/home.jpg</image:loc>
+      <image:title>Mohab Elkholy — full-stack developer and UI/UX designer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/vocsas.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/vocsas/thumbnail.jpg</image:loc>
+      <image:title>VOC CX — Arabic voice-of-customer platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/almukhtar.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/almukhtar/thumbnail.jpg</image:loc>
+      <image:title>Almukhtar — Arabic-first learning platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/sanad.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/sanad/thumbnail.jpg</image:loc>
+      <image:title>Sanad — local-first desktop app for tutoring centers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/recall.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/recall/thumbnail.jpg</image:loc>
+      <image:title>Recall — offline Android link library with on-device search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/eta.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/eta/thumbnail.jpg</image:loc>
+      <image:title>ETA E-Invoicing — Egyptian Tax Authority adapter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/hader.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/hader/thumbnail.jpg</image:loc>
+      <image:title>Hader — Arabic-first education network console</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/knzit.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/knzit/thumbnail.jpg</image:loc>
+      <image:title>Knzit — bilingual agency site and headless CMS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/synex.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/synex/thumbnail.jpg</image:loc>
+      <image:title>Synex — modular desktop ERP built with Tauri and Rust</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/clientdesk.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/clientdesk/thumbnail.jpg</image:loc>
+      <image:title>ClientDesk — Arabic RTL licence admin console</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/mansa.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/mansa/thumbnail.jpg</image:loc>
+      <image:title>Mansa — digital learning platform for Egyptian secondary education</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/reachdesk.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/reachdesk/thumbnail.jpg</image:loc>
+      <image:title>ReachDesk — WhatsApp outreach CRM desktop app</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/consilium.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/consilium/thumbnail.jpg</image:loc>
+      <image:title>Consilium — multi-model AI council chat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/awegz.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/awegz/thumbnail.jpg</image:loc>
+      <image:title>Awegz — Arabic text to summaries and quizzes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/matgr.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://7mohabelkholy.github.io/imgs/matgr/thumbnail.jpg</image:loc>
+      <image:title>E-commerce platform for the Egyptian market</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/showcase.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://7mohabelkholy.github.io/reviews.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

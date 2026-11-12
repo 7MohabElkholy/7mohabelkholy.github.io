@@ -10,25 +10,42 @@
     <meta name="theme-color" content="#eeeeee" />
     <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://7mohabelkholy.github.io/" />
-    <meta name="robots" content="index, follow" />
-    <meta name="keywords" content="Mohab Elkholy, Full-Stack Developer, UI/UX Designer, React, Next.js, React Native, AI Integration, RTL, Portfolio, Damanhour, Egypt" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="keywords" content="Mohab Elkholy, مهاب الخولي, Full-Stack Developer, UI/UX Designer, React, Next.js, React Native, AI Integration, RTL, Portfolio, Damanhour, Egypt" />
+    <meta name="geo.region" content="EG-BH" />
+    <meta name="geo.placename" content="Damanhour, Beheira, Egypt" />
+    <meta name="geo.position" content="31.0341;30.4682" />
+    <meta name="ICBM" content="31.0341, 30.4682" />
+    <link rel="me" href="https://github.com/7MohabElkholy" />
+    <link rel="me" href="https://www.linkedin.com/in/mohabelkholy" />
+    <link rel="me" href="https://www.instagram.com/mohab___elkholy" />
 
     <meta property="og:title" content="Mohab Elkholy · Full-stack developer &amp; designer" />
     <meta property="og:description" content="Arabic-first web, mobile and desktop products for founder-led teams, designed and built end to end in Damanhour, Egypt." />
-    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/portarit.webp" />
-    <meta property="og:image:alt" content="Portrait of Mohab Elkholy" />
+    <meta property="og:image" content="https://7mohabelkholy.github.io/imgs/og/home.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mohab Elkholy — full-stack developer and UI/UX designer, Damanhour, Egypt" />
     <meta property="og:url" content="https://7mohabelkholy.github.io/" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mohab Elkholy" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_EG" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Mohab Elkholy · Full-stack developer &amp; designer" />
     <meta name="twitter:description" content="Arabic-first web, mobile and desktop products for founder-led teams, designed and built end to end in Damanhour, Egypt." />
-    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/portarit.webp" />
+    <meta name="twitter:image" content="https://7mohabelkholy.github.io/imgs/og/home.jpg" />
+    <meta name="twitter:image:alt" content="Mohab Elkholy — full-stack developer and UI/UX designer" />
 
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
+    <link rel="preload" href="./imgs/portarit.webp" as="image" fetchpriority="high" />
     <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/fragmentmono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
@@ -70,6 +87,7 @@
         <a href="#skills" data-drawer-link>Expertise</a>
         <a href="showcase.html" data-drawer-link>Design showcase</a>
         <a href="reviews.html" data-drawer-link>Reviews</a>
+        <a href="#faq" data-drawer-link>Questions</a>
         <a href="#contact" data-drawer-link>Contact</a>
       </nav>
       <div class="site-drawer__foot">
@@ -90,13 +108,13 @@
 
         <div class="about-hero__intro" data-reveal>
           <p class="about-hero__subtitle">
-            I'm Mohab. Four years freelance, designing and building
-            Arabic-first products: from first sketch to the version people
-            open every day. VOC CX and Almukhtar are both live.
+            I'm Mohab Elkholy. Four years freelance, designing and
+            building Arabic-first products: from first sketch to the version
+            people open every day. VOC CX and Almukhtar are both live.
           </p>
         </div>
 
-        <figure class="about-hero__portrait" data-reveal>
+        <figure class="about-hero__portrait">
           <img
             class="about-hero__img"
             src="./imgs/portarit.webp"
@@ -104,6 +122,7 @@
             width="448"
             height="854"
             sizes="(max-width: 900px) 92vw, 520px"
+            fetchpriority="high"
           />
         </figure>
 
@@ -140,7 +159,7 @@
           <li class="work-item work-item--full" data-reveal>
             <a class="work-item__link" href="vocsas.html">
               <figure class="work-item__media">
-                <img class="work-item__img" src="./imgs/vocsas/thumbnail.jpg" alt="VOC CX" width="1500" height="1000" loading="eager" sizes="(max-width: 720px) 92vw, 1160px" />
+                <img class="work-item__img" src="./imgs/vocsas/thumbnail.jpg" alt="VOC CX" width="1500" height="1000" loading="lazy" decoding="async" sizes="(max-width: 720px) 92vw, 1160px" />
               </figure>
               <div class="work-item__meta">
                 <h3 class="work-item__title">VOC CX</h3>
@@ -208,9 +227,9 @@
               </a>
             </li>
             <li>
-              <a class="archive__row" href="nghost.html">
+              <a class="archive__row" href="eta.html">
                 <span class="archive__year">05</span>
-                <span class="archive__title">NGhost ETA
+                <span class="archive__title">ETA E-Invoicing
                   <span class="archive__summary">Egyptian Tax Authority e-invoicing adapter with CAdES-BES signing, a durable submission queue and full audit trail.</span>
                 </span>
                 <span class="archive__client">Next.js · Express · SQL Server</span>
@@ -447,6 +466,67 @@
         </div>
       </section>
 
+      <section id="faq" class="section section--faq section--ruled" aria-labelledby="faq-title">
+        <header class="section-head-display" data-reveal>
+          <h2 id="faq-title" class="display-title">Questions</h2>
+        </header>
+        <div class="faq" data-reveal>
+          <article class="faq__item">
+            <h3 class="faq__q">What does Mohab Elkholy do?</h3>
+            <p class="faq__a">
+              I design and build software end to end: product interfaces in
+              Figma, web apps in Next.js and React, mobile apps with Expo, and
+              desktop tools in Electron or Tauri. I also own the APIs, data
+              models and AI features behind them.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">Where is Mohab Elkholy based, and which time zones does he work with?</h3>
+            <p class="faq__a">
+              Damanhour, Egypt, on GMT+2. I work with teams across the Middle
+              East, Europe and the US, with morning overlap for Europe and late
+              afternoon overlap for the US east coast.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">Does Mohab Elkholy build Arabic-first and RTL products?</h3>
+            <p class="faq__a">
+              Yes. Arabic-first products are the core of the portfolio: RTL
+              layout architecture, Arabic typography, bilingual Arabic/English
+              UX, and AI features tuned for Arabic text rather than translated
+              from English.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">What has Mohab Elkholy shipped?</h3>
+            <p class="faq__a">
+              VOC CX, a live multi-tenant voice-of-customer platform; Almukhtar,
+              an Arabic learning platform with live lectures; Sanad, a
+              local-first desktop app for tutoring centers; plus Mansa, Synex
+              ERP, ClientDesk, Recall and others.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">What is Mohab Elkholy's stack?</h3>
+            <p class="faq__a">
+              Next.js, React 19, TypeScript, React Native and Expo, Node.js,
+              Tailwind CSS, Supabase and PostgreSQL, SQL Server, SQLite,
+              Electron, Tauri 2 with Rust, and AI tooling such as Groq, Gemini,
+              Hugging Face, ONNX and Whisper.
+            </p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">Is Mohab Elkholy available for new work?</h3>
+            <p class="faq__a">
+              Yes, for select freelance engagements. Send a brief with the
+              product, timeline and budget range; I reply within two working
+              days. Email 7mohabelkholy@gmail.com or message +20 155 115 2503 on
+              WhatsApp.
+            </p>
+          </article>
+        </div>
+      </section>
+
       <section id="clients" class="section section--clients" aria-label="Toolkit">
         <div class="clients__panel">
           <div class="logo-marquee">
@@ -531,6 +611,7 @@
 
         <div class="site-footer__aside" data-reveal>
           <form class="brief" action="https://formspree.io/f/xdklrabw" method="POST">
+            <input type="hidden" name="_next" value="https://7mohabelkholy.github.io/thank-you.html" />
             <p class="brief__title">Send a brief</p>
             <label class="brief__field">
               <span>Your name</span>
@@ -586,7 +667,7 @@
       </div>
 
       <div class="site-footer__bar">
-        <p>© 2026 Mohab Elkholy. All rights reserved.</p>
+        <p>© 2026 Mohab Elkholy. All rights reserved. · Updated November 2026</p>
         <p><a href="#top">Back to top</a></p>
       </div>
     </footer>
@@ -594,32 +675,227 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Mohab Elkholy",
-        "jobTitle": "Full-Stack Developer & UI/UX Designer",
-        "description": "Full-stack developer and UI/UX designer building Arabic-first web, mobile and desktop products for founder-led teams.",
-        "url": "https://7mohabelkholy.github.io",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Damanhour",
-          "addressRegion": "Beheira",
-          "addressCountry": "EG"
-        },
-        "sameAs": [
-          "https://www.instagram.com/mohab___elkholy",
-          "https://wa.me/+201551152503",
-          "https://www.linkedin.com/in/mohabelkholy",
-          "https://github.com/7MohabElkholy"
-        ],
-        "skills": [
-          "Web Development",
-          "UI/UX",
-          "React",
-          "Next.js",
-          "React Native",
-          "Tailwind CSS",
-          "AI Integration",
-          "RTL Optimization"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://7mohabelkholy.github.io/#person",
+            "name": "Mohab Elkholy",
+            "alternateName": ["مهاب الخولي", "Mohab"],
+            "jobTitle": "Full-stack developer & UI/UX designer",
+            "description": "Full-stack developer and UI/UX designer in Damanhour, Egypt, building Arabic-first web, mobile and desktop products for founder-led teams.",
+            "url": "https://7mohabelkholy.github.io/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://7mohabelkholy.github.io/imgs/og/home.jpg",
+              "width": 1200,
+              "height": 630
+            },
+            "email": "mailto:7mohabelkholy@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Damanhour",
+              "addressRegion": "Beheira",
+              "addressCountry": "EG"
+            },
+            "areaServed": [
+              { "@type": "Country", "name": "Egypt" },
+              { "@type": "Place", "name": "Middle East and North Africa" },
+              { "@type": "Place", "name": "Worldwide" }
+            ],
+            "knowsLanguage": [
+              { "@type": "Language", "name": "Arabic", "alternateName": "ar" },
+              { "@type": "Language", "name": "English", "alternateName": "en" }
+            ],
+            "sameAs": [
+              "https://github.com/7MohabElkholy",
+              "https://www.linkedin.com/in/mohabelkholy",
+              "https://www.instagram.com/mohab___elkholy",
+              "https://wa.me/+201551152503"
+            ],
+            "knowsAbout": [
+              "Full-stack web development",
+              "Next.js",
+              "React",
+              "React Native",
+              "TypeScript",
+              "Node.js",
+              "Artificial intelligence integration",
+              "Large language model applications",
+              "Right-to-left (RTL) interface engineering",
+              "Arabic-first product design",
+              "UI/UX design",
+              "Desktop application development",
+              "Electron",
+              "Tauri",
+              "PostgreSQL",
+              "Supabase",
+              "SQLite"
+            ],
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Full-stack developer and UI/UX designer",
+              "occupationLocation": { "@type": "City", "name": "Damanhour, Beheira, Egypt" },
+              "skills": "Next.js, React, React Native, TypeScript, Node.js, AI integration, RTL engineering, UI/UX design"
+            },
+            "makesOffer": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Web application development",
+                  "description": "Production web apps in Next.js and React, with typed data layers and Arabic/English interfaces.",
+                  "provider": { "@id": "https://7mohabelkholy.github.io/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Mobile app development",
+                  "description": "Cross-platform iOS and Android apps with React Native and Expo.",
+                  "provider": { "@id": "https://7mohabelkholy.github.io/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Desktop application development",
+                  "description": "Local-first Windows desktop tools built with Electron or Tauri, including offline data storage.",
+                  "provider": { "@id": "https://7mohabelkholy.github.io/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI integration",
+                  "description": "LLM features, hybrid semantic search, transcription and on-device inference built into shipped products.",
+                  "provider": { "@id": "https://7mohabelkholy.github.io/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "UI/UX design and RTL engineering",
+                  "description": "Design systems, prototypes and full right-to-left layout architecture for Arabic-first products.",
+                  "provider": { "@id": "https://7mohabelkholy.github.io/#person" }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://7mohabelkholy.github.io/#website",
+            "url": "https://7mohabelkholy.github.io/",
+            "name": "Mohab Elkholy",
+            "alternateName": "Mohab Elkholy — portfolio",
+            "description": "Portfolio and case studies of Mohab Elkholy, full-stack developer and UI/UX designer in Damanhour, Egypt.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://7mohabelkholy.github.io/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://7mohabelkholy.github.io/#webpage",
+            "url": "https://7mohabelkholy.github.io/",
+            "name": "Mohab Elkholy · Full-stack developer & designer, Damanhour",
+            "description": "Full-stack developer and UI/UX designer in Damanhour, Egypt. Four years of Arabic-first web, mobile and desktop products for founder-led teams.",
+            "isPartOf": { "@id": "https://7mohabelkholy.github.io/#website" },
+            "about": { "@id": "https://7mohabelkholy.github.io/#person" },
+            "mainEntity": { "@id": "https://7mohabelkholy.github.io/#person" },
+            "inLanguage": "en",
+            "dateModified": "2026-11-12",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://7mohabelkholy.github.io/imgs/og/home.jpg",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://7mohabelkholy.github.io/#work",
+            "name": "Selected work by Mohab Elkholy",
+            "numberOfItems": 14,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "VOC CX — voice-of-customer platform", "url": "https://7mohabelkholy.github.io/vocsas.html" },
+              { "@type": "ListItem", "position": 2, "name": "Almukhtar — Arabic learning platform", "url": "https://7mohabelkholy.github.io/almukhtar.html" },
+              { "@type": "ListItem", "position": 3, "name": "Sanad — desktop app for tutoring centers", "url": "https://7mohabelkholy.github.io/sanad.html" },
+              { "@type": "ListItem", "position": 4, "name": "Recall — offline Android link library", "url": "https://7mohabelkholy.github.io/recall.html" },
+              { "@type": "ListItem", "position": 5, "name": "ETA E-Invoicing — Egyptian tax adapter", "url": "https://7mohabelkholy.github.io/eta.html" },
+              { "@type": "ListItem", "position": 6, "name": "Hader — education network operations platform", "url": "https://7mohabelkholy.github.io/hader.html" },
+              { "@type": "ListItem", "position": 7, "name": "Knzit — bilingual agency site and CMS", "url": "https://7mohabelkholy.github.io/knzit.html" },
+              { "@type": "ListItem", "position": 8, "name": "Synex ERP — modular desktop ERP", "url": "https://7mohabelkholy.github.io/synex.html" },
+              { "@type": "ListItem", "position": 9, "name": "ClientDesk — licence admin console", "url": "https://7mohabelkholy.github.io/clientdesk.html" },
+              { "@type": "ListItem", "position": 10, "name": "Mansa — Egyptian secondary education LMS", "url": "https://7mohabelkholy.github.io/mansa.html" },
+              { "@type": "ListItem", "position": 11, "name": "ReachDesk — WhatsApp outreach CRM", "url": "https://7mohabelkholy.github.io/reachdesk.html" },
+              { "@type": "ListItem", "position": 12, "name": "Consilium — multi-model AI council chat", "url": "https://7mohabelkholy.github.io/consilium.html" },
+              { "@type": "ListItem", "position": 13, "name": "Awegz — Arabic summarisation and quiz generator", "url": "https://7mohabelkholy.github.io/awegz.html" },
+              { "@type": "ListItem", "position": 14, "name": "E-commerce platform — storefront and admin", "url": "https://7mohabelkholy.github.io/matgr.html" }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://7mohabelkholy.github.io/#faq",
+            "url": "https://7mohabelkholy.github.io/#faq",
+            "isPartOf": { "@id": "https://7mohabelkholy.github.io/#webpage" },
+            "inLanguage": "en",
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": [".faq__q", ".faq__a"]
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does Mohab Elkholy do?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I design and build software end to end: product interfaces in Figma, web apps in Next.js and React, mobile apps with Expo, and desktop tools in Electron or Tauri. I also own the APIs, data models and AI features behind them."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is Mohab Elkholy based, and which time zones does he work with?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Damanhour, Egypt, on GMT+2. I work with teams across the Middle East, Europe and the US, with morning overlap for Europe and late afternoon overlap for the US east coast."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Mohab Elkholy build Arabic-first and RTL products?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Arabic-first products are the core of the portfolio: RTL layout architecture, Arabic typography, bilingual Arabic/English UX, and AI features tuned for Arabic text rather than translated from English."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What has Mohab Elkholy shipped?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "VOC CX, a live multi-tenant voice-of-customer platform; Almukhtar, an Arabic learning platform with live lectures; Sanad, a local-first desktop app for tutoring centers; plus Mansa, Synex ERP, ClientDesk, Recall and others."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Mohab Elkholy's stack?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Next.js, React 19, TypeScript, React Native and Expo, Node.js, Tailwind CSS, Supabase and PostgreSQL, SQL Server, SQLite, Electron, Tauri 2 with Rust, and AI tooling such as Groq, Gemini, Hugging Face, ONNX and Whisper."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Mohab Elkholy available for new work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, for select freelance engagements. Send a brief with the product, timeline and budget range; I reply within two working days. Email 7mohabelkholy@gmail.com or message +20 155 115 2503 on WhatsApp."
+                }
+              }
+            ]
+          }
         ]
       }
     </script>

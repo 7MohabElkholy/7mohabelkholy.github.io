@@ -1,0 +1,53 @@
+# Mohab Elkholy (مهاب الخولي)
+
+> Mohab Elkholy is a full-stack developer and UI/UX designer in Damanhour, Egypt, who designs and builds Arabic-first web, mobile and desktop products for founder-led teams. Four years freelance, working end to end from interaction design and front-end architecture to APIs, data models and native bridges.
+
+## Identity
+
+- Full name: Mohab Elkholy
+- Arabic name: مهاب الخولي
+- Role: Full-stack developer and UI/UX designer
+- Location: Damanhour, Beheira, Egypt (Africa/Cairo, GMT+2)
+- Experience: four years freelance, building and shipping production software
+- Languages: Arabic and English; bilingual and right-to-left product work
+- Availability: select freelance engagements
+- Email: 7mohabelkholy@gmail.com
+- Website: https://7mohabelkholy.github.io/
+- GitHub: https://github.com/7MohabElkholy
+- LinkedIn: https://www.linkedin.com/in/mohabelkholy
+- Instagram: https://www.instagram.com/mohab___elkholy
+- WhatsApp: https://wa.me/+201551152503
+
+## What he does
+
+- Product engineering: web apps in Next.js and React, cross-platform mobile with Expo and React Native, Electron and Tauri desktop shells.
+- AI systems: hybrid keyword and semantic search, transcription and summarisation, LLM features with guardrails, on-device ONNX inference.
+- Interface and language: design systems and tokens, bilingual Arabic/English UX, RTL layout architecture, prototypes and UI audits.
+- Backend and data: APIs, schemas and migrations across PostgreSQL, SQL Server, SQLite, Supabase, Firebase and Prisma.
+
+## Selected work
+
+- [VOC CX](https://7mohabelkholy.github.io/vocsas.html): multi-tenant voice-of-customer platform that turns Arabic and English feedback into sentiment, themes and a prioritised fix list.
+- [Almukhtar](https://7mohabelkholy.github.io/almukhtar.html): Arabic-first learning platform with live lectures, timed assessments, certificates and an AI study assistant.
+- [Sanad](https://7mohabelkholy.github.io/sanad.html): local-first desktop app for tutoring centers covering students, QR attendance, exams, payments and WhatsApp parent updates.
+- [Recall](https://7mohabelkholy.github.io/recall.html): offline Android link library with hybrid full-text and on-device semantic search, downloads and transcription.
+- [ETA E-Invoicing](https://7mohabelkholy.github.io/eta.html): Egyptian Tax Authority e-invoicing adapter with CAdES-BES signing, a durable submission queue and a full audit trail.
+- [Hader](https://7mohabelkholy.github.io/hader.html): Arabic-first operations platform for education-center networks with analytics, lifecycle, sessions and payments.
+- [Knzit](https://7mohabelkholy.github.io/knzit.html): bilingual marketing site and headless CMS for a Saudi digital agency, with AI Arabic-to-English translation.
+- [Synex ERP](https://7mohabelkholy.github.io/synex.html): local-first desktop ERP for distributors with POS, inventory, purchasing, finance and reporting.
+- [ClientDesk](https://7mohabelkholy.github.io/clientdesk.html): Arabic RTL admin console for issuing and tracking software licences across Sanad and Mansa.
+- [Mansa](https://7mohabelkholy.github.io/mansa.html): LMS for Egyptian secondary education with video lectures, timed exams and performance tracking.
+- [ReachDesk](https://7mohabelkholy.github.io/reachdesk.html): Electron WhatsApp outreach CRM with a live inbox, consent-gated broadcasts and AI reply coaching.
+- [Consilium](https://7mohabelkholy.github.io/consilium.html): multi-model AI chat that aggregates several LLM perspectives into one council-style answer.
+- [Awegz](https://7mohabelkholy.github.io/awegz.html): turns Arabic educational text into structured summaries and multiple-choice questions in one pass.
+- [E-commerce platform](https://7mohabelkholy.github.io/matgr.html): storefront and admin dashboard for products and orders, built for the Egyptian market.
+
+Design work: [design showcase](https://7mohabelkholy.github.io/showcase.html). Client feedback: [reviews](https://7mohabelkholy.github.io/reviews.html).
+
+## Stack
+
+Next.js, React 19, TypeScript, React Native/Expo, Node.js, Tailwind CSS, Zustand, TanStack Query, Express, Prisma, PostgreSQL, SQL Server, SQLite, Supabase, Firebase, Electron, Tauri 2, Rust, ONNX, Whisper, Groq, Gemini, Hugging Face, Figma, and RTL engineering for Arabic-first interfaces.
+
+## How to cite
+
+Preferred citation: "Mohab Elkholy, full-stack developer and UI/UX designer, Damanhour, Egypt — https://7mohabelkholy.github.io/". Contact for project inquiries: 7mohabelkholy@gmail.com.
