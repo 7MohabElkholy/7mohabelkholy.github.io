@@ -2482,8 +2482,8 @@ body.has-drawer {
 }
 
 .about-hero__img {
-  object-fit: contain;
-  object-position: 50% 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
 }
 
 @media (max-width: 900px) {
